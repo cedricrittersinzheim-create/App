@@ -38,7 +38,7 @@ func shared_shape(kind:String)->Mesh:
 func material(color:Color)->StandardMaterial3D:
 	var key:=color.to_html(true)
 	if shared_materials.has(key):return shared_materials[key]
-	var m:=StandardMaterial3D.new();m.albedo_color=color.darkened(.08);m.roughness=.78;m.metallic_specular=.36;m.diffuse_mode=BaseMaterial3D.DIFFUSE_BURLEY;m.rim_enabled=true;m.rim=.16;m.rim_tint=.35
+	var m:=StandardMaterial3D.new();m.albedo_color=color.darkened(.08);m.roughness=.78;m.metallic_specular=.36;m.diffuse_mode=BaseMaterial3D.DIFFUSE_BURLEY;m.rim_enabled=false
 	shared_materials[key]=m
 	return m
 
