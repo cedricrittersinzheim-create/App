@@ -381,10 +381,11 @@ func build_menu():
 	menu_root.mouse_filter=Control.MOUSE_FILTER_STOP
 	add_child(menu_root)
 	if DisplayServer.get_name()!="headless":
-		var photo:=preload("res://bridge.jpg").get_image()
+		var bridge_tex:Texture2D=load("res://bridge.jpg") if ResourceLoader.exists("res://bridge.jpg") else null
 		var background:=TextureRect.new()
 		var picture=Pack.asset("menu/background")
-		background.texture=picture if picture else ImageTexture.create_from_image(photo.get_region(Rect2i(0,29,1030,662)))
+		if picture:background.texture=picture
+		elif bridge_tex!=null:background.texture=ImageTexture.create_from_image(bridge_tex.get_image().get_region(Rect2i(0,29,1030,662)))
 		var sheen:=ShaderMaterial.new()
 		sheen.shader=preload("res://river_light.gdshader")
 		if not picture:background.material=sheen
@@ -424,7 +425,7 @@ func build_menu():
 	var rule:=ColorRect.new();rule.color=Color("#bd9d626f");rule.custom_minimum_size.y=1;col.add_child(rule)
 	var modes:=HBoxContainer.new();col.add_child(modes)
 	var group:=ButtonGroup.new()
-	for pair in [["solo","Einzelspiel"],["skirmish","Gefecht"],["campaign","Kampagne"]]:
+	for pair in [["solo","Einzelspiel"],["skirmish","Gefecht"],["endless","Endlosspiel"],["campaign","Kampagne"]]:
 		var mode:String=pair[0]
 		var b:=button(modes,pair[1],func():select_mode(mode))
 		b.toggle_mode=true;b.button_group=group;b.size_flags_horizontal=Control.SIZE_EXPAND_FILL
@@ -461,7 +462,7 @@ func build_menu():
 	var reroll:=button(options,"Würfeln",func():seed_choice.value=randi_range(1,999999))
 	reroll.tooltip_text="Neuen Kartensamen wählen"
 	mode_buttons.campaign.pressed.connect(func():reroll.disabled=true)
-	for key in ["solo","skirmish"]:mode_buttons[key].pressed.connect(func():reroll.disabled=false)
+	for key in ["solo","skirmish","endless"]:mode_buttons[key].pressed.connect(func():reroll.disabled=false)
 	culture_summary=text(col,"",13,MUTED,true)
 	culture_choice.item_selected.connect(func(_i):update_culture_summary())
 	update_culture_summary()
@@ -499,6 +500,7 @@ func build_menu():
 
 func select_mode(mode:String):
 	if not mode_buttons.has(mode):return
+	var prev_mode:=selected_mode
 	selected_mode=mode
 	if edit_button:edit_button.visible=mode=="solo"
 	mode_buttons[mode].set_pressed_no_signal(true)
@@ -512,7 +514,7 @@ func select_mode(mode:String):
 	culture_choice.disabled=story
 	size_choice.disabled=story
 	seed_choice.editable=not story
-	difficulty_choice.disabled=mode!="skirmish"
+	difficulty_choice.disabled=mode not in ["skirmish","endless"]
 	match mode:
 		"solo":
 			mode_label.text="Freies Siedeln"
@@ -522,6 +524,12 @@ func select_mode(mode:String):
 			mode_label.text="Lokales Gefecht"
 			description_label.text="Sichere deine Grenze mit besetzten Wachgebäuden. Wähle beim Angriff die Truppenstärke und lasse eine Reserve zurück."
 			start_button.text="Gefecht starten"
+		"endless":
+			mode_label.text="Endlosspiel"
+			description_label.text="Unendliche Partie mit KI-Gegner, nachwachsenden Ressourcen, Ereignissen, steigender Herausforderung und automatischer Sicherung."
+			start_button.text="Endlosspiel starten"
+			victory_rule.select(1)
+			if prev_mode!="endless" and size_choice.selected==0:size_choice.select(1)
 		"campaign":
 			var selected:Dictionary=chapters[chapter_choice.selected]
 			portrait.select_realm(selected.culture)
@@ -539,7 +547,7 @@ func start_mode(mode:String=""):
 	var c:String=CULTURES[culture_choice.selected]
 	var n:int=SIZES[size_choice.selected]
 	var seed:int=int(seed_choice.value)
-	var level:String=LEVELS[difficulty_choice.selected] if kind=="skirmish" else ""
+	var level:String=LEVELS[difficulty_choice.selected] if kind in ["skirmish","endless"] else ""
 	if kind=="campaign":
 		active_chapter=chapter_choice.selected
 		campaign=chapters[active_chapter]
@@ -549,6 +557,8 @@ func start_mode(mode:String=""):
 	dialogue.hide()
 	if kind=="skirmish":
 		preload("res://realms.gd").state(game.sim).endless=bool(victory_rule.selected)
+	if kind=="endless":
+		preload("res://endless.gd").enable(game.sim,game.rival_controller)
 	if kind=="solo":landscape_brush.apply(game.sim)
 	var reveal=kind!="campaign" and fog_rule.selected==1
 	if reveal:
@@ -576,7 +586,7 @@ func start_mode(mode:String=""):
 	game.update_camera()
 	close_menu()
 	game.current_speed=resume_speed
-	game.status.text="Baukatalog öffnen · Bauplatz wählen · Fahnen mit Wegen verbinden"
+	game.status.text="Endlosspiel aktiv · Automatische Sicherung alle 5 Minuten" if kind=="endless" else "Baukatalog öffnen · Bauplatz wählen · Fahnen mit Wegen verbinden"
 	if campaign_active:
 		if DisplayServer.get_name()!="headless" and game.has_method("begin_chapter"):game.begin_chapter()
 		mission_panel.hide()

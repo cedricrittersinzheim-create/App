@@ -508,7 +508,14 @@ func reset_world(c:String,s:int,n:int,initialize:bool=true,ai_level:String="",or
 func save_current_world(path:String="user://drei_reiche_m8_visual.save")->bool:
 	return sim.save_game(path,{"weather_mode":weather.mode,"hour":weather.hour,"elapsed":weather.elapsed,"strength":weather.strength,"rain":weather.rain,"wetness":weather.wetness,"cloud":weather.cloud,"effects":weather.effects,"camera_focus":focus,"yaw":yaw,"zoom":zoom,"opponent":rival_controller.state(),"menu_m7":menu_m7.state() if is_instance_valid(menu_m7) else {}})
 
-func load_saved_world(path:String="user://drei_reiche_m8_visual.save"):
+func load_saved_world(path:String=""):
+	if path=="":
+		var primary:="user://drei_reiche_m8_visual.save"
+		var auto:="user://slot0.save"
+		var has_p:=FileAccess.file_exists(primary)
+		var has_a:=FileAccess.file_exists(auto)
+		if has_a and (not has_p or FileAccess.get_modified_time(auto)>FileAccess.get_modified_time(primary)):path=auto
+		else:path=primary
 	var loaded=Sim.new()
 	if not loaded.load_game(path):
 		status.text="Kein gültiger Spielstand gefunden"
@@ -1497,6 +1504,7 @@ func _process(dt:float):
 			if r.state.begins_with("waiting"):waiting+=1
 		stock_label.text+="\nFlaggenwaren %d · Rückstau %d · freie Lasttiere %d"%[queued,waiting,sim.animals_available]
 		if rival_controller.active:stock_label.text+="\n"+("LAN · Gegenreich" if rival_controller.guest_controlled else "KI aktiv · "+str(rival_controller.difficulty))+" · Erkunden für Feinddaten"
+		if preload("res://endless.gd").is_enabled(sim):stock_label.text+="\nEndlosspiel · Stufe %d"%int(preload("res://realms.gd").state(sim).get("endless_tier",0))
 		stock_label.text+="\nAngriffe %d · Eroberungen %d"%( [sim.battles.size(),sim.battle_history.filter(func(b):return b.result=="capture").size()] )
 		stock_label.text+="\nBauarbeiter %d/%d · Hämmer frei %d"%[sim.crew.size(),sim.builder_capacity(),sim.stock.get("hammer",0)]
 	if not menu_open and not (is_instance_valid(hud_m8) and is_instance_valid(hud_m8.gallery)):
