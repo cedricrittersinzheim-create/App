@@ -22,6 +22,8 @@ var battle_label:Label
 var category:OptionButton
 var production_button:Button
 var route_button:Button
+var walk_button:Button
+var walk_hint:Label
 var speed_buttons:Array=[]
 var stock_values:Dictionary={}
 var clock_label:Label
@@ -328,7 +330,7 @@ func build_left(world_row:Node,tool_row:Node,speed_row:Node,weather_row:Node,nat
 	move(game.weather_label,world_controls)
 	if nature_row!=null:
 		for c in nature_row.get_children():move(c,world_controls)
-	text(world_controls,"WASD Kamera · Q/E Drehen · T Gebäude\nP Produktion · Shift-Ziel Zusatzflaggen",11,true)
+	text(world_controls,"WASD Kamera · Q/E Drehen · T Gebäude · F Dorfrundgang\nP Produktion · Shift-Ziel Zusatzflaggen",11,true)
 	world_controls.hide()
 
 func build_stock():
@@ -748,6 +750,17 @@ func update(dt:float):
 	if view_choice.selected>=2 or ledger_tags.visible:update_labels()
 	dispatch_choice.visible=true
 	split_toggle.visible=game.selection=="road"
+	if is_instance_valid(walk_button):
+		var net:bool=game.has_method("is_network_game") and game.is_network_game()
+		var walking:bool=game.has_method("is_walk_mode") and game.is_walk_mode()
+		walk_button.disabled=net
+		walk_button.text="Übersicht · F" if walking else "Dorfrundgang · F"
+		walk_button.tooltip_text="Im Netzwerkspiel deaktiviert" if net else "Zwischen Übersicht und Dorfrundgang wechseln (F)"
+	if is_instance_valid(walk_hint):
+		var walking_now:bool=game.has_method("is_walk_mode") and game.is_walk_mode()
+		walk_hint.visible=walking_now
+		if walking_now and is_instance_valid(game.player_avatar):
+			walk_hint.text=game.player_avatar.hud_hint_text()
 	if game.menu_m7.is_open() and (troops.visible or game.menu_m7.mission_panel.visible or options.visible or messages.visible or is_instance_valid(gallery)):close_popups()
 	next_update-=dt
 	if next_update>0.:return
@@ -1245,6 +1258,18 @@ func build_rings():
 	hint.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	hint.add_theme_stylebox_override("normal",Ui.panel(5.))
 	hint.hide()
+	walk_button=make_button(root,"Dorfrundgang · F",func():game.toggle_walk_mode())
+	walk_button.name="WalkModeButton"
+	walk_button.set_anchors_preset(Control.PRESET_TOP_LEFT)
+	walk_button.offset_left=220;walk_button.offset_top=10;walk_button.offset_right=378;walk_button.offset_bottom=42
+	walk_button.tooltip_text="Zwischen Übersicht und Dorfrundgang wechseln (F)"
+	walk_hint=text(root,"",13)
+	walk_hint.name="WalkModeHint"
+	walk_hint.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	walk_hint.offset_left=-360;walk_hint.offset_right=360;walk_hint.offset_top=-76;walk_hint.offset_bottom=-14
+	walk_hint.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
+	walk_hint.add_theme_stylebox_override("normal",Ui.panel(6.))
+	walk_hint.hide()
 	var col:=detail_panel.get_child(0)
 	tabs=HBoxContainer.new()
 	col.add_child(tabs)

@@ -98,6 +98,8 @@ var names := {"alpine":"Alpenbund","highland":"Hochlandclans","river":"Flussreic
 var base_colors := {"alpine":Color("#b16e3d"),"highland":Color("#706d60"),"river":Color("#c79d62")}
 
 var council
+const PlayerAvatar=preload("res://player_avatar.gd")
+var player_avatar:Node3D
 func _notification(what):
 	if what==NOTIFICATION_WM_CLOSE_REQUEST and is_inside_tree():
 		if is_instance_valid(menu_m7) and is_instance_valid(menu_m7.front):
@@ -398,7 +400,31 @@ func bookmark(slot:int,save:bool):
 		update_camera()
 	else:status.text="Umschalt + F%d speichert diesen Blickwinkel"%(slot+4)
 
+func is_network_game()->bool:
+	return is_instance_valid(menu_m7) and is_instance_valid(menu_m7.front) and is_instance_valid(menu_m7.front.network) and menu_m7.front.network.peer!=null
+
+func is_walk_mode()->bool:
+	return is_instance_valid(player_avatar) and player_avatar.active
+
+func toggle_walk_mode():
+	if is_walk_mode():
+		player_avatar.exit()
+		status.text="Übersichtskamera aktiv"
+		if is_instance_valid(hud_m8):hud_m8.next_update=0.
+		return
+	if is_network_game():
+		status.text="Dorfrundgang ist im Netzwerkspiel deaktiviert"
+		return
+	if not is_instance_valid(player_avatar):return
+	cancel_tool()
+	if player_avatar.enter():
+		status.text="Dorfrundgang aktiv · E Interagieren · F Übersicht"
+		if is_instance_valid(hud_m8):
+			hud_m8.close_popups()
+			hud_m8.next_update=0.
+
 func reset_world(c:String,s:int,n:int,initialize:bool=true,ai_level:String="",origin:=Vector2i(-1,-1)):
+	if is_walk_mode():player_avatar.exit()
 	views.clear()
 	stop_pan()
 	chapter_time=0.
@@ -470,6 +496,9 @@ func reset_world(c:String,s:int,n:int,initialize:bool=true,ai_level:String="",or
 		hud_m8.production_button.hide()
 	rebuild()
 	update_camera()
+	player_avatar=PlayerAvatar.new()
+	world.add_child(player_avatar)
+	player_avatar.setup(self,sim,landscape)
 	job_visual=JobVisual.new();job_visual.setup(self,sim,false)
 	if rival_controller.active:
 		rival_visual=AIVisual.new()
@@ -993,6 +1022,7 @@ func building_model(b:Dictionary):
 
 var architecture_near:=true
 func update_camera():
+	if is_walk_mode():return
 	var show_details:bool=zoom<38.
 	if architecture_near!=show_details:
 		architecture_near=show_details
@@ -1319,6 +1349,11 @@ func _unhandled_input(event:InputEvent):
 		if event is InputEventKey and event.pressed and not event.echo and not typing_focus() and (event.keycode==KEY_M or (event.keycode==KEY_ESCAPE and menu_m7.is_open())):
 			menu_m7.toggle_menu();get_viewport().set_input_as_handled();return
 		if menu_m7.is_open():return
+	if event is InputEventKey and event.pressed and not event.echo and not typing_focus() and not event.ctrl_pressed and not event.meta_pressed and not event.alt_pressed and event.keycode==KEY_F:
+		toggle_walk_mode();get_viewport().set_input_as_handled();return
+	if is_walk_mode():
+		if player_avatar.handle_input(event):get_viewport().set_input_as_handled()
+		return
 	if event is InputEventMagnifyGesture:
 		if event.factor>0 and is_finite(event.factor):
 			zoom_at(event.position,1.0/event.factor)
@@ -1381,22 +1416,26 @@ func _process(dt:float):
 			if is_instance_valid(build_overlay.tooltip):build_overlay.tooltip.hide()
 		if is_instance_valid(hud_m8):hud_m8.close_popups()
 		return
-	if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_W):movement.y-=1
-	if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_S):movement.y+=1
-	if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_A):movement.x-=1
-	if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_D):movement.x+=1
-	focus+= (Vector3(cos(yaw),0,-sin(yaw))*movement.x+Vector3(sin(yaw),0,cos(yaw))*movement.y)*dt*zoom*0.7
-	var axial:=Hex.fractional(Vector2(focus.x,focus.z))
-	axial.x=clampf(axial.x,0,sim.size-1)
-	axial.y=clampf(axial.y,0,sim.size-1)
-	focus.x=axial.x+axial.y*.5
-	focus.z=axial.y*Hex.SQRT3*.5
-	if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_Q):yaw-=dt;zoom_anchor_active=false
-	if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_E):yaw+=dt;zoom_anchor_active=false
-	if movement!=Vector2.ZERO:
-		stop_pan()
-		zoom_anchor_active=false
-	advance_zoom(dt)
+	if is_network_game() and is_walk_mode():player_avatar.exit()
+	if is_walk_mode():
+		player_avatar.process_controls(dt)
+	else:
+		if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_W):movement.y-=1
+		if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_S):movement.y+=1
+		if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_A):movement.x-=1
+		if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_D):movement.x+=1
+		focus+= (Vector3(cos(yaw),0,-sin(yaw))*movement.x+Vector3(sin(yaw),0,cos(yaw))*movement.y)*dt*zoom*0.7
+		var axial:=Hex.fractional(Vector2(focus.x,focus.z))
+		axial.x=clampf(axial.x,0,sim.size-1)
+		axial.y=clampf(axial.y,0,sim.size-1)
+		focus.x=axial.x+axial.y*.5
+		focus.z=axial.y*Hex.SQRT3*.5
+		if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_Q):yaw-=dt;zoom_anchor_active=false
+		if not menu_open and not typing_focus() and Input.is_key_pressed(KEY_E):yaw+=dt;zoom_anchor_active=false
+		if movement!=Vector2.ZERO:
+			stop_pan()
+			zoom_anchor_active=false
+		advance_zoom(dt)
 	update_weather(dt)
 	if not landscape.base_weather_mats.is_empty():
 		var ground:ShaderMaterial=landscape.base_weather_mats[0]

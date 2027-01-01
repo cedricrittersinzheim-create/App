@@ -1766,3 +1766,83 @@ func fortify(b:Dictionary)->String:
 	if b.get("fortified",false):return "Palisade steht bereits"
 	b.fortifying=true
 	return "Palisade angefordert · %d × %s"%[industry.palisade,"Holz" if industry.timber[culture]=="wood" else "Bretter"]
+
+# --- Third-person player avatar interaction hooks ---
+func player_pickup_from_flag(flag_pos: Vector2i) -> Dictionary:
+	if not flags.has(flag_pos) or flags[flag_pos].is_empty():
+		return {"ok": false, "message": "Keine Ware an dieser Fahne"}
+	var parcel: Dictionary = flags[flag_pos].pop_front()
+	if parcel.get("reserved", null) != null:
+		var q: Vector2i = parcel.reserved
+		reserved[q] = maxi(0, int(reserved.get(q, 0)) - 1)
+		parcel.reserved = null
+	parcel.erase("exchange")
+	logistics_revision += 1
+	return {"ok": true, "parcel": parcel}
+
+func player_drop_at_flag(flag_pos: Vector2i, parcel: Dictionary) -> Dictionary:
+	if parcel.is_empty() or not flags.has(flag_pos):
+		return {"ok": false, "message": "Keine gültige Fahne"}
+	var is_final: bool = destination(parcel) == flag_pos
+	if not transfer(flag_pos, -1, parcel):
+		return {"ok": false, "message": "Lager oder Fahne ist voll"}
+	return {"ok": true, "delivered": is_final}
+
+func player_return_parcel(parcel: Dictionary, preferred_flag: Vector2i, near_cell: Vector2i) -> Dictionary:
+	if parcel.is_empty():
+		return {"ok": true, "returned": "none"}
+	if flags.has(preferred_flag) and transfer(preferred_flag, -1, parcel):
+		return {"ok": true, "returned": "preferred_flag"}
+	for q in Hex.range_cells(near_cell, 3):
+		if flags.has(q) and transfer(q, -1, parcel):
+			return {"ok": true, "returned": "nearby_flag"}
+	var res := String(parcel.get("res", ""))
+	if res != "":
+		stock[res] = int(stock.get(res, 0)) + 1
+		var target_id := int(parcel.get("target", 1))
+		if target_id > 1 and buildings.has(target_id):
+			var b: Dictionary = buildings[target_id]
+			b.requested[res] = maxi(0, int(b.requested.get(res, 0)) - 1)
+		logistics_revision += 1
+	return {"ok": true, "returned": "hq_stock"}
+
+func player_help_construction(building_id: int, boost_seconds: float = 0.75) -> Dictionary:
+	if not buildings.has(building_id) or boost_seconds <= 0.0:
+		return {"ok": false, "message": "Keine Baustelle"}
+	var b: Dictionary = buildings[building_id]
+	if bool(b.get("done", false)):
+		return {"ok": false, "message": "Bereits fertig"}
+	if not crew.has(b.id) or b.has("crew_path") or not bool(b.get("phase_paid", false)):
+		return {"ok": false, "message": "Baustelle wartet auf Bauarbeiter oder Material"}
+	var prev_phase := int(b.get("phase", 0))
+	advance_construction(b, boost_seconds)
+	return {"ok": true, "completed": bool(b.get("done", false)), "phase_advanced": int(b.get("phase", 0)) > prev_phase}
+
+func player_chop_tree(cell: Vector2i) -> Dictionary:
+	if not tiles.has(cell):
+		return {"ok": false, "message": "Ungültiges Feld"}
+	var tile: Dictionary = tiles[cell]
+	if bool(tile.get("water", false)) or int(tile.get("trees", 0)) <= 0:
+		return {"ok": false, "message": "Kein Baum auf diesem Feld"}
+	if territory(cell) == 2:
+		return {"ok": false, "message": "Fremdes Gebiet"}
+	tile.trees = int(tile.trees) - 1
+	if int(tile.trees) == 0 and culture in construction.forestry.self_replant:
+		saplings[cell] = growth_clock + float(construction.forestry.growth_seconds)
+	touch_resource(cell)
+	revision += 1
+	if flags.has(hq_flag):
+		var parcel := {
+			"id": next_parcel_id,
+			"res": "wood",
+			"n": 1,
+			"target": 1,
+			"dest": hq_flag,
+			"path": [],
+			"route_rev": -1,
+			"reserved": null
+		}
+		next_parcel_id += 1
+		return {"ok": true, "parcel": parcel}
+	stock.wood = int(stock.get("wood", 0)) + 1
+	return {"ok": true, "parcel": {}}
