@@ -32,10 +32,28 @@ jobs:
           fi
           echo "APP_VERSION=${APP_VERSION}" >> "$GITHUB_ENV"
 
-      - name: Install packaging tools (NSIS & genisoimage)
+      - name: Install packaging tools (NSIS, rcodesign, libdmg-hfsplus)
         run: |
+          set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq nsis genisoimage
+          sudo apt-get install -y -qq nsis cmake g++ libssl-dev zlib1g-dev libbz2-dev liblzma-dev
+
+          mkdir -p "$HOME/installer-tools"
+          curl -fsSL "https://github.com/indygreg/apple-platform-rs/releases/download/apple-codesign/0.29.0/apple-codesign-0.29.0-x86_64-unknown-linux-musl.tar.gz" -o /tmp/rcodesign.tgz
+          tar -xzf /tmp/rcodesign.tgz -C /tmp
+          cp "$(find /tmp -type f -name rcodesign | head -n 1)" "$HOME/installer-tools/rcodesign"
+          chmod +x "$HOME/installer-tools/rcodesign"
+
+          git clone -q https://github.com/mozilla/libdmg-hfsplus.git "$HOME/installer-tools/libdmg-hfsplus"
+          cmake -S "$HOME/installer-tools/libdmg-hfsplus" -B "$HOME/installer-tools/libdmg-hfsplus/build" > /dev/null
+          cmake --build "$HOME/installer-tools/libdmg-hfsplus/build" -j"$(nproc)" > /dev/null
+
+          {
+            echo "RCODESIGN=$HOME/installer-tools/rcodesign"
+            echo "HFSPLUS=$HOME/installer-tools/libdmg-hfsplus/build/hfs/hfsplus"
+            echo "DMGTOOL=$HOME/installer-tools/libdmg-hfsplus/build/dmg/dmg"
+            echo "EMPTY_HFS=$HOME/installer-tools/libdmg-hfsplus/test/empty.hfs"
+          } >> "$GITHUB_ENV"
 
       - name: Download Godot 4.8 & Export Templates
         run: |
@@ -58,6 +76,12 @@ jobs:
           tail -n 30 /tmp/endless_test.log
           grep -q "ENDLESS_PASS" /tmp/endless_test.log
 
+      - name: Prepare project (restore extracted GLB textures if missing)
+        run: |
+          set -euo pipefail
+          chmod +x installer/prepare-export.sh
+          ./installer/prepare-export.sh "$GODOT_BIN" "$PROJECT_DIR"
+
       - name: Export macOS, Windows & Linux builds
         run: |
           set -euo pipefail
@@ -67,7 +91,7 @@ jobs:
           "$GODOT_BIN" --headless --path "$PROJECT_DIR" --export-release "Windows Desktop" "../dist/windows/Drei-Reiche-Werkstatt.exe"
           "$GODOT_BIN" --headless --path "$PROJECT_DIR" --export-release "Linux" "../dist/linux/Drei-Reiche-Werkstatt.x86_64"
 
-      - name: Build platform installers (NSIS, DMG, Linux tar.gz)
+      - name: Build platform installers (NSIS, signed UDIF-DMG, Linux tar.gz)
         run: |
           set -euo pipefail
           chmod +x installer/build-macos-dmg.sh installer/build-linux-package.sh
@@ -104,7 +128,7 @@ jobs:
 
             ### Hinweise (nicht signierte Builds)
             - **Windows:** Der Installer ist nicht digital signiert. Windows SmartScreen kann beim ersten Start warnen → *Weitere Informationen → Trotzdem ausführen*.
-            - **macOS:** Die App ist nicht signiert / nicht notarisiert. Beim ersten Start: Rechtsklick auf die App → **Öffnen** (oder *Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen*).
+            - **macOS:** Die App ist ad-hoc signiert, aber nicht von Apple notarisiert. Beim ersten Start: Rechtsklick auf die App → **Öffnen** (oder *Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen*).
           files: |
             dist/packages/Drei-Reiche-Werkstatt-*.exe
             dist/packages/Drei-Reiche-Werkstatt-*.dmg
