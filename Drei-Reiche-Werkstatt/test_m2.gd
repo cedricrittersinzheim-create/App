@@ -63,17 +63,18 @@ func run():
 	var b:Vector2i=s.roads[0].path[4]
 	assert(s.add_flag(b))
 	assert(s.shipment(a,b,"wood",1,id)==0) # no wrong-destination inventory credit
-	assert(s.shipment(b,c,"stone",12,id)==7)
+	var cap:int=s.flag_capacity()
+	assert(s.shipment(b,c,"stone",cap+4,id)==cap-1)
 	assert(s.shipment(b,c,"wood",1,id)==0)
 	assert(s.shipment(a,c,"boards",2,id)==2)
 	var upstream:Dictionary=s.roads[0]
 	# Contract test: temporarily hold downstream carrier without modifying stock or buffers.
 	s.advance_road(upstream,0,.1)
-	assert(s.flag_used(b)==8 and s.reserved[b]==1)
+	assert(s.flag_used(b)==cap and s.reserved[b]==1)
 	assert(upstream.cargo.size()==1)
 	invariant()
 	for i in range(100):s.advance_road(upstream,0,.1)
-	assert(s.flags[b].size()==8 and s.reserved[b]==0)
+	assert(s.flags[b].size()==cap and s.reserved[b]==0)
 	assert(upstream.state=="waiting_departure")
 	assert(s.flags[a].size()==1)
 	invariant()
@@ -85,7 +86,7 @@ func run():
 		s.tick(.1);invariant()
 		if s.receipts.size()==14:break
 	assert(s.receipts.size()==14)
-	assert(s.buildings[id].stock.stone==7 and s.buildings[id].stock.boards==2 and s.stock.grain==13)
+	assert(s.buildings[id].stock.stone==cap-1 and s.buildings[id].stock.boards==2 and s.stock.grain==13)
 	assert(s.flags[a].is_empty() and s.flags[b].is_empty() and s.flags[c].is_empty())
 	print("PASS resume full-flag bottleneck; 14/14 unique final receipts, bidirectional, no overflow")
 	# Weighted A* on independently configured real hex graph (longer, efficient route wins after upgrade).

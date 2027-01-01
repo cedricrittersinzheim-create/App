@@ -1044,7 +1044,7 @@ func load_state(data:Variant)->bool:
 	animals_available=data.animals_available
 	receipts=data.receipts
 	simulation_ticks=data.simulation_ticks
-	crew=data.get("crew",[])
+	crew=data.get("crew",{})
 	saplings=data.get("saplings",{})
 	stone_reserves=data.get("stone_reserves",{})
 	material_ledger=data.get("material_ledger",{})

@@ -110,7 +110,7 @@ func show_page(index):
 				if entry.get("culture",s.culture)==s.culture:
 					offers[action]="Segen · %d × %s"%[entry.amount,entry.label]
 			buttons(offers)
-			buttons({"train":"Beförderungen umschalten","stall":"Stau zeigen"})
+			buttons({"train":"Beförderungen umschalten","stall":"Stau zeigen","monument":"Weltwunder-Stufe bauen (%d/4)"%[int(r.get("monument_stage",0))]})
 		1:
 			var cfg=g.sim.industry
 			var timber="Holz" if cfg.timber[g.sim.culture]=="wood" else "Bretter"
@@ -122,7 +122,7 @@ func show_page(index):
 			line("Im KI-Gefecht kannst du alle 60 Sekunden Korn gegen Stein tauschen. Eine Waffenruhe stoppt neue Angriffe beider Seiten für drei Minuten. Begonnene Kämpfe laufen weiter.")
 			line("Drei eroberte Posten entscheiden das Gefecht. Nach 45 Spielminuten zählen Eroberungen doppelt und besetzte Militärgebäude einfach. Gleichstand ergibt ein Unentschieden.")
 			line("Lade die dritte Kultur als eigenständige Inselwirtschaft ein. Ein zweiter Klick schließt für vier Korn ein fünfminütiges Bündnis. Bei Überschuss liefert die Insel alle 30 Sekunden ein Brett.")
-			buttons({"island":"Inselbund","peace":"Waffenruhe · %d Münzen"%s.industry.peace_coins,"trade":"%d Korn gegen %d Stein"%[s.industry.trade_grain,s.industry.trade_stone]})
+			buttons({"island":"Inselbund","peace":"Waffenruhe · %d Münzen"%[int(s.industry.peace_coins)*(1+int(r.get("peace_count",0)))],"trade":"%d Korn -> %d Stein"%[s.industry.trade_grain,s.industry.trade_stone],"trade_iron":"4 Bauholz -> 2 Eisen","trade_coal":"4 Korn -> 2 Kohle","trade_granite":"2 Münzen -> 3 Granit"})
 		3:
 			line("Die automatische Sicherung erfolgt alle fünf Spielminuten. Laden ersetzt die laufende Partie. Zum Bestätigen zweimal dieselbe Schaltfläche drücken.")
 			for i in range(4):
