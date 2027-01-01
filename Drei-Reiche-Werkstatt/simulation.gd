@@ -57,7 +57,8 @@ var revision := 0
 var terrain_epoch:=0
 var decor_epoch:=0
 var survey_epoch:=0
-const SAVE_VERSION := 58
+const SAVE_VERSION := 59
+const MIN_SAVE_VERSION := 58
 var saved_extras:Dictionary={}
 var ore_types := ["coal","iron","gold","granite","salt","gemstone"]
 var directions := Hex.DIRS
@@ -1003,7 +1004,9 @@ func load_game(path: String="user://drei_reiche_m8_visual.save") -> bool:
 
 func load_state(data:Variant)->bool:
 	completions.clear()
-	if not data is Dictionary or data.get("version")!=SAVE_VERSION:return false
+	if not data is Dictionary:return false
+	var ver:int=int(data.get("version",-1))
+	if ver<MIN_SAVE_VERSION or ver>SAVE_VERSION:return false
 	for key in ["culture","seed","size","tiles","buildings","flags","roads","stock","occupied","road_cells","next_id","start","hq_flag","reserved","next_parcel_id","next_carrier_id","next_animal_id","animals_available","receipts","simulation_ticks","graph_revision"]:
 		if not data.has(key):return false
 	if data.culture not in ["alpine","highland","river"] or data.size not in [64,128,256]:return false
@@ -1041,20 +1044,27 @@ func load_state(data:Variant)->bool:
 	animals_available=data.animals_available
 	receipts=data.receipts
 	simulation_ticks=data.simulation_ticks
-	crew=data.crew
-	saplings=data.saplings
-	stone_reserves=data.stone_reserves
-	material_ledger=data.material_ledger
-	growth_clock=data.growth_clock
-	professions=data.professions
-	production_ledger=data.production_ledger
-	enemy_posts=data.enemy_posts
-	battles=data.battles
-	battle_history=data.battle_history
-	next_soldier_id=data.next_soldier_id
-	next_battle_id=data.next_battle_id
-	job_claims=data.job_claims
-	transport_priorities=data.transport_priorities
+	crew=data.get("crew",[])
+	saplings=data.get("saplings",{})
+	stone_reserves=data.get("stone_reserves",{})
+	material_ledger=data.get("material_ledger",{})
+	growth_clock=float(data.get("growth_clock",0.0))
+	professions=data.get("professions",{})
+	production_ledger=data.get("production_ledger",{})
+	enemy_posts=data.get("enemy_posts",{})
+	battles=data.get("battles",[])
+	battle_history=data.get("battle_history",[])
+	next_soldier_id=int(data.get("next_soldier_id",1))
+	next_battle_id=int(data.get("next_battle_id",1))
+	job_claims=data.get("job_claims",{})
+	transport_priorities=data.get("transport_priorities",{})
+	if buildings.has(1) and buildings[1].has("realm"):
+		var rm:Dictionary=buildings[1].realm
+		if not rm.has("blessing_power"):rm["blessing_power"]=1.2
+		if not rm.has("blessing_specialty"):rm["blessing_specialty"]=1.5
+		if not rm.has("peace_count"):rm["peace_count"]=0
+		if not rm.has("peace_cooldown"):rm["peace_cooldown"]=0
+		if not rm.has("monument_stage"):rm["monument_stage"]=0
 	graph.reset()
 	graph.rebuild(roads)
 	graph.revision=int(data.graph_revision)
@@ -1438,7 +1448,7 @@ func advance_battles(dt:float):
 			if battle.distance>=battle.path.size()-1:battle.state="duel";revision+=1
 			continue
 		var before:int=battle.troops.size()+e.garrison.size()
-		Combat.rounds(military,battle,battle.troops,e.garrison,military.culture_power[culture],military.defender_power,dt)
+		Combat.rounds(military,battle,battle.troops,e.garrison,float(military.culture_power[culture])*ranged_bonus(),military.defender_power,dt)
 		if before==battle.troops.size()+e.garrison.size() and not e.garrison.is_empty() and not battle.troops.is_empty():continue
 		if e.garrison.is_empty() and not battle.troops.is_empty():
 			e.owner=1;e.garrison=battle.troops.duplicate(true)
