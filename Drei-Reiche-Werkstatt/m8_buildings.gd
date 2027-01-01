@@ -4,7 +4,6 @@ const Pack=preload("res://werkstatt.gd")
 # Shared presentation for both owners. Does not change simulation state.
 const MillSails=preload("res://windmill_sails.gd")
 const DETAIL_DIMS={"hq":Vector2(6.089,4.98),"bakery":Vector2(4.986,4.625),"mill":Vector2(4.116,3.923),"sawmill":Vector2(5.605,4.71)}
-var architecture=preload("res://architecture_m12.gd").new()
 var bounds_cache:Dictionary={}
 var motions:Array=[]
 func model_bounds(root:Node3D)->AABB:
@@ -103,19 +102,6 @@ func instantiate(game,parent:Node3D,b:Dictionary,owner,p:Vector3,sz:Vector3,nati
 				player.speed_scale=0.
 		return model
 	finish_model(model,owner.culture)
-	architecture.decorate(model,b.type,owner.culture,dims)
-	if b.type=="hq" and owner.culture=="alpine":
-		var clock_scene:PackedScene=load("res://turmuhr.glb") as PackedScene if ResourceLoader.exists("res://turmuhr.glb") else null
-		if clock_scene!=null:
-			var clock:Node3D=clock_scene.instantiate()
-			clock.rotation.x=PI*.5
-			clock.scale=Vector3.ONE*.72
-			clock.position=dims.get_center()+Vector3(0,minf(dims.size.y*.39,1.9)-dims.size.y*.5-.42,dims.size.z*.5+.09)
-			model.add_child(clock)
-	var detail:=model.get_node_or_null("ArchitecturalDetails") as MeshInstance3D
-	if detail!=null and b.id>=0:
-		detail.add_to_group("M12CloseArchitecture")
-		detail.visible=game.zoom<38.
 	parent.add_child(model)
 	if b.id>=0 and b.type not in ["mill","sawmill"] and model.find_child("WaterWheel",true,false)==null and model.find_child("SawWheel",true,false)==null:
 		model.add_to_group("M12StaticModels")
@@ -262,6 +248,8 @@ func finish_model(model:Node3D,culture:String):
 		if node.mesh==null:continue
 		var active_mat:Material=node.get_active_material(0) if node.mesh.get_surface_count()>0 else null
 		if active_mat is StandardMaterial3D and (active_mat.albedo_texture!=null or active_mat.normal_texture!=null):continue
+		# Realistische Modelle bringen alle Materialien selbst mit.
+		if active_mat!=null and active_mat.resource_name.begins_with("PR_"):continue
 		var key:String=String(node.name).to_lower()
 		var shade:=Color.WHITE
 		var kind:=0
@@ -300,11 +288,26 @@ func finish_model(model:Node3D,culture:String):
 # One draw per static building in the overview. Bake only once per GLB and
 # keep the original scene and its material assignments for the close view.
 var overview_meshes:Dictionary={}
+func overview_color(name:String)->Color:
+	if name.begins_with("PR_alpine_"):
+		var colors={"Roof":Color("#7c4532"),"Wall":Color("#c2b49b"),"Stone":Color("#8c8272"),"Timber":Color("#59412e")}
+		if name.get_slice("_",2) in colors:return colors[name.get_slice("_",2)]
+	elif name.begins_with("PR_highland_"):
+		var colors={"Roof":Color("#55575a"),"Wall":Color("#89847a"),"Stone":Color("#77756c"),"Timber":Color("#49372a")}
+		if name.get_slice("_",2) in colors:return colors[name.get_slice("_",2)]
+	elif name.begins_with("PR_river_"):
+		var colors={"Roof":Color("#596f6c"),"Wall":Color("#88513b"),"Stone":Color("#ad9675"),"Timber":Color("#68503a")}
+		if name.get_slice("_",2) in colors:return colors[name.get_slice("_",2)]
+	if "Rock" in name:return Color("#6d6b5d")
+	if "Hay" in name:return Color("#9b8050")
+	if "Iron" in name or "Brass" in name:return Color("#494744")
+	if "Terracotta" in name:return Color("#87503a")
+	return Color("#8a7760")
+
 func bake_overview(model:Node3D,parts:Array)->ArrayMesh:
 	var st:=SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
 	for part in parts:
-		if part.name=="ArchitecturalDetails":continue
 		var tr:Transform3D=part.transform
 		var parent=part.get_parent()
 		while parent!=model:
@@ -318,7 +321,10 @@ func bake_overview(model:Node3D,parts:Array)->ArrayMesh:
 				color=mat.get_shader_parameter("pigment")
 			elif mat is StandardMaterial3D:
 				color=mat.albedo_color
-				if mat.albedo_texture!=null:color=Color("#997657")
+				if mat.albedo_texture!=null:
+					color=Color("#997657")
+					if mat.resource_name.begins_with("PR_"):
+						color=overview_color(mat.resource_name)
 			var data:Array=part.mesh.surface_get_arrays(index)
 			var vertices:PackedVector3Array=data[Mesh.ARRAY_VERTEX]
 			var normals:PackedVector3Array=data[Mesh.ARRAY_NORMAL]
@@ -350,17 +356,6 @@ func set_overview(model:Node3D,far:bool):
 		proxy.set_meta("parts",parts)
 	for part in proxy.get_meta("parts"):part.visible=not far
 	proxy.visible=far
-
-func add_hoist(game,model,b):
-	var hook:=Node3D.new()
-	hook.name="Ladung"
-	model.add_child(hook)
-	hook.position=Vector3(1.09,.75,-.53)
-	game.box(hook,Vector3.ZERO,Vector3(.24,.22,.24),Color("#a26a36"))
-	for side in [-1,1]:
-		game.box(hook,Vector3(side*.081,0,0),Vector3(.021,.235,.25),Color("#47382d"))
-	var cable=game.box(model,Vector3(1.09,.76,-.53),Vector3(.015,.8,.015),Color("#674127"))
-	motions.append({"node":weakref(hook),"building":b,"kind":"hoist","cable":weakref(cable)})
 
 func apply_finish(m:ShaderMaterial,kind:int,shade:Color):
 	Pack.start()

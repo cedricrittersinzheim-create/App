@@ -992,3 +992,23 @@ def main():
 
 if __name__ == "__main__":
     main()
+    if "--all" in sys.argv:
+        # Gemeinsame Texturen sind im Repository enthalten; neu erzeugte GLBs
+        # werden direkt wieder auf diese gemeinsamen Materialien umgestellt.
+        sys.path.insert(0, os.path.join(PROJ_DIR, "tools"))
+        import shared_building_textures
+        manifest_path = os.path.join(PROJ_DIR, "building_manifest.json")
+        for building in shared_building_textures.building_files(PROJ_DIR):
+            shared_building_textures.convert(building)
+            shared_building_textures.finalize(building)
+        with open(manifest_path, encoding="utf-8") as f:
+            entries = json.load(f)
+        for entry in entries:
+            with open(os.path.join(PROJ_DIR, entry["path"]), "rb") as f:
+                entry["sha256"] = hashlib.sha256(f.read()).hexdigest()
+        with open(manifest_path, "w", encoding="utf-8") as f:
+            json.dump(entries, f, indent=2, ensure_ascii=False)
+            f.write(chr(10))
+        _, errors = shared_building_textures.verify(PROJ_DIR)
+        if errors:
+            raise RuntimeError(chr(10).join(errors))

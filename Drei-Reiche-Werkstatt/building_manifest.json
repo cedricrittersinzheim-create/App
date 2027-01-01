@@ -42,12 +42,12 @@
       ]
     },
     "role": "hq",
-    "sha256": "d086d2ebe60ee66c42f8ef650c891e1b5687c949dbf3ec893c3de42d671f4051",
+    "sha256": "89836080f1e3bb308d7fb8fbd5dbfdef7d417fd40e594116a739c6386881ef24",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.4431,
@@ -113,12 +113,12 @@
       ]
     },
     "role": "wood",
-    "sha256": "0e3c5d72b70c4df490cedfc8ecf2a4f4eb4d5530df00cb69500c8f1bb059a706",
+    "sha256": "b4492b7740f507595a7a1844ce00f53355c5bd0d753d3fc8629c4535af7639fe",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.4123,
@@ -185,12 +185,12 @@
       ]
     },
     "role": "forester",
-    "sha256": "bff70b454d4c473e666c3a5a9642f73d5290b7624fc86cfa9a228f48f9a0520a",
+    "sha256": "a692ba3a1b845a54638081e50b9d476e46f9ddcc0038b758d2d68a91fbbeb849",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.5011,
@@ -243,12 +243,12 @@
       ]
     },
     "role": "sawmill",
-    "sha256": "05d1270604fdd363dff5a3a2a78653b6a210430478cddc0a8bbe15f8a361a7d7",
+    "sha256": "b895cbf3ff7cd1b853b6c4cf4b4feff1cb4c8e293047a08cc41916b6093ee438",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.5758,
@@ -307,12 +307,12 @@
       ]
     },
     "role": "quarry",
-    "sha256": "3405a029d1b8fbea7da9622e0d5e699661facaf8fcccefcacd4d01f1091d5466",
+    "sha256": "e3ba7a883ba950e8953e5f7b141e7f0ae931cdd5e9686c812b1a74cedae57ccd",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3951,
@@ -378,12 +378,12 @@
       ]
     },
     "role": "fish",
-    "sha256": "5b344a35018e854474edf8ff6e32247b9dd915cd6f5ab89157a2260cd798f48c",
+    "sha256": "168db2f53e6be5c22c136198eb572f2b2e8242d343f546c9e85e0f0ef53b60b4",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.442,
@@ -450,12 +450,12 @@
       ]
     },
     "role": "farm",
-    "sha256": "ea1c194257a2a8d79a79c7ec40b8ee1c855d8ee56166f799b425f3d2e5873274",
+    "sha256": "603d80f23c4c7b87edb228066e5ccb23edbd47073fdae8be86975798399a4cf0",
     "size": [
       2.0,
       3.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.108,
@@ -515,12 +515,12 @@
       ]
     },
     "role": "well",
-    "sha256": "05be0346fc3432ea9b4c217d3d5db96d34703153e82ba32a1379c35e800a08af",
+    "sha256": "089b0c30928b3e319aa60b689bf85720bdedcd0ab5c077049ab43bb7409b5232",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.5298,
@@ -575,12 +575,12 @@
       ]
     },
     "role": "mill",
-    "sha256": "808cccf01958cc160c1f060ff69263fcb07051858a36e9ff5b3e1bd5bd412f33",
+    "sha256": "4ed0e8d1e3e4fa66830f158f2acd0f8265752a0db38bcb3795540ee14860cfe9",
     "size": [
       1.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.0333,
@@ -633,12 +633,12 @@
       ]
     },
     "role": "bakery",
-    "sha256": "e9073a0e6421562e37cb4537f981e1566c0c4a80facd93e096f7e24cea5ab474",
+    "sha256": "f7ba1cc799bf512761086ebd231c391958ccb46cad6454ff2c74652a89d48b0f",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.7133,
@@ -704,12 +704,12 @@
       ]
     },
     "role": "brewery",
-    "sha256": "67c940693e6452dae7ff2b45a2c11a99ede2c582c7bf838d15b39ecc39e82c83",
+    "sha256": "9669743cbecdd1ec8282eb4f31f1d636bee8bddd35d2cb931b6f1c4c34a21af6",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.6226,
@@ -775,12 +775,12 @@
       ]
     },
     "role": "pig",
-    "sha256": "1dfb357a70fd9cf8a109f6d97a5da229370df3d856730c55ce128cfbc0822289",
+    "sha256": "8dcfe18d03181f58158dfea6ebfa4353e7e078c8bec3baa84df60ced4bdcb479",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9211,
@@ -839,12 +839,12 @@
       ]
     },
     "role": "geo",
-    "sha256": "8c636d68f501649d8fa2df48b73e177504f56d7561817088b11529fba381e38b",
+    "sha256": "50d4c20e832324c5ae8d0da702ee6f408214826f2a56737080ead2c7ada5a7cc",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3589,
@@ -904,12 +904,12 @@
       ]
     },
     "role": "coal",
-    "sha256": "05708008c481c92d1512822563d88d950b507b7cf8fd4b982fb09cbfcc86c31b",
+    "sha256": "da8a0770b09a8e821aa3e67e2373e55a3933515fe65b7031cd95d55307dcdcdb",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3094,
@@ -969,12 +969,12 @@
       ]
     },
     "role": "iron",
-    "sha256": "3907b2685a1ab251d408cafa40637a88237a9ce6fe9a373bf73814561d19410e",
+    "sha256": "014843a959a13606b9ca561263f5543b028bcd3ea5a54b0161245a3c18e3762d",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3819,
@@ -1034,12 +1034,12 @@
       ]
     },
     "role": "gold",
-    "sha256": "85bb551df73cb52ff55cef39b42482f1456de96d2799e7197a57a7232ad6d0e2",
+    "sha256": "b3d74d904d61ee37a3b50113aae8683e361837147a17235416312619f0c731ec",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3457,
@@ -1105,12 +1105,12 @@
       ]
     },
     "role": "smelter",
-    "sha256": "ca5cddf6318c1e4137f77c137854c82a2ec284a2332e7d7c336012b8e26cce4a",
+    "sha256": "36d1487a01538d1b6292ae3a9787ebb6b58252a6fb1910bba17b4c8f7e6a23e5",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9489,
@@ -1177,12 +1177,12 @@
       ]
     },
     "role": "smith",
-    "sha256": "c58027f250e02f4cdfe1ea6454954b2eb45eb6048533ab43b3932bc487f63496",
+    "sha256": "cd3b9764c1a242dcfc5e05167c3e9902f8833fb0b70b958321e184cfc6ec85f4",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4753,
@@ -1248,12 +1248,12 @@
       ]
     },
     "role": "armory",
-    "sha256": "62c947bb73fa77857b38bca80095407bd2d510cfeb56ba2441a1a4588d466735",
+    "sha256": "b3316ee0482af940d1e2259fc723088d85fb16001f1ede0bf5966b52cd12ea24",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4722,
@@ -1319,12 +1319,12 @@
       ]
     },
     "role": "mint",
-    "sha256": "68bf2ed0cff937689b5b91318646084c518b4f7c7a6d6be1de28dbf7f74d4932",
+    "sha256": "959a47d4060bb5f04e3c07bd1fae50bbde698112bed55beb1d27a6031d86981f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.567,
@@ -1390,12 +1390,12 @@
       ]
     },
     "role": "barracks",
-    "sha256": "e13ed2dafe7e750aa9b046517038b9579f0ec1bc0101d15f261afd6f2ce2e3e3",
+    "sha256": "821675ecc4a380dd4f43d10fbe5a184441dfed1221188d9f959d41acc78d81eb",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.1468,
@@ -1457,12 +1457,12 @@
       ]
     },
     "role": "tower",
-    "sha256": "de456777565e8a64ed42275288c8ef44ecc9d6c86107177c01aec2b9d918d339",
+    "sha256": "2962eafcb253a8a96c31b7c522c4dc2ef8a6f99cd23ff6fee43b4f9064cf2e6e",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.9427,
@@ -1522,12 +1522,12 @@
       ]
     },
     "role": "graniteMine",
-    "sha256": "bbbac4778072b8a08a5e92c81bcd883d95678b9b3ce8c8b68f1938dea45e6aa2",
+    "sha256": "00b99c37d021e1be9c39a52b126ea3c09c3f73020fc314daa3ddf25532a74fb1",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3972,
@@ -1587,12 +1587,12 @@
       ]
     },
     "role": "saltMine",
-    "sha256": "20d0ed3545c411b79b7f6e59d222ac86689b84431e940250af115a61a67cc49e",
+    "sha256": "a214922eed05a3fc869c4aca6421cbdd9c0ac62ed5cf8ee110ac2dbf41da4e0a",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3249,
@@ -1652,12 +1652,12 @@
       ]
     },
     "role": "gemMine",
-    "sha256": "c6479e070465d6c412149004c5c768f34b8251c057bedea8cf72b12f084c9f44",
+    "sha256": "6b8e37decf02455740336f5efd0efa57e7a4324b1d4e273559e4f57339620f0f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3923,
@@ -1724,12 +1724,12 @@
       ]
     },
     "role": "hunter",
-    "sha256": "85dacf53739df1f43f9d05d534e098f8dce3610867015f61da3bc2d580ffe858",
+    "sha256": "492c6c2d289a147045e6d91d6a7d444db8eae64cd7157ffecc9db6a7ce0f1fd6",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.4824,
@@ -1795,12 +1795,12 @@
       ]
     },
     "role": "curing",
-    "sha256": "7a5253c0b429857166b110b3284b949f6f2dd2802939b24b611b9e7146259346",
+    "sha256": "882bc252b047d8e6245ac6f3a2e387fb2ab69b3e452484f424c79b1b2f84febb",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.531,
@@ -1869,12 +1869,12 @@
       ]
     },
     "role": "oxstable",
-    "sha256": "0e0959bbc3828eb725498c023c3e286aab3b383d2bd10bf4f58e043c9f8ec0a8",
+    "sha256": "1bfbd94fb6445761fa5387b09bdf067b1b7e623ea12ef60350e1529a48c5cc7c",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9154,
@@ -1940,12 +1940,12 @@
       ]
     },
     "role": "crossbow",
-    "sha256": "a3bcc93238d32b0517993672720cf7152538dd712649f43f6823aa70a9e1beff",
+    "sha256": "2b8dca4013c20775a82e53304d12498810fc56cccbb1a095455cd5c3d9aa1065",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.5261,
@@ -2011,12 +2011,12 @@
       ]
     },
     "role": "guardhut",
-    "sha256": "bb7285ac37e9cdc26e7c2de17d70d54f27a690ebdf8f95407bef4fdcfc6c8091",
+    "sha256": "ca2d969be5b16ff8856340530787074d77ed7d6378ad0a6b7ce8215289d05326",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.4646,
@@ -2082,12 +2082,12 @@
       ]
     },
     "role": "fortress",
-    "sha256": "42982004295717d227713a24b03006034abd06ec91a6619496364add5a757210",
+    "sha256": "b49302a4305635bf5694bd4f7a86690520b435ef910fdacd977fa221dbec7409",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.1345,
@@ -2148,12 +2148,12 @@
       ]
     },
     "role": "scouttower",
-    "sha256": "5aa82e8eedb0aec71a47f144ba3f4e3d93185310facad2d5bfed30d5eb4c4a91",
+    "sha256": "7192ef24a263c2a29324121b81a540192baff6f5c885143c91055d88df59ffe5",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.3889,
@@ -2220,12 +2220,12 @@
       ]
     },
     "role": "butcher",
-    "sha256": "738a073fcab8437d96e047556ca27884b1710433c5dc03f871488e64af967bc3",
+    "sha256": "e098b06803903dfc6a68ef2851ce7ffffa7e27d79f40377f9da95cd7fafc9441",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9522,
@@ -2292,12 +2292,12 @@
       ]
     },
     "role": "hq",
-    "sha256": "672d231c7e83f8da215e4864d93dda584502d5154f97a0c00e7d264d6a59be1a",
+    "sha256": "2894a17b11c9e328271061b21af42ce658a62c2e31c614e1ef801dcf85cd01d2",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.0705,
@@ -2364,12 +2364,12 @@
       ]
     },
     "role": "wood",
-    "sha256": "1233a920ea200f33a57994a2c166ed879e61c4de1ec7e849e3a1074031880304",
+    "sha256": "fd3f46681c4cd5fd0e94f2a63f595497d289fe07b217adddb11aad27655099fe",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3709,
@@ -2437,12 +2437,12 @@
       ]
     },
     "role": "forester",
-    "sha256": "9b4f96bb039643af2c0648104bfdcfe4795c7ae77501e3f13f6c7974afe3a908",
+    "sha256": "b4fb7f14a90238ca836ba2d0209d7a02be430f74d71cf3ef8e5fd43657821405",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.4472,
@@ -2511,12 +2511,12 @@
       ]
     },
     "role": "sawmill",
-    "sha256": "6c45432e3527547dfb7e6d3a22d4b982d6989cf5f0b05f67c696040142a46b73",
+    "sha256": "78a787da7a5e449ce123ce1e79af3a468b5e4a736e3518805713cd748c468959",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4472,
@@ -2575,12 +2575,12 @@
       ]
     },
     "role": "quarry",
-    "sha256": "c69b876df176cc401aa13bfc73e612f910d499e8e1281a2f24c9a4979bc8364c",
+    "sha256": "f81c3e63c60a329ad734455d9aa1fb5efe8400fea6651375e9a8149df4c3a35a",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3951,
@@ -2647,12 +2647,12 @@
       ]
     },
     "role": "fish",
-    "sha256": "452e204f5873451d8cbc3bbaeb97c7002fdc8fe33e60d10d0c87f9d1f1689002",
+    "sha256": "c39690704c8720296c1be55172899778ac8e16abb83c4c9475bdbe71be5de260",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3973,
@@ -2720,12 +2720,12 @@
       ]
     },
     "role": "farm",
-    "sha256": "2f9613fe92c1a26cdbab6343b5abb8fe49642f1ca85969ce2aef6ee921ccf4c8",
+    "sha256": "32834353ec2c34136261b0d5ca16d57d3678eadcbdcb300bbbc2a29e8858d73a",
     "size": [
       2.0,
       3.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.012,
@@ -2785,12 +2785,12 @@
       ]
     },
     "role": "well",
-    "sha256": "64c66dc0e44ed9b488478b9f8e125e13e99797b621da3d39a97afc38a2acc810",
+    "sha256": "659c3f5a10e98d9c738f031628f1c07dcafcf1c736a0c6938f083881f7e95dca",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.5298,
@@ -2853,12 +2853,12 @@
       ]
     },
     "role": "mill",
-    "sha256": "1b9179953b9f5b42e0b23dfae7c2eeaa269a898ecfff3f729f2c9b17f4ab2ca3",
+    "sha256": "334cb82e1c2e30218634a3e3ac0b09b55c6a657a4a68543c44d23d1a8d13b232",
     "size": [
       1.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.7709,
@@ -2926,12 +2926,12 @@
       ]
     },
     "role": "bakery",
-    "sha256": "cf50ff5cf4ffe439816fd6d52826614b67b51de0b9e96c218546cd6cf20dfd8b",
+    "sha256": "d75454958ae25f31ccdbb27484487f6cfc70bd5b9e4d66da585b88138d62175d",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4692,
@@ -2998,12 +2998,12 @@
       ]
     },
     "role": "pig",
-    "sha256": "0d2217d90289d052f7a6f0ccad1a7e1f791c984e840e84a505498633c3cdac7a",
+    "sha256": "19a6a6db5d4938f4c80d249ebd404f80abcc893690a009fb76f24f3566368084",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.8232,
@@ -3070,12 +3070,12 @@
       ]
     },
     "role": "distillery",
-    "sha256": "c8510f8ba02e99df4ca033eb73ac461949a4db4d3622aa89ac569b260ac917e6",
+    "sha256": "f6de89da396d5d53182f464df63b82f4570cad2c2889a63a6675a2431332f1dd",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.5801,
@@ -3142,12 +3142,12 @@
       ]
     },
     "role": "sheep",
-    "sha256": "1cb56835cd934fb0f972682cedb54efa3692939039219e3b438e9528d25f4a9b",
+    "sha256": "8dd16a6aa74548c1c848a8ab29d8d213bb9bee0ca4ac6d508328f3596d2a9c83",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.8232,
@@ -3214,12 +3214,12 @@
       ]
     },
     "role": "weaver",
-    "sha256": "713b538d19688de555a21f95261da580a6e264e53bff6268cde167b0ae87b274",
+    "sha256": "e86d65ba90d4779fd2d2009694aac210dfdd78b4448107855f4dae172c23a634",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4762,
@@ -3278,12 +3278,12 @@
       ]
     },
     "role": "geo",
-    "sha256": "c429cfbfa01b5d2c56501bc78a6cfe883ea5d1f6fbef23f221905ab3ae32d69b",
+    "sha256": "facc94932d7666b3a94b3e72e55b96e4bc93e1eb28c4335e62349c3f85f59372",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3589,
@@ -3343,12 +3343,12 @@
       ]
     },
     "role": "coal",
-    "sha256": "94f51d4714641d89d1ea93e801ff1982cfc270e8fb7bffb95e6f7c75fc63e9fd",
+    "sha256": "77404e39993a8224ef952b136954583c1270ee0b97a9765ba6f3f84a63c78bee",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3094,
@@ -3408,12 +3408,12 @@
       ]
     },
     "role": "iron",
-    "sha256": "42c5d106313a5ee5a83f7159054a7630eebb6e65e5d7d5e10bdc4bdedef4e056",
+    "sha256": "82dd4f13247ef5e5e2f83b6828d453b0e215a3e836d895c2689d4374520df37c",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3819,
@@ -3473,12 +3473,12 @@
       ]
     },
     "role": "gold",
-    "sha256": "9b797b47a36cd3c6bd84071a666b689e76808e9dd7c0c3ddc23af5da9a224918",
+    "sha256": "1252ad892b90173447f8a31cb0dccf615491e3bb7819a1c08048267e7d75e175",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3457,
@@ -3545,12 +3545,12 @@
       ]
     },
     "role": "smelter",
-    "sha256": "de0cac3e2be6548263dcf704d117b19d08ef9ed33e427b0bbf1fa9bd1f2ff983",
+    "sha256": "6050e02d74b20de1bb3419e6bf54f74a20253888c79f020abddb0c2d05842a89",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9489,
@@ -3618,12 +3618,12 @@
       ]
     },
     "role": "smith",
-    "sha256": "af7f63022b85514b6388a63e20445e2cad1898352d4b214e48dbfc2b4c6bad88",
+    "sha256": "f1e2200ef35343c05af1d5ea2c81f387eeaf56dc96b7d142b6ac29a8a8044486",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4753,
@@ -3690,12 +3690,12 @@
       ]
     },
     "role": "armory",
-    "sha256": "d23c16be082b68030c622936b115b2e1450fe1ac428581ed703d221cbbdd8fac",
+    "sha256": "36d9b876f9d7b77a0d199516d6ba5a98d06923b90cae4163dfb1deb9cc7797b6",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.423,
@@ -3762,12 +3762,12 @@
       ]
     },
     "role": "mint",
-    "sha256": "8c6ef9040c4d48c6d0abddccf9f78b8cbcd732b1637862a0e6967274743ef7ed",
+    "sha256": "d1287122de373a848c439754acfad98a76a8ae5941054148472df60b4e3263cd",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.567,
@@ -3834,12 +3834,12 @@
       ]
     },
     "role": "barracks",
-    "sha256": "b433c551990a3e34588914f97b41d7ca08fd5d862bf8818e35fe13a67f169aa4",
+    "sha256": "62b34a5907a10cdb3f6ee248977ce87730dadc266ef30473a01764890a86a6f2",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.0071,
@@ -3901,12 +3901,12 @@
       ]
     },
     "role": "tower",
-    "sha256": "a4d0a1517d8948d12daee3b935a2ac6a9f683b788e33914c9619378a4ddc4315",
+    "sha256": "28ab14dd3da17ac9abd5b53fae1354f6180faf9cdd91e4114086295543be3090",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.9427,
@@ -3966,12 +3966,12 @@
       ]
     },
     "role": "graniteMine",
-    "sha256": "59c44e70f93ceae125b571796df903f0f5456b46f36ffded36363c4ef854bf79",
+    "sha256": "7df143ee9350206b3a6cb5e738726ceb4058c5afe3368e3a5cfa5001f5bf616a",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3972,
@@ -4031,12 +4031,12 @@
       ]
     },
     "role": "saltMine",
-    "sha256": "ce2a158e2d9268f2ed29779c5464ba0db908db43da3689fda2987a694e076328",
+    "sha256": "e70dea7ffaa09f68d43e39d39d63a9b12237b7f38a5cd4927b6e673cff00281b",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3249,
@@ -4096,12 +4096,12 @@
       ]
     },
     "role": "gemMine",
-    "sha256": "89ee14eb3fed5cabf17e9e21d73965d2f19c3653616542d009ddcdd735566f78",
+    "sha256": "8ec824544fb27d361fa8a9c803a2ba742cb5ab238a8c8bef2c3cd28adeb5c140",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3923,
@@ -4168,12 +4168,12 @@
       ]
     },
     "role": "curing",
-    "sha256": "b5128da99db218ca18af7db6d71b210c1a6495e8787f28ec75df53c1106dee6a",
+    "sha256": "01194ba0eebadbeec46bcb10c770e9cc963017368f4e1a1e72caf49b545f4fe5",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4762,
@@ -4240,12 +4240,12 @@
       ]
     },
     "role": "shepherd",
-    "sha256": "2fde47eeace106d4c03249f1ba7785c2263e2105c3f3d1c95b3cdfe715e63a8b",
+    "sha256": "996632c9c82a2c27f38e4437cbab0aa51fd515e72b46d171ac2a04ab6f8adedc",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3876,
@@ -4312,12 +4312,12 @@
       ]
     },
     "role": "guardhut",
-    "sha256": "c997973de99a76745e1d1170fc405bbb9cf9d64f325f88f6cbb589c424e2a0ba",
+    "sha256": "2093014bec608732c12ffb97e4a3a29a775aab33ff9f5eb9172963d498456dbe",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.4162,
@@ -4384,12 +4384,12 @@
       ]
     },
     "role": "fortress",
-    "sha256": "95ce75eac5ee23d5405e97e2e470fdf8dc7ee74d5950c38c4a08b2f780b7c3e5",
+    "sha256": "c45433e399eaf9369cc2b4d1d274563bc7e889c3b34a35343d0e4b2ee82a35dc",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.0304,
@@ -4450,12 +4450,12 @@
       ]
     },
     "role": "scouttower",
-    "sha256": "389aa2eda93f9eda1b6b98ae7488f8c6b1ab771b8d56df21d2b1e979804e53ff",
+    "sha256": "767377a6bd825428b4fe5a493fbe2a0070c047bbcb3dcf7b95262674ed10f9f4",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.3889,
@@ -4523,12 +4523,12 @@
       ]
     },
     "role": "butcher",
-    "sha256": "0da99ae0b78f248274bd74599c1464c0cac0b3447bec047ae16682961556e63d",
+    "sha256": "8e0aba6ca9815ce2823b732e3207f92efa404683d2064ee3b26754140a70722d",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.8517,
@@ -4593,12 +4593,12 @@
       ]
     },
     "role": "hq",
-    "sha256": "2810a2fa3afccc1e6e16f57a46115bfa92d45dd4c17e1e158e16e346b3d2439c",
+    "sha256": "54a705f4707c1bc4693f7769e34b71b39544b9f66867ac195e9f1c16a1c33535",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9383,
@@ -4663,12 +4663,12 @@
       ]
     },
     "role": "wood",
-    "sha256": "96ac02c2356d13fa39c329ac6c75b9f96974662b6f9d148493699474854b100d",
+    "sha256": "b2d614fadb4a301f39ee1af698a46ba00f5c42f70ec3d2d3ae10544621ad223a",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3481,
@@ -4727,12 +4727,12 @@
       ]
     },
     "role": "quarry",
-    "sha256": "df840d9bdd3304a6b277288886d1fff4894d8700397128595ecb3e2229cb85a9",
+    "sha256": "25405b1df93b1d2b5b37f868cfedecffad72d270145c03c93f44161db3d30186",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3951,
@@ -4797,12 +4797,12 @@
       ]
     },
     "role": "clay",
-    "sha256": "75cdddfed1a75ba7351f22210cd4064071002aeb7ce9d043b650e167f5218994",
+    "sha256": "05fc4ca643b5ab67ab9b65e04b34161c6623b27ce63ab4617da9c256e29fffc2",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.2946,
@@ -4867,12 +4867,12 @@
       ]
     },
     "role": "fish",
-    "sha256": "7edf079ddf8cf724128dc5a4f6698d968df72eb45d880d4b3948d96c9921a5c8",
+    "sha256": "9a4351b1d814649d1bbb9babda0f45a654231e87619bb910eeac3a4f6e2f23d8",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3555,
@@ -4937,12 +4937,12 @@
       ]
     },
     "role": "farm",
-    "sha256": "d0fefb71597a20b9b1ab6b43ff405c841c35b7aa3bec1c870d9e3ddc986f4fa3",
+    "sha256": "53880473ad0401fd58bf5f484770d617fc2ab9cf8b7605bac0832be96062b529",
     "size": [
       2.0,
       3.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9018,
@@ -5002,12 +5002,12 @@
       ]
     },
     "role": "well",
-    "sha256": "993b43df4555ac9994b803aecd978a42418bc09bf3e65653e56b28af151b6f2c",
+    "sha256": "698b63df13a0bb6a0ad7d551ee15310aa3d22bbf00cacc3d113b0802493a5971",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.5298,
@@ -5072,12 +5072,12 @@
       ]
     },
     "role": "bakery",
-    "sha256": "db71bfb3d0112facf81bacf039dd06ab4db37d9435d3470a765085d2015db000",
+    "sha256": "e98c554915fd6fab5c7ad1a3c3554c2c0585f506fcbe24d40963752abb3729f9",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4351,
@@ -5142,12 +5142,12 @@
       ]
     },
     "role": "dairy",
-    "sha256": "058b5d6bba3bce6307edf72f4d4c370b7caaa1fa099070d2c99ac73aeac9bdf8",
+    "sha256": "04b3fe425b222a5605ea03f1ed7521e5b417d55ef9593843c3a065cfbe2d2c32",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.6896,
@@ -5212,12 +5212,12 @@
       ]
     },
     "role": "cheese",
-    "sha256": "e61d8b8b7372a38e6b32b7b3f8015c7131ff9238b658bee275b0a362f5f4171d",
+    "sha256": "34779a3f876f76fb785fe5ca64ccc28c92c30f687c64384f15da1f7c80acbb3e",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3949,
@@ -5276,12 +5276,12 @@
       ]
     },
     "role": "geo",
-    "sha256": "24c38961519795d3e84e5163bb16a2806d1cbfc6ba61afc0c2fa58bd2cffd7a7",
+    "sha256": "6c436066f94bd3d810965761d3bf9003865d26aa4699b9e561b6b210b8dbf3a0",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3589,
@@ -5341,12 +5341,12 @@
       ]
     },
     "role": "coal",
-    "sha256": "8400e6efe820e50d853f8bad1e0f646bf599f14ff97385589438ca0066e85221",
+    "sha256": "8ac47c18f2faff27a3e7a5dfdeeb65ae92ac8102779762674267e25b7e1d3fa2",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3094,
@@ -5406,12 +5406,12 @@
       ]
     },
     "role": "iron",
-    "sha256": "4d40be58d2c27f215298e6abd8eb9273180dcae0e50e52e65884ffbeb352a2d7",
+    "sha256": "59f9f87f8c0550a1b9fa23a77dd30202bd92767e2e916b0f02061ab92672de03",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3819,
@@ -5471,12 +5471,12 @@
       ]
     },
     "role": "gold",
-    "sha256": "c53d241044971cc7e928484cf73d4e8d75242115301acff18a122be02fa17d1e",
+    "sha256": "73116f491498fef920d64db6a8fecc3aafcdd02174d6ff93cd67d80fe1341b68",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3457,
@@ -5541,12 +5541,12 @@
       ]
     },
     "role": "smelter",
-    "sha256": "52ffd8e7305e74da1d77e202070450e58ac4fe70a422c491026bd24a4eb003cf",
+    "sha256": "1101f71eb0ee7946f0ba22e7b7e886d04198fea9b82c083381531d9cec82ba3f",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9489,
@@ -5611,12 +5611,12 @@
       ]
     },
     "role": "smith",
-    "sha256": "f95540d4d7ba48d83cbf531ed0e03bdb1a2a5fce11d950d9212a1643334f021a",
+    "sha256": "767596809193993e71987b387a43a38e41438d9ac2f6c4ca890d244dcaf88f83",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4753,
@@ -5681,12 +5681,12 @@
       ]
     },
     "role": "armory",
-    "sha256": "b907c611ac92ed6474fda312a2795bf35b5eafbeea2a283f571ae8c83e42b6bb",
+    "sha256": "6463f03648bb9756f4d9492ef7a060e3ad0329e6cf1219a89d448498482e7e4c",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4095,
@@ -5752,12 +5752,12 @@
       ]
     },
     "role": "mint",
-    "sha256": "ea9145c4d27890f4d5074986138c7d8a26c8bc75b4d79c1339cdeccd53d20d47",
+    "sha256": "e322c0d6bcc2ae5949ce3c9e07496de57cc53b4f249e93f281129002641c8e7b",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.567,
@@ -5822,12 +5822,12 @@
       ]
     },
     "role": "barracks",
-    "sha256": "f0a4461916ca8a9cdebbe6ce403399a87607b881ba625bef451969d0ea1f24e6",
+    "sha256": "b85c70fa608013c9a3266bcef0aaef23a4c06dacb48ae4f5c3027236e6878711",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.7787,
@@ -5889,12 +5889,12 @@
       ]
     },
     "role": "tower",
-    "sha256": "c4ec486bc398057f166955dd2d7ad96b776b568f9f2cd764c9ceaba0f101f2fb",
+    "sha256": "f0784ec0203cd31b8447a83ff6dbb07a3636ce1682b05a034b241f08a232355b",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.9427,
@@ -5954,12 +5954,12 @@
       ]
     },
     "role": "graniteMine",
-    "sha256": "e65bddd3561f92531c325ae7ea0bf540177f4e9914dc1983c98adf38aeff90ba",
+    "sha256": "5155e4ae2b4722fd264bee14c963d79c7a2f86e0318f38c9dad5cca8d48bb57f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3972,
@@ -6019,12 +6019,12 @@
       ]
     },
     "role": "saltMine",
-    "sha256": "aec286db705099b7b7cd7052023dcb90465457d63bd5c745fa8b150d9df8f324",
+    "sha256": "fd26cfab737d7969a0e6c18e84a96439384b968eb1d94e2e764ef86ead321db6",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3249,
@@ -6084,12 +6084,12 @@
       ]
     },
     "role": "gemMine",
-    "sha256": "51b29192ec0820675a89c24580faa72f2bb1256994d85eef17852436e414b79f",
+    "sha256": "7e504b50decf6cd7535f0aa580370bb1ccfc3807d1d5e2c70fa1254cfb8dce56",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3923,
@@ -6155,12 +6155,12 @@
       ]
     },
     "role": "hunter",
-    "sha256": "478ffe040f51bbf5535531aef05381c7e0e8af9ce398a65bbbfb3eb7c6f1b012",
+    "sha256": "b666ff8ca47d5c6d8a75d3619c01e714dbe95c46818b38f2eaa9b70d24b17ac4",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3675,
@@ -6225,12 +6225,12 @@
       ]
     },
     "role": "curing",
-    "sha256": "40436a0de41cd197040fef78245cc9578c1b8f30496224c2fe571f034f2290da",
+    "sha256": "f03c31cf9db74ec12f63f0a06560b4b73dfe2b0f8d04da7d7ddf405f20eb8817",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4061,
@@ -6295,12 +6295,12 @@
       ]
     },
     "role": "brickworks",
-    "sha256": "677da49f550df8ed74d2c00b9dab5ae8cad8000712c1c7c78cc63f7384102c51",
+    "sha256": "2e932b29a039e2b91191e1dfd2796c04e60e251d6852af03615fcc0c1e5094c2",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4071,
@@ -6366,12 +6366,12 @@
       ]
     },
     "role": "tannery",
-    "sha256": "7dc5d840fb4e872febc051f895da9efdcd87ea78555c2bac6bedd5cde1f750aa",
+    "sha256": "7a6101854875623b7abd03bcbe9aaca92c6b839355bc3eae1a71be362c2d25bc",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4061,
@@ -6436,12 +6436,12 @@
       ]
     },
     "role": "bowmaker",
-    "sha256": "348dff2cd358e431a9e89545d1a79ae537c2ec74dc332575120401c6b6179095",
+    "sha256": "815867fb5a4e5f6f3f12b7e74251eddf3fcddbd6eacfde9ca6946285660cbd51",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.4061,
@@ -6502,12 +6502,12 @@
       ]
     },
     "role": "irrigation",
-    "sha256": "6fd76728b3cbe259a620ba3ff3ddf23b5d87d6dd4d957ba784555b7505178ba1",
+    "sha256": "5523418c4630c60527861cea01b964fb600eac56f1c52c7be7dda62d43b5bf8f",
     "size": [
       2.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.5458,
@@ -6572,12 +6572,12 @@
       ]
     },
     "role": "guardhut",
-    "sha256": "15fab9da2fdcfbf0bc34f6bd7b93d3b808136b7e46ba0a6b963d7b1646f65af9",
+    "sha256": "8fa93e25cc9f8781d8bf593427370222190ffef047fadd4ef7769085c59b5c72",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       0.3636,
@@ -6644,12 +6644,12 @@
       ]
     },
     "role": "fortress",
-    "sha256": "3e86af995f4f18a263d7fc546fbd0b32db7ab4a572145a619f73104e2de49d73",
+    "sha256": "81c987d91752668e1699389c0c10c80653d3baf4ef4b1665fc6fa9d34f67e992",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       0.9752,
@@ -6710,12 +6710,12 @@
       ]
     },
     "role": "scouttower",
-    "sha256": "8eb9927a5f71668bb3019d14e98e80715ae0d38469d958f8cba36e091a5bd98b",
+    "sha256": "80b5ef81cb13017616c652f1abe7dd7cfe209ece2e8b0947a6432f2040ce37c2",
     "size": [
       1.0,
       1.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.3889,
@@ -6753,12 +6753,12 @@
       ]
     },
     "role": "house",
-    "sha256": "c209405bd89add635bbac043c49cceec4e867ec5c10d382e723f17d58bf7e145",
+    "sha256": "594f08b44f4291a8c46fb41fc56d80d7987a34d0666814f7d60d4b39d7a8fff1",
     "size": [
       1.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.2421,
@@ -6796,12 +6796,12 @@
       ]
     },
     "role": "port",
-    "sha256": "25d3029eb66dd9875326f6f7f64459a61a14d52457a6b1d1781c3d12d68bfcbc",
+    "sha256": "0c61201aa95163cded117d2e36c6e9a1d7b6784e03a65e3c11582b64d37e568d",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.7514,
@@ -6839,12 +6839,12 @@
       ]
     },
     "role": "shipyard",
-    "sha256": "f75854adb0208cec784f0aebbd5b5c3eb470ca576efcc1df14197bcd36d0a174",
+    "sha256": "b87ec5f89cb5013d16ae2f8c0b70d095df22511e1c9cbd751fd78f7485ebffb3",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.7514,
@@ -6882,12 +6882,12 @@
       ]
     },
     "role": "shrine",
-    "sha256": "46237180acfed96b33922400023047f5ff8b9ca2190842b28fa6de7c1c06bb5a",
+    "sha256": "336a5cf7e6b67d070cf44742ed6d90c1fcc2eaf04823762d59da93839b82363c",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       2.5663,
@@ -6925,12 +6925,12 @@
       ]
     },
     "role": "storage",
-    "sha256": "5d7badd2e057bc5e69abe86460db4ba428fdb1a59ffd644b1b94ac16bd78693a",
+    "sha256": "a7cf01273c3bfc5d84509c6e3e44b5573dfb8244b9c9548acbc48fd9722c6cf5",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.6498,
@@ -6968,12 +6968,12 @@
       ]
     },
     "role": "house",
-    "sha256": "6d2a15cd034cb02182e88879b47305634d2fb70a5ee26a337662d847e7dca681",
+    "sha256": "7b4a643155a8269f83ccffa6ec9211c0bfb9a958a1ed2d3f35405c3baebb8a48",
     "size": [
       1.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.2421,
@@ -7011,12 +7011,12 @@
       ]
     },
     "role": "port",
-    "sha256": "e671b5dca5bec091f70c663b76172ce4d670cf7be44fd3705b9ad563d5891837",
+    "sha256": "9196275170719ea5ef30635c97e9f55bb92beaadf1467e1a0f4f3e52173f7a0d",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.7817,
@@ -7054,12 +7054,12 @@
       ]
     },
     "role": "shipyard",
-    "sha256": "9e05cbaf8dd94e2cdcdb31114696d1e1e544e94ec7f0de9c10c5b60cf39a5576",
+    "sha256": "80a9b28b50bb54a0ed276dbd5a57003419cdbd60c153dda740d66b65b7d255e3",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.7817,
@@ -7097,12 +7097,12 @@
       ]
     },
     "role": "shrine",
-    "sha256": "84c6c32061a776c93017fe4c4b9845c2fdd10a83d528bbe0a24fb07b7955b8fa",
+    "sha256": "79ffb293a2a810f344b50dccbd42700a77844191e108561a859aed777f160b90",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       2.5663,
@@ -7140,12 +7140,12 @@
       ]
     },
     "role": "storage",
-    "sha256": "441aacdaa7e737716288b41cedeefbd87b247aa6ca3dd47f09c9a3269edc20f6",
+    "sha256": "9b90b2cb949245ec8802563a169bb3fd76c73b314b3569eace19b71e92d89c58",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.7778,
@@ -7183,12 +7183,12 @@
       ]
     },
     "role": "house",
-    "sha256": "65cfb5c9aa8601186b68e2d850cd670175a453d02dc1f0cc75ec95fa8c1c69bd",
+    "sha256": "a7701b48eea37f4e7306b5f1551f41a6bd6b1961f5dcdafff5edce735823c225",
     "size": [
       1.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       0.84,
       1.2421,
@@ -7226,12 +7226,12 @@
       ]
     },
     "role": "port",
-    "sha256": "a6a0a430914254631887cf9fc9919a3e6174441f6b499f0072d4252cb2d57a5a",
+    "sha256": "558e21eab2e8bdd7cec522f5d2347b5215be6741ee9f48461179017e45b31342",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.7514,
@@ -7269,12 +7269,12 @@
       ]
     },
     "role": "shipyard",
-    "sha256": "780d96965a8faf203e15f63c3a244a8c0cb677e53ee7263868031c98b451f87e",
+    "sha256": "6974ead8c55410af351f4427e777f7fae7c065d33ec3c9b3e433c7c602014fa8",
     "size": [
       3.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       2.52,
       1.7514,
@@ -7312,12 +7312,12 @@
       ]
     },
     "role": "shrine",
-    "sha256": "3061a6f41eb3d224b8ce88eb5f4bdf3fa4b61808e9cf70941787bf1262061777",
+    "sha256": "22e9219ca4f6f6a5d2156bc1d4d44c994664b78f8ac1da3f013197637323c1b7",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       2.5663,
@@ -7355,12 +7355,12 @@
       ]
     },
     "role": "storage",
-    "sha256": "79d391c26ec5f31f1326963751e140a87a0493a6c34066a2fabeacd6b0279da0",
+    "sha256": "4205f4fe3e7e55d32c6d642596f84d368a30c30bfbf4dd694a12cfb0a3f9b06d",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       1.2658,
@@ -7429,12 +7429,12 @@
       ]
     },
     "role": "oxstable",
-    "sha256": "0653825a1a59ca13a45306155e2893a1d8cb39a0344eed559b8f099b3340a80f",
+    "sha256": "bac07c82748a0bd15ede5dde0c68a275c4b493fb3e0fadd9669cb71f97121726",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9154,
@@ -7503,12 +7503,12 @@
       ]
     },
     "role": "oxstable",
-    "sha256": "f90899fb4984c4aa8930930e7b169d989a32b08b25528fa1c3b7fc2c71c900d1",
+    "sha256": "30c36154c0f5826d17b198002df9e7f872ed7ac4bbce9521e67d6ce1855e55c3",
     "size": [
       2.0,
       2.0
     ],
-    "source": "near-photoreal Blender 4.2 + 512px Poly Haven CC0 PBR architectural model",
+    "source": "near-photoreal Blender 4.2 + shared Poly Haven CC0 PBR textures (1024px)",
     "target_m": [
       1.68,
       0.9154,
