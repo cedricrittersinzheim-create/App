@@ -46,6 +46,6 @@ func run():
 		var fingerprint=hash(v.get_texture().get_image().get_data())
 		assert(not fingerprints.has(fingerprint),key)
 		fingerprints[fingerprint]=key
-	assert(goods.size()==36 and total==113)
+	assert(goods.size()==36 and total==115)
 	print("M74_PASS unique ",goods.size())
 	quit()

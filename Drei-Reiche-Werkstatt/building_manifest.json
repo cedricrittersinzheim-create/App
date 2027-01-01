@@ -7387,10 +7387,10 @@
     ],
     "culture": "highland",
     "delivery": "alpine_oxstable.glb",
-    "depth": 3.33929014205933,
-    "height": 2.00703763961792,
+    "depth": 2.28999996185303,
+    "height": 1.90939998626709,
     "id": "building/highland/oxstable",
-    "lod1_target": 10000,
+    "lod1_target": 10000.0,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -7405,44 +7405,44 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 32,
+    "mesh_groups": 48,
     "moving_nodes": [
       "CartWheel"
     ],
     "name": "Ochsenstall",
-    "path": "assets_m8/alpine/oxstable.glb",
+    "path": "assets_m8/highland/oxstable.glb",
     "points": {
       "Entrance": [
-        0,
-        0,
+        0.0,
+        0.0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0,
+        0.0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0,
+        0.0,
         0.574
       ]
     },
     "role": "oxstable",
-    "sha256": "cc3f3e5a3664e6cd0965756e7751439390ea2cb710929632df96f5bb55e9ac7f",
+    "sha256": "9ec9aa4e10abb5b8caa0d80e56c201ae5d918af0ad528aa23fb463caf1d57620",
     "size": [
-      2,
-      2
+      2.0,
+      2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9154,
       1.64
     ],
-    "triangle_limit": 30000,
-    "triangles": 3348,
-    "width": 3.92590093612671
+    "triangle_limit": 30000.0,
+    "triangles": 3512,
+    "width": 2.57126688957214
   },
   {
     "bounds_blender": [
@@ -7461,10 +7461,10 @@
     ],
     "culture": "river",
     "delivery": "alpine_oxstable.glb",
-    "depth": 3.33929014205933,
-    "height": 2.00703763961792,
+    "depth": 2.28999996185303,
+    "height": 1.90939998626709,
     "id": "building/river/oxstable",
-    "lod1_target": 10000,
+    "lod1_target": 10000.0,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -7479,43 +7479,43 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 32,
+    "mesh_groups": 48,
     "moving_nodes": [
       "CartWheel"
     ],
     "name": "Ochsenstall",
-    "path": "assets_m8/alpine/oxstable.glb",
+    "path": "assets_m8/river/oxstable.glb",
     "points": {
       "Entrance": [
-        0,
-        0,
+        0.0,
+        0.0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0,
+        0.0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0,
+        0.0,
         0.574
       ]
     },
     "role": "oxstable",
-    "sha256": "cc3f3e5a3664e6cd0965756e7751439390ea2cb710929632df96f5bb55e9ac7f",
+    "sha256": "06910eeeb2aa7ac76ca5f14bd37cfbd89eddf82d8c725e8f3850c9824068d1b7",
     "size": [
-      2,
-      2
+      2.0,
+      2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9154,
       1.64
     ],
-    "triangle_limit": 30000,
-    "triangles": 3348,
-    "width": 3.92590093612671
+    "triangle_limit": 30000.0,
+    "triangles": 3512,
+    "width": 2.57126688957214
   }
 ]

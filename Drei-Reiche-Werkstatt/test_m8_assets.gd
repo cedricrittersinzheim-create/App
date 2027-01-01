@@ -53,7 +53,7 @@ func run():
 			mesh_nodes+=nodes;tris+=faces;max_nodes=maxi(max_nodes,nodes);max_tris=maxi(max_tris,faces)
 			node.free();total+=1
 	assert(offsets==0)
-	assert(total==113,"Catalogue coverage changed: "+str(total))
+	assert(total==115,"Catalogue coverage changed: "+str(total))
 	print("Imported LOD ",lod_count," pivot offsets ",offsets)
 	print("M8_ASSETS_PASS active=",total," unique_sha=",hashes.size()," actual_nodes_total=",mesh_nodes," tris_total=",tris," max_nodes=",max_nodes," max_tris=",max_tris)
 	quit()
