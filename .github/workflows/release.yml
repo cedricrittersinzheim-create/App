@@ -76,7 +76,7 @@ jobs:
           tail -n 30 /tmp/endless_test.log
           grep -q "ENDLESS_PASS" /tmp/endless_test.log
 
-      - name: Prepare project (restore extracted GLB textures if missing)
+      - name: Prepare project and verify shared and extracted GLB textures
         run: |
           set -euo pipefail
           chmod +x installer/prepare-export.sh

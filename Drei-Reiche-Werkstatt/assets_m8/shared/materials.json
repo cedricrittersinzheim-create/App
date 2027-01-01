@@ -1,0 +1,1454 @@
+{
+  "PR_AgedBrass": {
+    "doubleSided": true,
+    "name": "PR_AgedBrass",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.6800000071525574,
+        0.5199999809265137,
+        0.2199999988079071,
+        1
+      ],
+      "metallicFactor": 0.8799999952316284,
+      "roughnessFactor": 0.3400000035762787
+    }
+  },
+  "PR_AgedCopper": {
+    "doubleSided": true,
+    "name": "PR_AgedCopper",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.2999999523162842
+          ],
+          "scale": [
+            1.2999999523162842,
+            1.2999999523162842
+          ]
+        }
+      },
+      "file": "highland_roof_nor.jpg",
+      "scale": 1.2000000476837158
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.2999999523162842
+            ],
+            "scale": [
+              1.2999999523162842,
+              1.2999999523162842
+            ]
+          }
+        },
+        "file": "highland_roof_diff.jpg"
+      },
+      "metallicFactor": 0.41999998688697815,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.2999999523162842
+            ],
+            "scale": [
+              1.2999999523162842,
+              1.2999999523162842
+            ]
+          }
+        },
+        "file": "highland_roof_rough.jpg"
+      }
+    }
+  },
+  "PR_Canvas": {
+    "doubleSided": true,
+    "name": "PR_Canvas",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3999999761581421
+          ],
+          "scale": [
+            1.399999976158142,
+            1.399999976158142
+          ]
+        }
+      },
+      "file": "alpine_wall_nor.jpg",
+      "scale": 0.44999998807907104
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3999999761581421
+            ],
+            "scale": [
+              1.399999976158142,
+              1.399999976158142
+            ]
+          }
+        },
+        "file": "alpine_wall_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3999999761581421
+            ],
+            "scale": [
+              1.399999976158142,
+              1.399999976158142
+            ]
+          }
+        },
+        "file": "alpine_wall_rough.jpg"
+      }
+    }
+  },
+  "PR_DarkInterior": {
+    "doubleSided": true,
+    "name": "PR_DarkInterior",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.02500000037252903,
+        0.02199999988079071,
+        0.019999999552965164,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.9800000190734863
+    }
+  },
+  "PR_ForgeEmbers": {
+    "doubleSided": true,
+    "emissiveFactor": [
+      1,
+      0.2800000011920929,
+      0.029999999329447746
+    ],
+    "extensions": {
+      "KHR_materials_emissive_strength": {
+        "emissiveStrength": 2.5999999046325684
+      }
+    },
+    "name": "PR_ForgeEmbers",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.8799999952316284,
+        0.2199999988079071,
+        0.029999999329447746,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.7200000286102295
+    }
+  },
+  "PR_ForgedIron": {
+    "doubleSided": true,
+    "name": "PR_ForgedIron",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "iron_metal_nor.jpg",
+      "scale": 1.100000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "iron_metal_diff.jpg"
+      },
+      "metallicFactor": 0.8399999737739563,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "iron_metal_rough.jpg"
+      }
+    }
+  },
+  "PR_HayThatch": {
+    "doubleSided": true,
+    "name": "PR_HayThatch",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.25
+          ],
+          "scale": [
+            1.25,
+            1.25
+          ]
+        }
+      },
+      "file": "hay_thatch_nor.jpg",
+      "scale": 1.399999976158142
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "hay_thatch_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "hay_thatch_rough.jpg"
+      }
+    }
+  },
+  "PR_LeadedGlass": {
+    "doubleSided": true,
+    "emissiveFactor": [
+      0.06300000143051143,
+      0.03960000135898589,
+      0.016200001287460353
+    ],
+    "name": "PR_LeadedGlass",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.09000000357627869,
+        0.11999999731779099,
+        0.14000000059604645,
+        1
+      ],
+      "metallicFactor": 0.18000000715255737,
+      "roughnessFactor": 0.07000000029802322
+    }
+  },
+  "PR_Ore_coal": {
+    "doubleSided": true,
+    "name": "PR_Ore_coal",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.07999999821186066,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Ore_gemMine": {
+    "doubleSided": true,
+    "name": "PR_Ore_gemMine",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.07999999821186066,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Ore_gold": {
+    "doubleSided": true,
+    "name": "PR_Ore_gold",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.800000011920929,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Ore_graniteMine": {
+    "doubleSided": true,
+    "name": "PR_Ore_graniteMine",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.07999999821186066,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Ore_iron": {
+    "doubleSided": true,
+    "name": "PR_Ore_iron",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.800000011920929,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Ore_mine": {
+    "doubleSided": true,
+    "name": "PR_Ore_mine",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.07999999821186066,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Ore_saltMine": {
+    "doubleSided": true,
+    "name": "PR_Ore_saltMine",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.3500000238418579
+          ],
+          "scale": [
+            1.350000023841858,
+            1.350000023841858
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.350000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0.07999999821186066,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.3500000238418579
+            ],
+            "scale": [
+              1.350000023841858,
+              1.350000023841858
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_RockCliff": {
+    "doubleSided": true,
+    "name": "PR_RockCliff",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            0.19999998807907104
+          ],
+          "scale": [
+            0.800000011920929,
+            0.800000011920929
+          ]
+        }
+      },
+      "file": "rock_cliff_nor.jpg",
+      "scale": 1.600000023841858
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.19999998807907104
+            ],
+            "scale": [
+              0.800000011920929,
+              0.800000011920929
+            ]
+          }
+        },
+        "file": "rock_cliff_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.19999998807907104
+            ],
+            "scale": [
+              0.800000011920929,
+              0.800000011920929
+            ]
+          }
+        },
+        "file": "rock_cliff_rough.jpg"
+      }
+    }
+  },
+  "PR_Terracotta": {
+    "doubleSided": true,
+    "name": "PR_Terracotta",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.5
+          ],
+          "scale": [
+            1.5,
+            1.5
+          ]
+        }
+      },
+      "file": "alpine_roof_nor.jpg",
+      "scale": 1.2000000476837158
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.5
+            ],
+            "scale": [
+              1.5,
+              1.5
+            ]
+          }
+        },
+        "file": "alpine_roof_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.5
+            ],
+            "scale": [
+              1.5,
+              1.5
+            ]
+          }
+        },
+        "file": "alpine_roof_rough.jpg"
+      }
+    }
+  },
+  "PR_Water": {
+    "doubleSided": true,
+    "name": "PR_Water",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.07999999821186066,
+        0.20000000298023224,
+        0.23999999463558197,
+        1
+      ],
+      "metallicFactor": 0.05000000074505806,
+      "roughnessFactor": 0.05999999865889549
+    }
+  },
+  "PR_alpine_Banner": {
+    "doubleSided": true,
+    "name": "PR_alpine_Banner",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.14000000059604645,
+        0.2800000011920929,
+        0.12999999523162842,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284
+    }
+  },
+  "PR_alpine_Roof": {
+    "doubleSided": true,
+    "name": "PR_alpine_Roof",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.25
+          ],
+          "scale": [
+            1.25,
+            1.25
+          ]
+        }
+      },
+      "file": "alpine_roof_nor.jpg",
+      "scale": 1.5499999523162842
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "alpine_roof_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "alpine_roof_rough.jpg"
+      }
+    }
+  },
+  "PR_alpine_Stone": {
+    "doubleSided": true,
+    "name": "PR_alpine_Stone",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.04999995231628418
+          ],
+          "scale": [
+            1.0499999523162842,
+            1.0499999523162842
+          ]
+        }
+      },
+      "file": "alpine_stone_nor.jpg",
+      "scale": 1.5
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.04999995231628418
+            ],
+            "scale": [
+              1.0499999523162842,
+              1.0499999523162842
+            ]
+          }
+        },
+        "file": "alpine_stone_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.04999995231628418
+            ],
+            "scale": [
+              1.0499999523162842,
+              1.0499999523162842
+            ]
+          }
+        },
+        "file": "alpine_stone_rough.jpg"
+      }
+    }
+  },
+  "PR_alpine_Timber": {
+    "doubleSided": true,
+    "name": "PR_alpine_Timber",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.10000002384185791
+          ],
+          "scale": [
+            1.100000023841858,
+            1.100000023841858
+          ]
+        }
+      },
+      "file": "alpine_timber_nor.jpg",
+      "scale": 1.2999999523162842
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.10000002384185791
+            ],
+            "scale": [
+              1.100000023841858,
+              1.100000023841858
+            ]
+          }
+        },
+        "file": "alpine_timber_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.10000002384185791
+            ],
+            "scale": [
+              1.100000023841858,
+              1.100000023841858
+            ]
+          }
+        },
+        "file": "alpine_timber_rough.jpg"
+      }
+    }
+  },
+  "PR_alpine_Wall": {
+    "doubleSided": true,
+    "name": "PR_alpine_Wall",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            0.050000011920928955
+          ],
+          "scale": [
+            0.949999988079071,
+            0.949999988079071
+          ]
+        }
+      },
+      "file": "alpine_wall_nor.jpg",
+      "scale": 1.25
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.050000011920928955
+            ],
+            "scale": [
+              0.949999988079071,
+              0.949999988079071
+            ]
+          }
+        },
+        "file": "alpine_wall_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.050000011920928955
+            ],
+            "scale": [
+              0.949999988079071,
+              0.949999988079071
+            ]
+          }
+        },
+        "file": "alpine_wall_rough.jpg"
+      }
+    }
+  },
+  "PR_highland_Banner": {
+    "doubleSided": true,
+    "name": "PR_highland_Banner",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.18000000715255737,
+        0.1899999976158142,
+        0.30000001192092896,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284
+    }
+  },
+  "PR_highland_Roof": {
+    "doubleSided": true,
+    "name": "PR_highland_Roof",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.25
+          ],
+          "scale": [
+            1.25,
+            1.25
+          ]
+        }
+      },
+      "file": "highland_roof_nor.jpg",
+      "scale": 1.5499999523162842
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "highland_roof_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "highland_roof_rough.jpg"
+      }
+    }
+  },
+  "PR_highland_Stone": {
+    "doubleSided": true,
+    "name": "PR_highland_Stone",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.04999995231628418
+          ],
+          "scale": [
+            1.0499999523162842,
+            1.0499999523162842
+          ]
+        }
+      },
+      "file": "highland_stone_nor.jpg",
+      "scale": 1.5
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.04999995231628418
+            ],
+            "scale": [
+              1.0499999523162842,
+              1.0499999523162842
+            ]
+          }
+        },
+        "file": "highland_stone_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.04999995231628418
+            ],
+            "scale": [
+              1.0499999523162842,
+              1.0499999523162842
+            ]
+          }
+        },
+        "file": "highland_stone_rough.jpg"
+      }
+    }
+  },
+  "PR_highland_Timber": {
+    "doubleSided": true,
+    "name": "PR_highland_Timber",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.10000002384185791
+          ],
+          "scale": [
+            1.100000023841858,
+            1.100000023841858
+          ]
+        }
+      },
+      "file": "highland_timber_nor.jpg",
+      "scale": 1.2999999523162842
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.10000002384185791
+            ],
+            "scale": [
+              1.100000023841858,
+              1.100000023841858
+            ]
+          }
+        },
+        "file": "highland_timber_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.10000002384185791
+            ],
+            "scale": [
+              1.100000023841858,
+              1.100000023841858
+            ]
+          }
+        },
+        "file": "highland_timber_rough.jpg"
+      }
+    }
+  },
+  "PR_highland_Wall": {
+    "doubleSided": true,
+    "name": "PR_highland_Wall",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            0.050000011920928955
+          ],
+          "scale": [
+            0.949999988079071,
+            0.949999988079071
+          ]
+        }
+      },
+      "file": "highland_wall_nor.jpg",
+      "scale": 1.25
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.050000011920928955
+            ],
+            "scale": [
+              0.949999988079071,
+              0.949999988079071
+            ]
+          }
+        },
+        "file": "highland_wall_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.050000011920928955
+            ],
+            "scale": [
+              0.949999988079071,
+              0.949999988079071
+            ]
+          }
+        },
+        "file": "highland_wall_rough.jpg"
+      }
+    }
+  },
+  "PR_river_Banner": {
+    "doubleSided": true,
+    "name": "PR_river_Banner",
+    "pbrMetallicRoughness": {
+      "baseColorFactor": [
+        0.11999999731779099,
+        0.2800000011920929,
+        0.3199999928474426,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284
+    }
+  },
+  "PR_river_Roof": {
+    "doubleSided": true,
+    "name": "PR_river_Roof",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.25
+          ],
+          "scale": [
+            1.25,
+            1.25
+          ]
+        }
+      },
+      "file": "river_roof_nor.jpg",
+      "scale": 1.5499999523162842
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "river_roof_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.25
+            ],
+            "scale": [
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "file": "river_roof_rough.jpg"
+      }
+    }
+  },
+  "PR_river_Stone": {
+    "doubleSided": true,
+    "name": "PR_river_Stone",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.04999995231628418
+          ],
+          "scale": [
+            1.0499999523162842,
+            1.0499999523162842
+          ]
+        }
+      },
+      "file": "river_stone_nor.jpg",
+      "scale": 1.5
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.04999995231628418
+            ],
+            "scale": [
+              1.0499999523162842,
+              1.0499999523162842
+            ]
+          }
+        },
+        "file": "river_stone_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.04999995231628418
+            ],
+            "scale": [
+              1.0499999523162842,
+              1.0499999523162842
+            ]
+          }
+        },
+        "file": "river_stone_rough.jpg"
+      }
+    }
+  },
+  "PR_river_Timber": {
+    "doubleSided": true,
+    "name": "PR_river_Timber",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.10000002384185791
+          ],
+          "scale": [
+            1.100000023841858,
+            1.100000023841858
+          ]
+        }
+      },
+      "file": "river_timber_nor.jpg",
+      "scale": 1.2999999523162842
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.10000002384185791
+            ],
+            "scale": [
+              1.100000023841858,
+              1.100000023841858
+            ]
+          }
+        },
+        "file": "river_timber_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.10000002384185791
+            ],
+            "scale": [
+              1.100000023841858,
+              1.100000023841858
+            ]
+          }
+        },
+        "file": "river_timber_rough.jpg"
+      }
+    }
+  },
+  "PR_river_Wall": {
+    "doubleSided": true,
+    "name": "PR_river_Wall",
+    "normalTexture": {
+      "extensions": {
+        "KHR_texture_transform": {
+          "offset": [
+            0,
+            -0.1499999761581421
+          ],
+          "scale": [
+            1.149999976158142,
+            1.149999976158142
+          ]
+        }
+      },
+      "file": "river_wall_nor.jpg",
+      "scale": 1.25
+    },
+    "pbrMetallicRoughness": {
+      "baseColorTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.1499999761581421
+            ],
+            "scale": [
+              1.149999976158142,
+              1.149999976158142
+            ]
+          }
+        },
+        "file": "river_wall_diff.jpg"
+      },
+      "metallicFactor": 0,
+      "metallicRoughnessTexture": {
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              -0.1499999761581421
+            ],
+            "scale": [
+              1.149999976158142,
+              1.149999976158142
+            ]
+          }
+        },
+        "file": "river_wall_rough.jpg"
+      }
+    }
+  }
+}

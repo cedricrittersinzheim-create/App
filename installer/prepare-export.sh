@@ -15,6 +15,14 @@ set -euo pipefail
 GODOT="${1:?Godot-Binary fehlt}"
 PROJECT="${2:?Projektordner fehlt}"
 
+# Committed shared building textures must exist before Godot imports anything.
+shared_check() {
+  if [ -f "$PROJECT/tools/shared_building_textures.py" ]; then
+    (cd "$PROJECT" && python3 tools/shared_building_textures.py --verify)
+  fi
+}
+shared_check
+
 count_missing() {
   python3 - "$PROJECT" <<'PY'
 import json, struct, glob, os, sys
@@ -65,3 +73,22 @@ if [ "$MISSING" -gt 0 ]; then
   tail -n 30 /tmp/prepare-export-import.log >&2
   exit 1
 fi
+
+shared_check
+
+# Verify that Godot actually produced imported resources for every shared texture.
+python3 - "$PROJECT" <<'SHARED_PY'
+import glob, os, re, sys
+root=sys.argv[1]
+missing=[]
+for imp in sorted(glob.glob(os.path.join(root,"assets_m8","shared","*.import"))):
+    text=open(imp,encoding="utf-8").read()
+    m=re.search(r'^dest_files=\[(.*)\]$',text,re.M)
+    dests=re.findall(r'"(res://[^"]+)"',m.group(1)) if m else []
+    if not dests or any(not os.path.isfile(os.path.join(root,d[6:])) for d in dests):
+        missing.append(os.path.relpath(imp,root))
+if missing:
+    print("FEHLER: Gemeinsame Texturen wurden nicht importiert:", ", ".join(missing),file=sys.stderr)
+    sys.exit(1)
+print("Gemeinsame Gebäudetexturen vollständig importiert.")
+SHARED_PY

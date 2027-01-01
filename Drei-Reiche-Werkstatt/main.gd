@@ -1033,8 +1033,6 @@ func building_model(b:Dictionary):
 	var model:Node3D=m8_buildings.instantiate(self,objects,b,sim,p,size3)
 	if model==null:return
 	m8_buildings.register_motion(model,b)
-	if b.type in ["port","shipyard"] and not str(model.get_meta("asset_path")).begins_with("pack/"):
-		m8_buildings.add_hoist(self,model,b)
 	if b.type=="mill":
 		var rotor:=model.find_child("MillSails",true,false) as Node3D
 		if rotor!=null:
@@ -1053,8 +1051,6 @@ func update_camera():
 		architecture_near=show_details
 		for model in get_tree().get_nodes_in_group("M12StaticModels"):
 			if is_ancestor_of(model):m8_buildings.set_overview(model,not show_details)
-		for detail in get_tree().get_nodes_in_group("M12CloseArchitecture"):
-			if is_ancestor_of(detail):detail.visible=show_details
 	camera.position=focus+Vector3(sin(yaw)*cos(deg_to_rad(41)),sin(deg_to_rad(41)),cos(yaw)*cos(deg_to_rad(41)))*170
 	camera.look_at(focus)
 	camera.size=zoom
