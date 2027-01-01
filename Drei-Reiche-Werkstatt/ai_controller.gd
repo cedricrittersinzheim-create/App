@@ -8,6 +8,8 @@ var guest_controlled:=false
 var difficulty:="normal"
 var config:Dictionary={}
 var settings:Dictionary={}
+var base_settings:Dictionary={}
+var endless_tier:=0
 var since_plan:=0.0
 var since_attack:=0.0
 var decisions:=0
@@ -24,7 +26,9 @@ func setup(player,level:String):
 	human=player
 	config=JSON.parse_string(FileAccess.get_file_as_string("res://DATADAV/ai.json"))
 	difficulty=level
-	settings=config.difficulties[difficulty]
+	settings=config.difficulties[difficulty].duplicate(true)
+	base_settings=settings.duplicate(true)
+	endless_tier=0
 	var cultures=["alpine","highland","river"]
 	var c:String=cultures[(cultures.find(human.culture)+1)%3]
 	ai=Sim.new()
@@ -82,7 +86,9 @@ func tick(dt:float):
 		since_attack-=float(settings.attack_check)
 		if settings.aggression:consider_attack()
 	advance_battles(dt)
-	if human.simulation_ticks%10==0:check_result()
+	if human.simulation_ticks%10==0:
+		preload("res://endless.gd").scale_difficulty(self)
+		check_result()
 	var ah:=claim_hash(ai)
 	var ph:=claim_hash(human)
 	if ah!=last_ai_claim_hash:
@@ -334,11 +340,11 @@ func advance_battles(dt:float):
 
 func state()->Dictionary:
 	if not active:return {}
-	return {"island":island.state_dict() if island!=null else {},"island_until":island_until,"difficulty":difficulty,"settings":settings,"sim":ai.state_dict(),"since_plan":since_plan,"since_attack":since_attack,"decisions":decisions,"events":events,"battles":battles,"next_battle":next_battle}
+	return {"island":island.state_dict() if island!=null else {},"island_until":island_until,"difficulty":difficulty,"settings":settings,"base_settings":base_settings,"endless_tier":endless_tier,"sim":ai.state_dict(),"since_plan":since_plan,"since_attack":since_attack,"decisions":decisions,"events":events,"battles":battles,"next_battle":next_battle}
 
 func restore(player,data:Dictionary)->bool:
 	if data.is_empty():return false
-	human=player;config=JSON.parse_string(FileAccess.get_file_as_string("res://DATADAV/ai.json"));difficulty=data.difficulty;settings=data.get("settings",config.difficulties[difficulty])
+	human=player;config=JSON.parse_string(FileAccess.get_file_as_string("res://DATADAV/ai.json"));difficulty=data.difficulty;settings=data.get("settings",config.difficulties[difficulty]).duplicate(true);base_settings=data.get("base_settings",config.difficulties[difficulty]).duplicate(true);endless_tier=int(data.get("endless_tier",0))
 	ai=Sim.new()
 	if not ai.load_state(data.sim):return false
 	island=null

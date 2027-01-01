@@ -19,7 +19,8 @@ func setup(m):
 		shade.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 		shade.anchor_left=.806
 		shade.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
-		shade.texture=ImageTexture.create_from_image(preload("res://bridge.jpg").get_image().get_region(Rect2i(802,29,227,662)))
+		var bridge_tex:Texture2D=load("res://bridge.jpg") if ResourceLoader.exists("res://bridge.jpg") else null
+		if bridge_tex!=null:shade.texture=ImageTexture.create_from_image(bridge_tex.get_image().get_region(Rect2i(802,29,227,662)))
 	var rail:=TextureRect.new()
 	add_child(rail)
 	rail.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
@@ -36,13 +37,13 @@ func setup(m):
 	line.set_anchors_and_offsets_preset(PRESET_LEFT_WIDE)
 	line.offset_right=2
 	line.color=Color("#b09b68")
-	var choices:Array=[["EINZELSPIELER",solo],["KÜSTENSTART",func():menu.game.open_coast()],["SPIELSTÄNDE",slots],["LOBBY",lobby],["EINSTELLUNGEN",settings],["CREDITS",credits],["SPIEL BEENDEN",exit_game],["FORTSETZEN",resume_game]]
+	var choices:Array=[["EINZELSPIELER",solo],["ENDLOSSPIEL",endless_start],["KÜSTENSTART",func():menu.game.open_coast()],["SPIELSTÄNDE",slots],["LOBBY",lobby],["EINSTELLUNGEN",settings],["CREDITS",credits],["SPIEL BEENDEN",exit_game],["FORTSETZEN",resume_game]]
 	for i in range(choices.size()):
 		var b:Button=m.button(rail,choices[i][0],choices[i][1])
 		b.name=choices[i][0]
 		b.set_anchors_and_offsets_preset(PRESET_TOP_WIDE)
-		b.anchor_top=.015+.089*i
-		b.anchor_bottom=b.anchor_top+.068
+		b.anchor_top=.015+.079*i
+		b.anchor_bottom=b.anchor_top+.062
 		b.add_theme_font_override("font",Ui.title_font())
 		b.add_theme_font_size_override("font_size",16)
 		b.add_theme_color_override("font_color",Color("#f9d487"))
@@ -102,6 +103,10 @@ func page(title:String):
 func solo():
 	home()
 	menu.menu_panel.show()
+
+func endless_start():
+	solo()
+	menu.select_mode("endless")
 
 func settings():
 	page("Einstellungen")
