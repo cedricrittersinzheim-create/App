@@ -16,11 +16,11 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_hq.glb",
-    "depth": 4.64343929290771,
-    "height": 4.92587566375732,
+    "depth": 4.12978363037109,
+    "height": 4.75788307189941,
     "id": "building/alpine/hq",
     "lod1_target": 10000.0,
-    "mesh_groups": 31,
+    "mesh_groups": 75,
     "moving_nodes": [],
     "name": "Haupthaus",
     "path": "assets_m8/alpine/hq.glb",
@@ -42,20 +42,20 @@
       ]
     },
     "role": "hq",
-    "sha256": "abf258a7c6ee05187f8c84229d82de03b2719e038d936c615385aa7b292740ba",
+    "sha256": "186f0a95667940932f8752b6d45342c7b4d2dae67f1d918665e697f27722248a",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.4431,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3384,
-    "width": 4.68309450149536
+    "triangles": 5184,
+    "width": 3.21892595291138
   },
   {
     "bounds_blender": [
@@ -74,8 +74,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_wood.glb",
-    "depth": 2.80848932266235,
-    "height": 2.08156394958496,
+    "depth": 2.07999992370605,
+    "height": 2.38689756393433,
     "id": "building/alpine/wood",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -91,7 +91,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 29,
+    "mesh_groups": 46,
     "moving_nodes": [],
     "name": "Holzfäller",
     "path": "assets_m8/alpine/wood.glb",
@@ -113,20 +113,20 @@
       ]
     },
     "role": "wood",
-    "sha256": "c2434ca97c1cc5238fb2727f716fe4f8e2b55dc3677730b65ea91d1f7606cf6f",
+    "sha256": "648cd5088f8901c1183da71958a89219dff43d082663f7d8d08655b110572f1f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.4123,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 4000,
-    "width": 3.47590017318726
+    "triangles": 4556,
+    "width": 2.7682569026947
   },
   {
     "bounds_blender": [
@@ -145,8 +145,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_forester.glb",
-    "depth": 3.04404807090759,
-    "height": 2.3442440032959,
+    "depth": 2.15999984741211,
+    "height": 2.40185022354126,
     "id": "building/alpine/forester",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -163,7 +163,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Förster",
     "path": "assets_m8/alpine/forester.glb",
@@ -185,20 +185,20 @@
       ]
     },
     "role": "forester",
-    "sha256": "44333eedeefba81935b5a231595ef4da445a902ad455fb6021a5b2e8644c8ef0",
+    "sha256": "95f9a9b6c86559125cf924c7a10edd5f767af318aa799115a9f3a2d19cf21ca7",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.5011,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2644,
-    "width": 3.19707202911377
+    "triangles": 2592,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -217,11 +217,11 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_sawmill.glb",
-    "depth": 3.2169017791748,
-    "height": 2.34718990325928,
+    "depth": 2.125,
+    "height": 1.94700002670288,
     "id": "building/alpine/sawmill",
     "lod1_target": 10000.0,
-    "mesh_groups": 28,
+    "mesh_groups": 38,
     "moving_nodes": [],
     "name": "Sägewerk",
     "path": "assets_m8/alpine/sawmill.glb",
@@ -243,20 +243,20 @@
       ]
     },
     "role": "sawmill",
-    "sha256": "b509afbd4fcd46b03a7bdf1df5a0f68bab382ea09c2e1b6bd148666fcc68b31c",
+    "sha256": "faab0cb8291769fa100b24cd9039ca0497a114ec2c831c45e6730c4c3fbaa5df",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.5758,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3548,
-    "width": 3.63616633415222
+    "triangles": 3232,
+    "width": 2.39712858200073
   },
   {
     "bounds_blender": [
@@ -275,8 +275,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_quarry.glb",
-    "depth": 2.44269704818726,
-    "height": 1.66619777679443,
+    "depth": 1.92000007629395,
+    "height": 1.86100006103516,
     "id": "building/alpine/quarry",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -285,7 +285,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 23,
+    "mesh_groups": 30,
     "moving_nodes": [],
     "name": "Steinbruch",
     "path": "assets_m8/alpine/quarry.glb",
@@ -307,20 +307,20 @@
       ]
     },
     "role": "quarry",
-    "sha256": "82f24084d8064a96ee8dc1ee891dbfce879650cb23acf7788c8f2a437e879805",
+    "sha256": "a4044ef5b292816ec1aa5be1938a654f5e37d01eed6b08506ff74d3688b2da7d",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3951,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1932,
-    "width": 2.85255193710327
+    "triangles": 2092,
+    "width": 2.13012838363647
   },
   {
     "bounds_blender": [
@@ -339,8 +339,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_fish.glb",
-    "depth": 3.32821607589722,
-    "height": 2.14206862449646,
+    "depth": 2.40238189697266,
+    "height": 2.34304976463318,
     "id": "building/alpine/fish",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -356,7 +356,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Fischer",
     "path": "assets_m8/alpine/fish.glb",
@@ -378,20 +378,20 @@
       ]
     },
     "role": "fish",
-    "sha256": "d48279f05240be6191685f0445979b86bb2d990a9f209da229b352c27632b719",
+    "sha256": "b6176ae8efba510a46a3ac1b1f0636b53fc68d56bdd05b7a7394b7fa49b28b87",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.442,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2896,
-    "width": 3.42468214035034
+    "triangles": 3476,
+    "width": 2.41012859344482
   },
   {
     "bounds_blender": [
@@ -410,8 +410,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_farm.glb",
-    "depth": 3.06965112686157,
-    "height": 2.59989738464355,
+    "depth": 2.15999984741211,
+    "height": 2.50643515586853,
     "id": "building/alpine/farm",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -428,7 +428,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Bauernhof",
     "path": "assets_m8/alpine/farm.glb",
@@ -450,20 +450,20 @@
       ]
     },
     "role": "farm",
-    "sha256": "99755daada8a2a1fbee713cf5975bde225a381d65ab300ced9ce76e704bead22",
+    "sha256": "1b3f22023188c5c20a4e7f54759f91a2b328ada6cfb0e43025b86d90dd2a2c81",
     "size": [
       2.0,
       3.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.108,
       2.46
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2732,
-    "width": 3.9476170539856
+    "triangles": 2796,
+    "width": 2.89621806144714
   },
   {
     "bounds_blender": [
@@ -482,8 +482,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_well.glb",
-    "depth": 2.76220798492432,
-    "height": 2.38828229904175,
+    "depth": 1.92222332954407,
+    "height": 2.45500016212463,
     "id": "building/alpine/well",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -493,7 +493,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 9,
+    "mesh_groups": 16,
     "moving_nodes": [],
     "name": "Brunnen",
     "path": "assets_m8/alpine/well.glb",
@@ -515,20 +515,20 @@
       ]
     },
     "role": "well",
-    "sha256": "294a3d32d7cb4b344c197826fbc18f8dc069b76d1c8fc95734f78c9d8350777b",
+    "sha256": "dbf9abbad00d90b13fe5971da9b094ab593976e4e297e817b36d42a88f3406e5",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.5298,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2072,
-    "width": 2.72024369239807
+    "triangles": 1566,
+    "width": 1.92222332954407
   },
   {
     "bounds_blender": [
@@ -547,11 +547,11 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_mill.glb",
-    "depth": 2.60793781280518,
-    "height": 4.95078611373901,
+    "depth": 2.11017322540283,
+    "height": 5.13640308380127,
     "id": "building/alpine/mill",
     "lod1_target": 10000.0,
-    "mesh_groups": 14,
+    "mesh_groups": 20,
     "moving_nodes": [
       "MillSails"
     ],
@@ -575,20 +575,20 @@
       ]
     },
     "role": "mill",
-    "sha256": "89772fe824df31d82126c8cd114b794b3cc1c081b1eeb470c2a381e09a510172",
+    "sha256": "db4b052c34d8f5f6e277e705a0af3a989b2a897908c5bc3349f7692bf81110d8",
     "size": [
       1.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.0333,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1448,
-    "width": 2.94087553024292
+    "triangles": 2136,
+    "width": 2.93299293518066
   },
   {
     "bounds_blender": [
@@ -607,11 +607,11 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_bakery.glb",
-    "depth": 3.03439998626709,
-    "height": 2.9695999622345,
+    "depth": 2.11999988555908,
+    "height": 2.65494680404663,
     "id": "building/alpine/bakery",
     "lod1_target": 10000.0,
-    "mesh_groups": 24,
+    "mesh_groups": 34,
     "moving_nodes": [],
     "name": "Brezelbäckerei",
     "path": "assets_m8/alpine/bakery.glb",
@@ -633,20 +633,20 @@
       ]
     },
     "role": "bakery",
-    "sha256": "6c94530c8dc2d2f59a1ddc5a355398e5f32bd41f48275ca2911ff2e3e518ff02",
+    "sha256": "83d4cc19f6ae915de8dabc1ae5fe3f90fcdeadeed1c4225142f990ca67003351",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.7133,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2256,
-    "width": 3.60956287384033
+    "triangles": 2332,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -665,8 +665,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_brewery.glb",
-    "depth": 3.17713308334351,
-    "height": 2.58265614509583,
+    "depth": 2.21999979019165,
+    "height": 2.37462115287781,
     "id": "building/alpine/brewery",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -682,7 +682,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 27,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Brauerei",
     "path": "assets_m8/alpine/brewery.glb",
@@ -704,20 +704,20 @@
       ]
     },
     "role": "brewery",
-    "sha256": "48cf5fb8735cf7c43d1173eb928817875c3e722831af28872b78228f48b6fbe1",
+    "sha256": "b6204378f2216155040326a1c77e8f93d07671c485aca108e05edbb6f9e3e60a",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.6226,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2748,
-    "width": 3.62736797332764
+    "triangles": 2824,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -736,8 +736,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_pig.glb",
-    "depth": 3.33929014205933,
-    "height": 1.88830161094666,
+    "depth": 2.28999996185303,
+    "height": 1.8970000743866,
     "id": "building/alpine/pig",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -753,7 +753,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Schweinehof",
     "path": "assets_m8/alpine/pig.glb",
@@ -775,20 +775,20 @@
       ]
     },
     "role": "pig",
-    "sha256": "bf596915de5379dbf5957e7cc44af9e4ea2314c8bc200ca5525cbfbf0faaef16",
+    "sha256": "c30cc6b7ed9251690641f007045008d7f44d537cf739b4de7cb1dfeec6547ec8",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9211,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2488,
-    "width": 3.67361283302307
+    "triangles": 2692,
+    "width": 2.48012828826904
   },
   {
     "bounds_blender": [
@@ -807,8 +807,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_geo.glb",
-    "depth": 2.65410375595093,
-    "height": 1.8425977230072,
+    "depth": 2.15999984741211,
+    "height": 2.04099988937378,
     "id": "building/alpine/geo",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -817,7 +817,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 21,
+    "mesh_groups": 28,
     "moving_nodes": [],
     "name": "Geologenzelt",
     "path": "assets_m8/alpine/geo.glb",
@@ -839,20 +839,20 @@
       ]
     },
     "role": "geo",
-    "sha256": "7260d57bbcedc195c0f01ca32d39173f0c75be5dd64f219b6b019c1eef1d7b14",
+    "sha256": "a6197d7fe7bbfb4e0b86a7556e08d73220767bb0231f167fee70b10906fdab10",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3589,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2028,
-    "width": 3.46171998977661
+    "triangles": 2188,
+    "width": 2.60212850570679
   },
   {
     "bounds_blender": [
@@ -871,8 +871,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_coal.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.64456868171692,
+    "height": 1.99285864830017,
     "id": "building/alpine/coal",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -882,7 +882,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Kohlebergwerk",
     "path": "assets_m8/alpine/coal.glb",
@@ -904,20 +904,20 @@
       ]
     },
     "role": "coal",
-    "sha256": "720767bc4f8db5a1be4e70ebfabe416980a142544c9d03ca8dc64ecccd725cb0",
+    "sha256": "dc961dc38325461d3a9cdb02b20fce12f60f27d701fee566f22c55d7d605d222",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3094,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.07793426513672
   },
   {
     "bounds_blender": [
@@ -936,8 +936,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_iron.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.77380657196045,
+    "height": 1.99285864830017,
     "id": "building/alpine/iron",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -947,7 +947,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Eisenbergwerk",
     "path": "assets_m8/alpine/iron.glb",
@@ -969,20 +969,20 @@
       ]
     },
     "role": "iron",
-    "sha256": "830572e1ec7a159491bea6c875e7e43e98b19ba5489714f71bcdf626641906d9",
+    "sha256": "76bb74c92aaff6a9eba327ab7f357c0813dd133514a897576edc6f98e6f05a04",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3819,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.0623950958252
   },
   {
     "bounds_blender": [
@@ -1001,8 +1001,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_gold.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.68063449859619,
+    "height": 1.99285864830017,
     "id": "building/alpine/gold",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1012,7 +1012,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Goldbergwerk",
     "path": "assets_m8/alpine/gold.glb",
@@ -1034,20 +1034,20 @@
       ]
     },
     "role": "gold",
-    "sha256": "4dbce43cf2bd44ce8e2a57da24b42b0e755e3a47740425aad2e861eccae962f3",
+    "sha256": "13641d192ce13a55c7b3ebc6216f2111aad460915d329bcd7b1bca804eddb62c",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3457,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.92919731140137
   },
   {
     "bounds_blender": [
@@ -1066,8 +1066,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_smelter.glb",
-    "depth": 2.99408006668091,
-    "height": 2.32844257354736,
+    "depth": 2.19999980926514,
+    "height": 2.28399991989136,
     "id": "building/alpine/smelter",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1083,7 +1083,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Eisenschmelze",
     "path": "assets_m8/alpine/smelter.glb",
@@ -1105,20 +1105,20 @@
       ]
     },
     "role": "smelter",
-    "sha256": "9b5f801338c5f9a1a5ef95cee4e6a7a4f2fdf0b57988ca84d424fb638a9b21da",
+    "sha256": "9bd9d5b8ac5596bca83f85bb140176d693ce5022acaea990bfebf02742a8eb94",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9489,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.65899038314819
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -1137,8 +1137,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_smith.glb",
-    "depth": 2.96470403671265,
-    "height": 2.11157250404358,
+    "depth": 2.19999980926514,
+    "height": 2.28399991989136,
     "id": "building/alpine/smith",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1155,7 +1155,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Werkzeugschmiede",
     "path": "assets_m8/alpine/smith.glb",
@@ -1177,20 +1177,20 @@
       ]
     },
     "role": "smith",
-    "sha256": "4250cad7dfaac1426afee4aa046e2d894751803dde3cfa17020f4cdfefd4a028",
+    "sha256": "ca406408633686fff86f8966b5a9bcf4aed7e70d567af7ade5fd691e38e37b30",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4753,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.45953607559204
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -1209,8 +1209,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_armory.glb",
-    "depth": 3.07183980941772,
-    "height": 2.16240906715393,
+    "depth": 2.19999980926514,
+    "height": 2.28399991989136,
     "id": "building/alpine/armory",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1226,7 +1226,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Waffenschmiede",
     "path": "assets_m8/alpine/armory.glb",
@@ -1248,20 +1248,20 @@
       ]
     },
     "role": "armory",
-    "sha256": "87427e93ee69e65a1eccdbcc1d24b930c0d0f0c9fba744641c1164b706fbdf66",
+    "sha256": "360210b20313e230ec34b689f104012e0c4a06829941a4707e7f198fa8bac891",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4722,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.50774717330933
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -1280,8 +1280,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_mint.glb",
-    "depth": 2.96470403671265,
-    "height": 2.49526596069336,
+    "depth": 2.19999980926514,
+    "height": 2.33901596069336,
     "id": "building/alpine/mint",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1297,7 +1297,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Münzprägerei",
     "path": "assets_m8/alpine/mint.glb",
@@ -1319,20 +1319,20 @@
       ]
     },
     "role": "mint",
-    "sha256": "00a82b7cca4a9fb11ef8cfed7bb94b814b06b89aeab3ee344372b9d0581313ac",
+    "sha256": "d80b1397ee9f0f7a158c6de1c582016b78c7449079e90713197f415717f0573d",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.567,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.45953607559204
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -1351,8 +1351,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_barracks.glb",
-    "depth": 3.35711574554443,
-    "height": 3.49371337890625,
+    "depth": 2.46222686767578,
+    "height": 3.77621221542358,
     "id": "building/alpine/barracks",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1368,7 +1368,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 52,
     "moving_nodes": [],
     "name": "Kaserne",
     "path": "assets_m8/alpine/barracks.glb",
@@ -1390,20 +1390,20 @@
       ]
     },
     "role": "barracks",
-    "sha256": "91807cedbeb9781c69cd46ce2cced3b6241594a461185aa978ccfd7bd9bf710c",
+    "sha256": "35035e5b0b5456bb0b08c0297a4d652a1ff7b88688abf499700768ec447b0a93",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.1468,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2684,
-    "width": 4.97617340087891
+    "triangles": 4076,
+    "width": 4.59986448287964
   },
   {
     "bounds_blender": [
@@ -1422,8 +1422,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_tower.glb",
-    "depth": 2.78712368011475,
-    "height": 5.63322496414185,
+    "depth": 1.97267591953278,
+    "height": 7.7432804107666,
     "id": "building/alpine/tower",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1435,7 +1435,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "moving_nodes": [],
     "name": "Wachturm",
     "path": "assets_m8/alpine/tower.glb",
@@ -1457,20 +1457,20 @@
       ]
     },
     "role": "tower",
-    "sha256": "3b10aa9d25aba4aa6062c27255e1957f80bf8167bb7e16290ca3e95765d5d24c",
+    "sha256": "78847d3915b446330c4a1c6711afb2fee6d92de03ff76b7efc64ce9d09f31bfe",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.9427,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1044,
-    "width": 2.78712368011475
+    "triangles": 1116,
+    "width": 2.00281810760498
   },
   {
     "bounds_blender": [
@@ -1489,8 +1489,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_graniteMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.58717155456543,
+    "height": 1.99285864830017,
     "id": "building/alpine/graniteMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1500,7 +1500,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Granitbergwerk",
     "path": "assets_m8/alpine/graniteMine.glb",
@@ -1522,20 +1522,20 @@
       ]
     },
     "role": "graniteMine",
-    "sha256": "d9cd75c14bc953a302c1e391de9b8b051736a920ad79465bc5457efa8060f870",
+    "sha256": "5a384a62ab0009e5044c9f2300c4c3d6369526c3181fec96f9de6846758cb165",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3972,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.85836291313171
   },
   {
     "bounds_blender": [
@@ -1554,8 +1554,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_saltMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.63822793960571,
+    "height": 1.99285864830017,
     "id": "building/alpine/saltMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1565,7 +1565,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Salzbergwerk",
     "path": "assets_m8/alpine/saltMine.glb",
@@ -1587,20 +1587,20 @@
       ]
     },
     "role": "saltMine",
-    "sha256": "543577c731037217b7912518fea44a09b33829730eccb14517c67353b3848479",
+    "sha256": "c701d992b52be57cde82a51235f15b4b38f9a7d6bf4bbede7666ea06955cb29c",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3249,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.22617626190186
   },
   {
     "bounds_blender": [
@@ -1619,8 +1619,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_gemMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.57229447364807,
+    "height": 1.99285864830017,
     "id": "building/alpine/gemMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1630,7 +1630,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Edelsteinbergwerk",
     "path": "assets_m8/alpine/gemMine.glb",
@@ -1652,20 +1652,20 @@
       ]
     },
     "role": "gemMine",
-    "sha256": "ad38308e06be72afecc3244258020a65c6feb10d6b677cae51196f0dea4870b7",
+    "sha256": "ac0956119efc805f35cedbdfb6a5b317da1d82fd6dcdaee85bc2fdbd9949488d",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3923,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.8628351688385
   },
   {
     "bounds_blender": [
@@ -1684,8 +1684,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_hunter.glb",
-    "depth": 3.04404807090759,
-    "height": 2.12400722503662,
+    "depth": 2.15999984741211,
+    "height": 2.04099988937378,
     "id": "building/alpine/hunter",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1702,7 +1702,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 21,
+    "mesh_groups": 27,
     "moving_nodes": [],
     "name": "Jägerhütte",
     "path": "assets_m8/alpine/hunter.glb",
@@ -1724,20 +1724,20 @@
       ]
     },
     "role": "hunter",
-    "sha256": "61395cc1d710fb1b8bc95ad02a6ae744898a3903847539147abe8598634d2eb1",
+    "sha256": "d882943f19392754ad191bf8f7d247cc0bc025327501b50b247bc8944c855427",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.4824,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2188,
-    "width": 3.4318995475769
+    "triangles": 2016,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -1756,8 +1756,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_curing.glb",
-    "depth": 2.97852802276611,
-    "height": 2.39145636558533,
+    "depth": 2.15999984741211,
+    "height": 2.42116451263428,
     "id": "building/alpine/curing",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1773,7 +1773,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Pökelei",
     "path": "assets_m8/alpine/curing.glb",
@@ -1795,20 +1795,20 @@
       ]
     },
     "role": "curing",
-    "sha256": "e21ce544d159561f55837a5ed383c3219c33e54aa0870344ebbe8e1bde59dd18",
+    "sha256": "2b398d42868b95c1f25a3947206675327285e829cc2d26f4bbb06a88eb9b9f24",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.531,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -1827,8 +1827,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_oxstable.glb",
-    "depth": 3.33929014205933,
-    "height": 2.00703763961792,
+    "depth": 2.28999996185303,
+    "height": 1.90939998626709,
     "id": "building/alpine/oxstable",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1845,7 +1845,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 32,
+    "mesh_groups": 48,
     "moving_nodes": [
       "CartWheel"
     ],
@@ -1869,20 +1869,20 @@
       ]
     },
     "role": "oxstable",
-    "sha256": "cc3f3e5a3664e6cd0965756e7751439390ea2cb710929632df96f5bb55e9ac7f",
+    "sha256": "c524d1be79919943125a3d818d759833a8f3964ac3399778053fcba1bff3b05e",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9154,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3348,
-    "width": 3.92590093612671
+    "triangles": 3512,
+    "width": 2.57126688957214
   },
   {
     "bounds_blender": [
@@ -1901,8 +1901,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_crossbow.glb",
-    "depth": 3.00624799728394,
-    "height": 2.39665102958679,
+    "depth": 2.15999984741211,
+    "height": 2.42328929901123,
     "id": "building/alpine/crossbow",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1918,7 +1918,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 23,
+    "mesh_groups": 30,
     "moving_nodes": [],
     "name": "Armbrustmacher",
     "path": "assets_m8/alpine/crossbow.glb",
@@ -1940,20 +1940,20 @@
       ]
     },
     "role": "crossbow",
-    "sha256": "16f50ad234fc5e6458f78b1ddef691ea67bbafd2d26021a824d47c8f8d651977",
+    "sha256": "cb46ff40a94af57b6afc9ad79a66b6450b1f1846262c70c824704532a6aac87a",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.5261,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2308,
-    "width": 3.5617880821228
+    "triangles": 2196,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -1972,8 +1972,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_guardhut.glb",
-    "depth": 3.65303254127502,
-    "height": 3.02582001686096,
+    "depth": 2.2632360458374,
+    "height": 3.81239032745361,
     "id": "building/alpine/guardhut",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -1989,7 +1989,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "moving_nodes": [],
     "name": "Wachhütte",
     "path": "assets_m8/alpine/guardhut.glb",
@@ -2011,20 +2011,20 @@
       ]
     },
     "role": "guardhut",
-    "sha256": "952eb4f22937811a33f337d77ec6eb36acf057425ea1f1c44b8d3193c6724c79",
+    "sha256": "a2c8bd703f8a97e9f05f3d6b98703295a737d109f0ad59460a8bd89bbe846dd0",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.4646,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1012,
-    "width": 3.65303254127502
+    "triangles": 1164,
+    "width": 2.2632360458374
   },
   {
     "bounds_blender": [
@@ -2043,8 +2043,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_fortress.glb",
-    "depth": 3.66457486152649,
-    "height": 3.43816709518433,
+    "depth": 2.64034509658813,
+    "height": 3.75669264793396,
     "id": "building/alpine/fortress",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2060,7 +2060,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 52,
     "moving_nodes": [],
     "name": "Festung",
     "path": "assets_m8/alpine/fortress.glb",
@@ -2082,20 +2082,20 @@
       ]
     },
     "role": "fortress",
-    "sha256": "c6d52d287144f2024f2deefacc71754bc9220e17c32ab0aada27b4e6c2af9a86",
+    "sha256": "01957edb48b7bfb9e98febb8ac861259731f89be1c1e4b36fee0792c24c5f542",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.1345,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2684,
-    "width": 5.45756053924561
+    "triangles": 4076,
+    "width": 5.04527902603149
   },
   {
     "bounds_blender": [
@@ -2114,8 +2114,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_scouttower.glb",
-    "depth": 1.8480486869812,
-    "height": 6.19004678726196,
+    "depth": 1.54156017303467,
+    "height": 6.7577600479126,
     "id": "building/alpine/scouttower",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2126,7 +2126,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 12,
+    "mesh_groups": 14,
     "moving_nodes": [],
     "name": "Spähturm",
     "path": "assets_m8/alpine/scouttower.glb",
@@ -2148,20 +2148,20 @@
       ]
     },
     "role": "scouttower",
-    "sha256": "7e54fc55005d8c6390809c04f2d04546f61bf164edd4364d43237f4a023d6785",
+    "sha256": "b0e1d3c29b51a47b147f54f5d0b0518e907197bedef484eb71f307bedc22790a",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.3889,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 936,
-    "width": 2.06207990646362
+    "triangles": 1056,
+    "width": 1.78726005554199
   },
   {
     "bounds_blender": [
@@ -2180,8 +2180,8 @@
     ],
     "culture": "alpine",
     "delivery": "alpine_butcher.glb",
-    "depth": 2.97852802276611,
-    "height": 2.39582324028015,
+    "depth": 2.15999984741211,
+    "height": 2.42295074462891,
     "id": "building/alpine/butcher",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2198,7 +2198,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Metzgerei",
     "path": "assets_m8/alpine/butcher.glb",
@@ -2220,20 +2220,20 @@
       ]
     },
     "role": "butcher",
-    "sha256": "581f72a87302088ed2ebc8a010fa24bad73b4484267f4454588a6876350032d9",
+    "sha256": "82b6ef3cf97b8f247311df034730c139e09718095ab223ae7a917f390423d122",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9522,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -2252,8 +2252,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_hq.glb",
-    "depth": 4.32548809051514,
-    "height": 3.37389922142029,
+    "depth": 3.91557598114014,
+    "height": 3.25883507728577,
     "id": "building/highland/hq",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2270,7 +2270,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 31,
+    "mesh_groups": 69,
     "moving_nodes": [],
     "name": "Haupthaus",
     "path": "assets_m8/highland/hq.glb",
@@ -2292,20 +2292,20 @@
       ]
     },
     "role": "hq",
-    "sha256": "d1dad521198512799f28f22b6744d28c74135ff71a9d6d2f5ec6092c9cfd8921",
+    "sha256": "926576c8cadb0469cb323905ff7f982e6fadb344327285ea99a7ee0c60461f6c",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.0705,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3408,
-    "width": 4.37401294708252
+    "triangles": 4848,
+    "width": 3.08330917358398
   },
   {
     "bounds_blender": [
@@ -2324,8 +2324,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_wood.glb",
-    "depth": 2.80848932266235,
-    "height": 2.27683997154236,
+    "depth": 2.07999992370605,
+    "height": 2.6529643535614,
     "id": "building/highland/wood",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2342,7 +2342,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 29,
+    "mesh_groups": 46,
     "moving_nodes": [],
     "name": "Holzfäller",
     "path": "assets_m8/highland/wood.glb",
@@ -2364,20 +2364,20 @@
       ]
     },
     "role": "wood",
-    "sha256": "440939e92001557a028bf8b6f406c2b773c5ebd1c8be8db40cac65c3ce91772e",
+    "sha256": "5da6289e78bddadb18c54818c6e1a7be5f08a2b1a8c6102450cf59f405be87ec",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3709,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 4000,
-    "width": 3.47590017318726
+    "triangles": 4556,
+    "width": 2.7682569026947
   },
   {
     "bounds_blender": [
@@ -2396,8 +2396,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_forester.glb",
-    "depth": 3.04404807090759,
-    "height": 2.37118196487427,
+    "depth": 2.15999984741211,
+    "height": 2.6810564994812,
     "id": "building/highland/forester",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2415,7 +2415,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Förster",
     "path": "assets_m8/highland/forester.glb",
@@ -2437,20 +2437,20 @@
       ]
     },
     "role": "forester",
-    "sha256": "fd8b4bf6614ac397356af36e3e57124651e8895abfaec8818320ca1c59aa0202",
+    "sha256": "c05769c780151ef19b194b2eef4ab57a49cdbf86ff0e33efacc53fc9dff8cbc7",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.4472,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2644,
-    "width": 3.19707202911377
+    "triangles": 2592,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -2469,8 +2469,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_sawmill.glb",
-    "depth": 3.10000252723694,
-    "height": 2.06267261505127,
+    "depth": 2.125,
+    "height": 2.10172033309937,
     "id": "building/highland/sawmill",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2487,7 +2487,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 28,
+    "mesh_groups": 38,
     "moving_nodes": [
       "SawWheel"
     ],
@@ -2511,20 +2511,20 @@
       ]
     },
     "role": "sawmill",
-    "sha256": "ad6b45f472341b011d3b139c6a384e8add0ae18338488f19687ab5b09a2a9eee",
+    "sha256": "af1b80f46d6a0bbd409297663b20b85aa02316e0c9e0fa99945bd504d686bd70",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4472,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3548,
-    "width": 3.23514556884766
+    "triangles": 3232,
+    "width": 2.39712858200073
   },
   {
     "bounds_blender": [
@@ -2543,8 +2543,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_quarry.glb",
-    "depth": 2.44269704818726,
-    "height": 1.8639577627182,
+    "depth": 1.92000007629395,
+    "height": 2.01284003257751,
     "id": "building/highland/quarry",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2553,7 +2553,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 23,
+    "mesh_groups": 30,
     "moving_nodes": [],
     "name": "Steinbruch",
     "path": "assets_m8/highland/quarry.glb",
@@ -2575,20 +2575,20 @@
       ]
     },
     "role": "quarry",
-    "sha256": "5c9169e6565349addeee00a74cb1a709f4cf7dc1455d7f260b29fd9c58b8aa84",
+    "sha256": "76223c6a996e7fa455d4ac94b48c6211c3e07aa1f372e8d157565bcfd7ac9d2c",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3951,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1932,
-    "width": 2.85255193710327
+    "triangles": 2092,
+    "width": 2.13012838363647
   },
   {
     "bounds_blender": [
@@ -2607,8 +2607,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_fish.glb",
-    "depth": 3.32821607589722,
-    "height": 2.25524973869324,
+    "depth": 2.40238189697266,
+    "height": 2.5912652015686,
     "id": "building/highland/fish",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2625,7 +2625,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Fischer",
     "path": "assets_m8/highland/fish.glb",
@@ -2647,20 +2647,20 @@
       ]
     },
     "role": "fish",
-    "sha256": "130c1a5d32b37012a97337e159a85aaa1d868b9c72a61817ceab43a518c4094e",
+    "sha256": "589b6625c1040ede168e142384c5d0aab63656bdbe8a24fdf12179485dc13f48",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3973,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2896,
-    "width": 3.42468214035034
+    "triangles": 3476,
+    "width": 2.41012859344482
   },
   {
     "bounds_blender": [
@@ -2679,8 +2679,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_farm.glb",
-    "depth": 3.06965112686157,
-    "height": 2.6532998085022,
+    "depth": 2.15999984741211,
+    "height": 2.80588507652283,
     "id": "building/highland/farm",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2698,7 +2698,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Bauernhof",
     "path": "assets_m8/highland/farm.glb",
@@ -2720,20 +2720,20 @@
       ]
     },
     "role": "farm",
-    "sha256": "8afda3c1da2797a40c61610f17257da08d6b0bfb25c3aef855c5dca302738445",
+    "sha256": "110bcd5fe32a0fe55ab07ce8fefa5b52af830cda461eae53eb4d4c81dda8110a",
     "size": [
       2.0,
       3.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.012,
       2.46
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2732,
-    "width": 3.9476170539856
+    "triangles": 2796,
+    "width": 2.89621806144714
   },
   {
     "bounds_blender": [
@@ -2752,8 +2752,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_well.glb",
-    "depth": 2.76220798492432,
-    "height": 2.38828229904175,
+    "depth": 1.92222332954407,
+    "height": 2.45500016212463,
     "id": "building/highland/well",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2763,7 +2763,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 9,
+    "mesh_groups": 16,
     "moving_nodes": [],
     "name": "Brunnen",
     "path": "assets_m8/highland/well.glb",
@@ -2785,20 +2785,20 @@
       ]
     },
     "role": "well",
-    "sha256": "0e15c6e1d342c6ef7ac86d935c45daf29510049d25107b764f2dd809048e4b32",
+    "sha256": "788453401866360174ad861bb4f17828436ac0081586d6acdecc759b5e337808",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.5298,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2072,
-    "width": 2.72024369239807
+    "triangles": 1566,
+    "width": 1.92222332954407
   },
   {
     "bounds_blender": [
@@ -2817,8 +2817,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_mill.glb",
-    "depth": 2.84486389160156,
-    "height": 4.12618780136108,
+    "depth": 2.11017322540283,
+    "height": 4.45500993728638,
     "id": "building/highland/mill",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2829,7 +2829,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 14,
+    "mesh_groups": 20,
     "moving_nodes": [
       "MillSails"
     ],
@@ -2853,20 +2853,20 @@
       ]
     },
     "role": "mill",
-    "sha256": "542f12dd295d81d9a7eb67b8332087b4c857410f5fdeae90c8f88f699b8b4626",
+    "sha256": "c76322c7ba39f890d2050647b2a2c9ae6eb6acf2a5b30d77d760bf5de86e5280",
     "size": [
       1.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.7709,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1448,
-    "width": 2.84486389160156
+    "triangles": 2136,
+    "width": 2.50386524200439
   },
   {
     "bounds_blender": [
@@ -2885,8 +2885,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_bakery.glb",
-    "depth": 2.94752740859985,
-    "height": 2.34659600257874,
+    "depth": 2.11999988555908,
+    "height": 2.53955221176147,
     "id": "building/highland/bakery",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2904,7 +2904,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 24,
+    "mesh_groups": 34,
     "moving_nodes": [],
     "name": "Bäckerei",
     "path": "assets_m8/highland/bakery.glb",
@@ -2926,20 +2926,20 @@
       ]
     },
     "role": "bakery",
-    "sha256": "6f270e4aaa893efac674757002726b2506cc689fda1f579c24e9c704b2b076c8",
+    "sha256": "02fafd0f1e7eff728becdf4f1322017febf2807e5b7e64e6087ccc3e35f9175f",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4692,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2256,
-    "width": 3.62736797332764
+    "triangles": 2332,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -2958,8 +2958,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_pig.glb",
-    "depth": 3.33929014205933,
-    "height": 1.9313725233078,
+    "depth": 2.28999996185303,
+    "height": 2.05028009414673,
     "id": "building/highland/pig",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -2976,7 +2976,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Schweinehof",
     "path": "assets_m8/highland/pig.glb",
@@ -2998,20 +2998,20 @@
       ]
     },
     "role": "pig",
-    "sha256": "9a9535dd0e24c11f211e9918009d628bf2feadbc75d1e93cc0613110780f68fe",
+    "sha256": "2ead3e3341626f138173944fff7bb0037c4b7995702799ce2b77da963de83cf9",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.8232,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2488,
-    "width": 3.67361283302307
+    "triangles": 2692,
+    "width": 2.48012828826904
   },
   {
     "bounds_blender": [
@@ -3030,8 +3030,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_distillery.glb",
-    "depth": 3.17713308334351,
-    "height": 2.67252850532532,
+    "depth": 2.21999979019165,
+    "height": 2.67004108428955,
     "id": "building/highland/distillery",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3048,7 +3048,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 27,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Brennerei",
     "path": "assets_m8/highland/distillery.glb",
@@ -3070,20 +3070,20 @@
       ]
     },
     "role": "distillery",
-    "sha256": "3a7dfe1c06b669dc14742cdbd8b8cf4c0092c95af001cd283f956716c1cada0d",
+    "sha256": "d451b3bf2630e763fe2f5ba28a4526aec9d8ea710045ea2b92bc3a04ebcb558a",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.5801,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2748,
-    "width": 3.62736797332764
+    "triangles": 2824,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -3102,8 +3102,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_sheep.glb",
-    "depth": 3.33929014205933,
-    "height": 1.9313725233078,
+    "depth": 2.28999996185303,
+    "height": 2.05028009414673,
     "id": "building/highland/sheep",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3120,7 +3120,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Schafzucht",
     "path": "assets_m8/highland/sheep.glb",
@@ -3142,20 +3142,20 @@
       ]
     },
     "role": "sheep",
-    "sha256": "4e72061d50c9341c3354273e947d3f83f2ffb107ee33ce80d77cf0d614274411",
+    "sha256": "58c059ccda09ca563a1ab6a2dea957a4f92898089f986152137bdd4567933e8b",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.8232,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2488,
-    "width": 3.67361283302307
+    "triangles": 2692,
+    "width": 2.48012828826904
   },
   {
     "bounds_blender": [
@@ -3174,8 +3174,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_weaver.glb",
-    "depth": 2.97852802276611,
-    "height": 2.42321634292603,
+    "depth": 2.15999984741211,
+    "height": 2.70408010482788,
     "id": "building/highland/weaver",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3192,7 +3192,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Weberei",
     "path": "assets_m8/highland/weaver.glb",
@@ -3214,20 +3214,20 @@
       ]
     },
     "role": "weaver",
-    "sha256": "4bab5416fa02865926fd661377814b1bc545e1c101a42d099e07c0c97681566d",
+    "sha256": "ae0f471aeaba43f015bc0ed68c0685717b9b1d7ffd66e6f5b84f0a4a6cb5ede7",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4762,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -3246,8 +3246,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_geo.glb",
-    "depth": 2.65410375595093,
-    "height": 2.0511577129364,
+    "depth": 2.15999984741211,
+    "height": 2.200040102005,
     "id": "building/highland/geo",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3256,7 +3256,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 21,
+    "mesh_groups": 28,
     "moving_nodes": [],
     "name": "Geologenzelt",
     "path": "assets_m8/highland/geo.glb",
@@ -3278,20 +3278,20 @@
       ]
     },
     "role": "geo",
-    "sha256": "895a0fb9b8910270cba189c1b3c756545e54d5b21f310b121eb2cd4038895293",
+    "sha256": "d3dad80f77cbe3ab2a9e29031d33756208f6dc7e6a64d80cf85ee987a978fefb",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3589,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2028,
-    "width": 3.46171998977661
+    "triangles": 2188,
+    "width": 2.60212850570679
   },
   {
     "bounds_blender": [
@@ -3310,8 +3310,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_coal.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.64456868171692,
+    "height": 1.99285864830017,
     "id": "building/highland/coal",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3321,7 +3321,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Kohlebergwerk",
     "path": "assets_m8/highland/coal.glb",
@@ -3343,20 +3343,20 @@
       ]
     },
     "role": "coal",
-    "sha256": "a1a04cd8f8d2d32489efac970db1c13a73b8ba248b252d549c18219fbf0b8174",
+    "sha256": "c6fbfc4aa83a5ed91c49d098e5b57b23e696a6318fa4ffe39a259301ba1a7611",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3094,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.07793426513672
   },
   {
     "bounds_blender": [
@@ -3375,8 +3375,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_iron.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.77380657196045,
+    "height": 1.99285864830017,
     "id": "building/highland/iron",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3386,7 +3386,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Eisenbergwerk",
     "path": "assets_m8/highland/iron.glb",
@@ -3408,20 +3408,20 @@
       ]
     },
     "role": "iron",
-    "sha256": "54c344423cc86d2caf272ff575534f85cc2f11d11d83a03186ba60d713f8bc14",
+    "sha256": "7060cefef5b792f1375f3f257ff73942200a9afb48dd5daac0fd14aa55ad4503",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3819,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.0623950958252
   },
   {
     "bounds_blender": [
@@ -3440,8 +3440,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_gold.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.68063449859619,
+    "height": 1.99285864830017,
     "id": "building/highland/gold",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3451,7 +3451,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Goldbergwerk",
     "path": "assets_m8/highland/gold.glb",
@@ -3473,20 +3473,20 @@
       ]
     },
     "role": "gold",
-    "sha256": "8cbe353be361cdd80118bd06e02a77760bcf4bd21b5dbe1b20c74c9912ad6cbb",
+    "sha256": "4cbc636ace66b6f0fc8adbf92a56c87f27c493738bd79614a06f3268bafee0ca",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3457,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.92919731140137
   },
   {
     "bounds_blender": [
@@ -3505,8 +3505,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_smelter.glb",
-    "depth": 2.99408006668091,
-    "height": 2.53749418258667,
+    "depth": 2.19999980926514,
+    "height": 2.61597919464111,
     "id": "building/highland/smelter",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3523,7 +3523,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Eisenschmelze",
     "path": "assets_m8/highland/smelter.glb",
@@ -3545,20 +3545,20 @@
       ]
     },
     "role": "smelter",
-    "sha256": "441afb50e1045e044319eb40bb2d7e5e3e53b8d3f93c6437872e13503e1d4320",
+    "sha256": "4e6ff07d4494440e79287d5b1f4918032cb98795787162ee3fe360d98070e32e",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9489,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.65899038314819
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -3577,8 +3577,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_smith.glb",
-    "depth": 2.96470403671265,
-    "height": 2.30852293968201,
+    "depth": 2.19999980926514,
+    "height": 2.52430963516235,
     "id": "building/highland/smith",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3596,7 +3596,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Werkzeugschmiede",
     "path": "assets_m8/highland/smith.glb",
@@ -3618,20 +3618,20 @@
       ]
     },
     "role": "smith",
-    "sha256": "53ad995356dbb981d6192140d86b58c939f74659c140a1f2e9e6200f0704e396",
+    "sha256": "4cba22afa37c39873ce78ae958e5ae41e9e72abafc95129d54658ca3c2899d6a",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4753,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.45953607559204
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -3650,8 +3650,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_armory.glb",
-    "depth": 3.07183980941772,
-    "height": 2.20736002922058,
+    "depth": 2.19999980926514,
+    "height": 2.52397704124451,
     "id": "building/highland/armory",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3668,7 +3668,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Waffenschmiede",
     "path": "assets_m8/highland/armory.glb",
@@ -3690,20 +3690,20 @@
       ]
     },
     "role": "armory",
-    "sha256": "30cf92107fb497e755121f66f9b42563078173d33283a5a2c95a5f137edddc96",
+    "sha256": "2b8cc3ed56bbc0eb07b3bd1f1cbd78c023716ff053e563500641bf76fc0616c7",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.423,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.50774717330933
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -3722,8 +3722,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_mint.glb",
-    "depth": 2.96470403671265,
-    "height": 2.71362590789795,
+    "depth": 2.19999980926514,
+    "height": 2.68649458885193,
     "id": "building/highland/mint",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3740,7 +3740,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Münzprägerei",
     "path": "assets_m8/highland/mint.glb",
@@ -3762,20 +3762,20 @@
       ]
     },
     "role": "mint",
-    "sha256": "75eeb089a5ffb4264dbbb30b8663fdd579a8d0b4071ce99f104ef79fca4ca753",
+    "sha256": "3d55e6b7f3cfb413891570d7150f917bd5abca64b17603aed38e6e5ae9fa43c4",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.567,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.45953607559204
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -3794,8 +3794,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_barracks.glb",
-    "depth": 3.35637617111206,
-    "height": 3.25693941116333,
+    "depth": 2.46176671981812,
+    "height": 3.69300699234009,
     "id": "building/highland/barracks",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3812,7 +3812,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 46,
     "moving_nodes": [],
     "name": "Kaserne",
     "path": "assets_m8/highland/barracks.glb",
@@ -3834,20 +3834,20 @@
       ]
     },
     "role": "barracks",
-    "sha256": "54b64bd80e676f37001f20aecbb3076f15c762b884c3bbf0a4868b664085715f",
+    "sha256": "f63ddfb8f5c984769ae4e84bbd67d7a28b96ca86e846efbc2059898eb0835fa6",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.0071,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2684,
-    "width": 4.9747314453125
+    "triangles": 3716,
+    "width": 4.59771251678467
   },
   {
     "bounds_blender": [
@@ -3866,8 +3866,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_tower.glb",
-    "depth": 2.78712368011475,
-    "height": 5.63322496414185,
+    "depth": 1.97267591953278,
+    "height": 7.7432804107666,
     "id": "building/highland/tower",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3879,7 +3879,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "moving_nodes": [],
     "name": "Wachturm",
     "path": "assets_m8/highland/tower.glb",
@@ -3901,20 +3901,20 @@
       ]
     },
     "role": "tower",
-    "sha256": "ba43804a2d872474f8a5b1d8454f9b2e8fa6c91b8a8ea0d45d2ab36af6d295b7",
+    "sha256": "72b96a0f1a37aea85de9e19d50328a080ed3a9361652c7a19f745fd14fb200fd",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.9427,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1044,
-    "width": 2.78712368011475
+    "triangles": 1116,
+    "width": 2.00281810760498
   },
   {
     "bounds_blender": [
@@ -3933,8 +3933,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_graniteMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.58717155456543,
+    "height": 1.99285864830017,
     "id": "building/highland/graniteMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -3944,7 +3944,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Granitbergwerk",
     "path": "assets_m8/highland/graniteMine.glb",
@@ -3966,20 +3966,20 @@
       ]
     },
     "role": "graniteMine",
-    "sha256": "63ceb54be1a9bb992e231432d3fd88c1d964aa2dc8a787abe8694a4a0d1c7997",
+    "sha256": "a8bb4030e1ab0002594aeff7145b0027ec3c216829877df32af2f261c7c8cbea",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3972,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.85836291313171
   },
   {
     "bounds_blender": [
@@ -3998,8 +3998,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_saltMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.63822793960571,
+    "height": 1.99285864830017,
     "id": "building/highland/saltMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4009,7 +4009,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Salzbergwerk",
     "path": "assets_m8/highland/saltMine.glb",
@@ -4031,20 +4031,20 @@
       ]
     },
     "role": "saltMine",
-    "sha256": "7dfe721ad5dcf967c69301e6e91d712eb2ab9975f98b906ce55b8ba57ca6216a",
+    "sha256": "3615ce5ab41bbfe9a2a5e0bc09e724bc8ed7f3a31c9d1924d8cab4776497af8f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3249,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.22617626190186
   },
   {
     "bounds_blender": [
@@ -4063,8 +4063,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_gemMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.57229447364807,
+    "height": 1.99285864830017,
     "id": "building/highland/gemMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4074,7 +4074,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Edelsteinbergwerk",
     "path": "assets_m8/highland/gemMine.glb",
@@ -4096,20 +4096,20 @@
       ]
     },
     "role": "gemMine",
-    "sha256": "c78c3a50622d8a0d3dd34a9dfc29bd36adf6d571f6c9cc346b04d63b5165e64e",
+    "sha256": "289f715c9899bbbc849f749727fbb82f72c862239f1fb39dd7971f5a8cca6c0f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3923,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.8628351688385
   },
   {
     "bounds_blender": [
@@ -4128,8 +4128,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_curing.glb",
-    "depth": 2.97852802276611,
-    "height": 2.42321634292603,
+    "depth": 2.15999984741211,
+    "height": 2.70408010482788,
     "id": "building/highland/curing",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4146,7 +4146,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Pökelei",
     "path": "assets_m8/highland/curing.glb",
@@ -4168,20 +4168,20 @@
       ]
     },
     "role": "curing",
-    "sha256": "f279f1e8ce0ce49c5240b1bb1839e8ba4a5207fcd65a2649cf17949fe1343a2f",
+    "sha256": "0a6085659a8a72a02da789a59130b23be87462a81f4fc85861daeec16893cc7a",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4762,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -4200,8 +4200,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_shepherd.glb",
-    "depth": 3.33929014205933,
-    "height": 1.9313725233078,
+    "depth": 2.28999996185303,
+    "height": 2.05028009414673,
     "id": "building/highland/shepherd",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4218,7 +4218,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Schäfer",
     "path": "assets_m8/highland/shepherd.glb",
@@ -4240,20 +4240,20 @@
       ]
     },
     "role": "shepherd",
-    "sha256": "07ed3409b4d07f0286a484a16adb64645cda4119b8a1c909746536e40e2b7f72",
+    "sha256": "fcc3ebe0395fcdf3526c264aab17215be5b089ce426a633fbc8f20f14685136c",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3876,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2488,
-    "width": 3.89134073257446
+    "triangles": 2692,
+    "width": 2.48012828826904
   },
   {
     "bounds_blender": [
@@ -4272,8 +4272,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_guardhut.glb",
-    "depth": 3.65303254127502,
-    "height": 2.90700006484985,
+    "depth": 2.2632360458374,
+    "height": 3.7813572883606,
     "id": "building/highland/guardhut",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4290,7 +4290,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "moving_nodes": [],
     "name": "Wachhütte",
     "path": "assets_m8/highland/guardhut.glb",
@@ -4312,20 +4312,20 @@
       ]
     },
     "role": "guardhut",
-    "sha256": "df95f376afc57d9529bb995bcf8a3d3aa92a5b912aaaf297fe178a08580c3eca",
+    "sha256": "b39b818763aa9b927a6a3368a453e59181742211496ea35719c2451c2346f736",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.4162,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1012,
-    "width": 3.65303254127502
+    "triangles": 1164,
+    "width": 2.2632360458374
   },
   {
     "bounds_blender": [
@@ -4344,8 +4344,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_fortress.glb",
-    "depth": 3.6640510559082,
-    "height": 3.26478052139282,
+    "depth": 2.63971185684204,
+    "height": 3.69576239585876,
     "id": "building/highland/fortress",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4362,7 +4362,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 46,
     "moving_nodes": [],
     "name": "Festung",
     "path": "assets_m8/highland/fortress.glb",
@@ -4384,20 +4384,20 @@
       ]
     },
     "role": "fortress",
-    "sha256": "7eed5111d8aa4ce243a23ff860b0264b942dbe1c492021be0f245622f18726b5",
+    "sha256": "c7fa48d5a163edb69016d12987f5f74c6baaa784cb82b5b36275d4dbe0dc1aeb",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.0304,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2684,
-    "width": 5.45653915405273
+    "triangles": 3716,
+    "width": 5.04373264312744
   },
   {
     "bounds_blender": [
@@ -4416,8 +4416,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_scouttower.glb",
-    "depth": 1.8480486869812,
-    "height": 6.19004678726196,
+    "depth": 1.54156017303467,
+    "height": 6.7577600479126,
     "id": "building/highland/scouttower",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4428,7 +4428,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 12,
+    "mesh_groups": 14,
     "moving_nodes": [],
     "name": "Spähturm",
     "path": "assets_m8/highland/scouttower.glb",
@@ -4450,20 +4450,20 @@
       ]
     },
     "role": "scouttower",
-    "sha256": "97eb2e922bdf5d1a0286cf4308227e01762bd07eb9f2546917b9813df4efddae",
+    "sha256": "e12b79f9bc757477149ade0fc145ccd3edbc55ca2ac9f24c89b4ebf4942d8a2d",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.3889,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 936,
-    "width": 2.06207990646362
+    "triangles": 1056,
+    "width": 1.78726005554199
   },
   {
     "bounds_blender": [
@@ -4482,8 +4482,8 @@
     ],
     "culture": "highland",
     "delivery": "highland_butcher.glb",
-    "depth": 2.97852802276611,
-    "height": 2.42321634292603,
+    "depth": 2.15999984741211,
+    "height": 2.70408010482788,
     "id": "building/highland/butcher",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4501,7 +4501,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Metzgerei",
     "path": "assets_m8/highland/butcher.glb",
@@ -4523,20 +4523,20 @@
       ]
     },
     "role": "butcher",
-    "sha256": "82771852b90015309a9396b9f9a4aa52b19d6fc45eb53209d842d9f9e7a49bd3",
+    "sha256": "07b1f43858611dc075e9a39cd62c42af58b3ce85a42274627e13dfa6c4f096d3",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.8517,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -4555,8 +4555,8 @@
     ],
     "culture": "river",
     "delivery": "river_hq.glb",
-    "depth": 4.32548809051514,
-    "height": 2.9574089050293,
+    "depth": 3.91557598114014,
+    "height": 2.85654902458191,
     "id": "building/river/hq",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4571,7 +4571,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 31,
+    "mesh_groups": 73,
     "moving_nodes": [],
     "name": "Haupthaus",
     "path": "assets_m8/river/hq.glb",
@@ -4593,20 +4593,20 @@
       ]
     },
     "role": "hq",
-    "sha256": "330b531f51e86a767c83d504837606dc9803a0f5c53eabf97be76ddab0f97356",
+    "sha256": "736cde4a8594daf5a399479d14662bc2ec57925e1bf7d330d1ad1fa50e968083",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9383,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3520,
-    "width": 4.37401294708252
+    "triangles": 5224,
+    "width": 3.08330917358398
   },
   {
     "bounds_blender": [
@@ -4625,8 +4625,8 @@
     ],
     "culture": "river",
     "delivery": "river_wood.glb",
-    "depth": 2.80848932266235,
-    "height": 1.95610392093658,
+    "depth": 2.07999992370605,
+    "height": 2.17887997627258,
     "id": "building/river/wood",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4641,7 +4641,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 29,
+    "mesh_groups": 46,
     "moving_nodes": [],
     "name": "Holzfäller",
     "path": "assets_m8/river/wood.glb",
@@ -4663,20 +4663,20 @@
       ]
     },
     "role": "wood",
-    "sha256": "734ac45a041dd272e3e3dec549712dd1248c819103611d5e7143e9e563f3ee6b",
+    "sha256": "80099e32972c88e306f1afaa289c986ef58c25104f4a67d0bb7f720d055f98d9",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3481,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 4000,
-    "width": 3.47590017318726
+    "triangles": 4556,
+    "width": 2.7682569026947
   },
   {
     "bounds_blender": [
@@ -4695,8 +4695,8 @@
     ],
     "culture": "river",
     "delivery": "river_quarry.glb",
-    "depth": 2.44269704818726,
-    "height": 1.53659772872925,
+    "depth": 1.92000007629395,
+    "height": 1.70548009872437,
     "id": "building/river/quarry",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4705,7 +4705,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 23,
+    "mesh_groups": 30,
     "moving_nodes": [],
     "name": "Steinbruch",
     "path": "assets_m8/river/quarry.glb",
@@ -4727,20 +4727,20 @@
       ]
     },
     "role": "quarry",
-    "sha256": "4263abac5c7bafb0dafc0c7eb05ee1b6a37ef5770993263b3e198802da05f7ca",
+    "sha256": "7788ca5914d8d6337e914fc6f448a3c47d2e110729e5c319f71ed6c1bd5a0b2b",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3951,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1932,
-    "width": 2.85255193710327
+    "triangles": 2092,
+    "width": 2.13012838363647
   },
   {
     "bounds_blender": [
@@ -4759,8 +4759,8 @@
     ],
     "culture": "river",
     "delivery": "river_clay.glb",
-    "depth": 2.5343599319458,
-    "height": 1.53659772872925,
+    "depth": 1.92000007629395,
+    "height": 1.70548009872437,
     "id": "building/river/clay",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4775,7 +4775,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 23,
+    "mesh_groups": 30,
     "moving_nodes": [],
     "name": "Lehmgrube",
     "path": "assets_m8/river/clay.glb",
@@ -4797,20 +4797,20 @@
       ]
     },
     "role": "clay",
-    "sha256": "3f875220c63dcc75fa06adab42e5705851fcd9173994e080bac4328273980661",
+    "sha256": "ad90ad04a2ff26fe75a6fc2d811b16dc3c0438a76363ffdd8d86cdca795c5a76",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.2946,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1932,
-    "width": 3.12959361076355
+    "triangles": 2092,
+    "width": 2.13012838363647
   },
   {
     "bounds_blender": [
@@ -4829,8 +4829,8 @@
     ],
     "culture": "river",
     "delivery": "river_fish.glb",
-    "depth": 3.32821607589722,
-    "height": 1.95165002346039,
+    "depth": 2.40238189697266,
+    "height": 2.16799974441528,
     "id": "building/river/fish",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4845,7 +4845,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Fischer",
     "path": "assets_m8/river/fish.glb",
@@ -4867,20 +4867,20 @@
       ]
     },
     "role": "fish",
-    "sha256": "08ccce06a4e9bdc0b5824de4c521b0d3006b6105f566bc8698137522b0552411",
+    "sha256": "d1bbbfb5c29fa4783d52b4093729a5b903bd43c8c97ea103ad62a72e4f68cfdd",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3555,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2896,
-    "width": 3.42468214035034
+    "triangles": 3476,
+    "width": 2.41012859344482
   },
   {
     "bounds_blender": [
@@ -4899,8 +4899,8 @@
     ],
     "culture": "river",
     "delivery": "river_farm.glb",
-    "depth": 3.06965112686157,
-    "height": 2.11109375953674,
+    "depth": 2.15999984741211,
+    "height": 2.17887997627258,
     "id": "building/river/farm",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4915,7 +4915,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Bauernhof",
     "path": "assets_m8/river/farm.glb",
@@ -4937,20 +4937,20 @@
       ]
     },
     "role": "farm",
-    "sha256": "cf69de4c6c6c5038f65524ef289ddc1c14ae7b7c2d71a8d3091d533ca4470a1d",
+    "sha256": "d9da9dc406c206969144c5a56f65ec27c61762c0c9b331e985092d4cdcba3307",
     "size": [
       2.0,
       3.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9018,
       2.46
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2732,
-    "width": 3.9476170539856
+    "triangles": 2796,
+    "width": 2.89621806144714
   },
   {
     "bounds_blender": [
@@ -4969,8 +4969,8 @@
     ],
     "culture": "river",
     "delivery": "river_well.glb",
-    "depth": 2.76220798492432,
-    "height": 2.38828229904175,
+    "depth": 1.92222332954407,
+    "height": 2.45500016212463,
     "id": "building/river/well",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -4980,7 +4980,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 9,
+    "mesh_groups": 16,
     "moving_nodes": [],
     "name": "Brunnen",
     "path": "assets_m8/river/well.glb",
@@ -5002,20 +5002,20 @@
       ]
     },
     "role": "well",
-    "sha256": "46d439b8392a3caf3739ca2388a6b7a1d5882854186d91ba587eece287e3d386",
+    "sha256": "79b522b37b24f722f51b6cf6083b7db7b76f53ba1ca4e5851f090cd3378777b3",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.5298,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2072,
-    "width": 2.72024369239807
+    "triangles": 1566,
+    "width": 1.92222332954407
   },
   {
     "bounds_blender": [
@@ -5034,8 +5034,8 @@
     ],
     "culture": "river",
     "delivery": "river_bakery.glb",
-    "depth": 2.94752740859985,
-    "height": 1.92279803752899,
+    "depth": 2.11999988555908,
+    "height": 2.21000003814697,
     "id": "building/river/bakery",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5050,7 +5050,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 24,
+    "mesh_groups": 34,
     "moving_nodes": [],
     "name": "Bäckerei",
     "path": "assets_m8/river/bakery.glb",
@@ -5072,20 +5072,20 @@
       ]
     },
     "role": "bakery",
-    "sha256": "fad23731c93a982302c11f56705dc4c7109a5b018d0e3d61e4ee80aa74fbc1f1",
+    "sha256": "cda6d53bac42057e1ff0dec2d9a8b1f917ce71d844cecca866f0f81939632be6",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4351,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2256,
-    "width": 3.62736797332764
+    "triangles": 2332,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -5104,8 +5104,8 @@
     ],
     "culture": "river",
     "delivery": "river_dairy.glb",
-    "depth": 3.33929014205933,
-    "height": 1.56827771663666,
+    "depth": 2.28999996185303,
+    "height": 1.73715996742249,
     "id": "building/river/dairy",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5120,7 +5120,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 26,
+    "mesh_groups": 40,
     "moving_nodes": [],
     "name": "Ziegenhof",
     "path": "assets_m8/river/dairy.glb",
@@ -5142,20 +5142,20 @@
       ]
     },
     "role": "dairy",
-    "sha256": "54a005b799c7fce5db02484fbcd50ed45ca2e5737358f1bdd2bd5b0fd35d114b",
+    "sha256": "02c1dfe3d8831a698b280360cef2ccbfdf183761f7068b29aaa188cb954f000a",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.6896,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2488,
-    "width": 3.79491829872131
+    "triangles": 2692,
+    "width": 2.48012828826904
   },
   {
     "bounds_blender": [
@@ -5174,8 +5174,8 @@
     ],
     "culture": "river",
     "delivery": "river_cheese.glb",
-    "depth": 2.97852802276611,
-    "height": 1.98383903503418,
+    "depth": 2.15999984741211,
+    "height": 2.17887997627258,
     "id": "building/river/cheese",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5190,7 +5190,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Käserei",
     "path": "assets_m8/river/cheese.glb",
@@ -5212,20 +5212,20 @@
       ]
     },
     "role": "cheese",
-    "sha256": "08f493ec4922a145ca9779957da60afc011e6853b0fa91538b5cb5bd12f8a33d",
+    "sha256": "df3c9bc47627b8b0b86bc666f73deb54464d772160c82e8128e802824ab257fc",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3949,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -5244,8 +5244,8 @@
     ],
     "culture": "river",
     "delivery": "river_geo.glb",
-    "depth": 2.65410375595093,
-    "height": 1.69499778747559,
+    "depth": 2.15999984741211,
+    "height": 1.86387991905212,
     "id": "building/river/geo",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5254,7 +5254,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 21,
+    "mesh_groups": 28,
     "moving_nodes": [],
     "name": "Geologenzelt",
     "path": "assets_m8/river/geo.glb",
@@ -5276,20 +5276,20 @@
       ]
     },
     "role": "geo",
-    "sha256": "4ed08b6a45b247f09b1a46637ddfe9b7c1e6b0f3b6ca899fe21f0477d40595ad",
+    "sha256": "b80e99ed48e4cb76e5db1eafe650b3001d73da8d2a0e5bd6c8890049482768a4",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3589,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2028,
-    "width": 3.46171998977661
+    "triangles": 2188,
+    "width": 2.60212850570679
   },
   {
     "bounds_blender": [
@@ -5308,8 +5308,8 @@
     ],
     "culture": "river",
     "delivery": "river_coal.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.64456868171692,
+    "height": 1.99285864830017,
     "id": "building/river/coal",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5319,7 +5319,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Kohlebergwerk",
     "path": "assets_m8/river/coal.glb",
@@ -5341,20 +5341,20 @@
       ]
     },
     "role": "coal",
-    "sha256": "156d4be9fc8c5da7b86e1ffe65b6699fb180e593d5ad88c88ea2f788b853a245",
+    "sha256": "33f3ea238fff389196ea3406794d4519a42d7ff111a4938a9f134890f224de07",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3094,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.07793426513672
   },
   {
     "bounds_blender": [
@@ -5373,8 +5373,8 @@
     ],
     "culture": "river",
     "delivery": "river_iron.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.77380657196045,
+    "height": 1.99285864830017,
     "id": "building/river/iron",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5384,7 +5384,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Eisenbergwerk",
     "path": "assets_m8/river/iron.glb",
@@ -5406,20 +5406,20 @@
       ]
     },
     "role": "iron",
-    "sha256": "4177b3b3458778bb7c0f957c061f1b6d1145575cf5b691e3a6156b8de20b8f73",
+    "sha256": "fb77320d83affaa9aafe4baa8c0e09f8ebd793e9b9b1a139974422f8e1373c60",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3819,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.0623950958252
   },
   {
     "bounds_blender": [
@@ -5438,8 +5438,8 @@
     ],
     "culture": "river",
     "delivery": "river_gold.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.68063449859619,
+    "height": 1.99285864830017,
     "id": "building/river/gold",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5449,7 +5449,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Goldbergwerk",
     "path": "assets_m8/river/gold.glb",
@@ -5471,20 +5471,20 @@
       ]
     },
     "role": "gold",
-    "sha256": "f779cc6e34666042265e427a73635a53973fe75de87622c095f48cb344fd452a",
+    "sha256": "0e76c7c9836f08f28c041286ae172e3243647872f3bae6cea7f60bbadd149ff9",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3457,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.92919731140137
   },
   {
     "bounds_blender": [
@@ -5503,8 +5503,8 @@
     ],
     "culture": "river",
     "delivery": "river_smelter.glb",
-    "depth": 2.99408006668091,
-    "height": 2.18002343177795,
+    "depth": 2.19999980926514,
+    "height": 2.21000003814697,
     "id": "building/river/smelter",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5519,7 +5519,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Eisenschmelze",
     "path": "assets_m8/river/smelter.glb",
@@ -5541,20 +5541,20 @@
       ]
     },
     "role": "smelter",
-    "sha256": "608a977cd7464f777539005d627075c59a9c6e314e05b1b01b48c2fd542e7606",
+    "sha256": "a70c5e46198c32143d25eb835319c344620bf6cc546ead1e6dfff945517afdef",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.9489,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.65899038314819
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -5573,8 +5573,8 @@
     ],
     "culture": "river",
     "delivery": "river_smith.glb",
-    "depth": 2.96470403671265,
-    "height": 1.98332166671753,
+    "depth": 2.19999980926514,
+    "height": 2.21000003814697,
     "id": "building/river/smith",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5589,7 +5589,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Werkzeugschmiede",
     "path": "assets_m8/river/smith.glb",
@@ -5611,20 +5611,20 @@
       ]
     },
     "role": "smith",
-    "sha256": "8ad3cdb172093d700639046b58237befc9094982baf72e1e1f2316e50f76521d",
+    "sha256": "eecc4235a103950c5cb4b27b43185aa7fd91b54000919fe53ea136a828e5f521",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4753,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.45953607559204
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -5643,8 +5643,8 @@
     ],
     "culture": "river",
     "delivery": "river_armory.glb",
-    "depth": 3.07183980941772,
-    "height": 1.8964159488678,
+    "depth": 2.19999980926514,
+    "height": 2.21000003814697,
     "id": "building/river/armory",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5659,7 +5659,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Waffenschmiede",
     "path": "assets_m8/river/armory.glb",
@@ -5681,20 +5681,20 @@
       ]
     },
     "role": "armory",
-    "sha256": "c53cb075bac6ed51d1b4944f9a2baf2453a957cc1de8f23cf62b5127722f5efc",
+    "sha256": "acd9107176f4cf6d041b0c6336e013430d9e54b935751e21cbbb557ebc54a84c",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4095,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.50774717330933
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -5713,8 +5713,8 @@
     ],
     "culture": "river",
     "delivery": "river_mint.glb",
-    "depth": 2.96470403671265,
-    "height": 2.33133244514465,
+    "depth": 2.19999980926514,
+    "height": 2.21000003814697,
     "id": "building/river/mint",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5730,7 +5730,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 36,
     "moving_nodes": [],
     "name": "Münzprägerei",
     "path": "assets_m8/river/mint.glb",
@@ -5752,20 +5752,20 @@
       ]
     },
     "role": "mint",
-    "sha256": "652e043c415d5c32b530d19bce84935873e1bd5d20144765fe0e3fdb1583bc1c",
+    "sha256": "11689ac9135feb3415cf45218ba2bec6003f787debcc2efc0880dfd5152a4cff",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.567,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2316,
-    "width": 3.45953607559204
+    "triangles": 2532,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -5784,8 +5784,8 @@
     ],
     "culture": "river",
     "delivery": "river_barracks.glb",
-    "depth": 3.3550443649292,
-    "height": 2.86976003646851,
+    "depth": 2.46094942092896,
+    "height": 3.5569474697113,
     "id": "building/river/barracks",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5800,7 +5800,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 50,
     "moving_nodes": [],
     "name": "Kaserne",
     "path": "assets_m8/river/barracks.glb",
@@ -5822,20 +5822,20 @@
       ]
     },
     "role": "barracks",
-    "sha256": "825efe06cf164e4e6468a3d53fae883f900615796ef665f1627b8422787b2d9d",
+    "sha256": "7c16ee171f7486cac4618a54d59408003d92ee48fe550b3b75e24e0f9cbe6c37",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.7787,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2684,
-    "width": 4.97213459014893
+    "triangles": 3956,
+    "width": 4.59386301040649
   },
   {
     "bounds_blender": [
@@ -5854,8 +5854,8 @@
     ],
     "culture": "river",
     "delivery": "river_tower.glb",
-    "depth": 2.78712368011475,
-    "height": 5.63322496414185,
+    "depth": 1.97267591953278,
+    "height": 7.7432804107666,
     "id": "building/river/tower",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5867,7 +5867,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "moving_nodes": [],
     "name": "Wachturm",
     "path": "assets_m8/river/tower.glb",
@@ -5889,20 +5889,20 @@
       ]
     },
     "role": "tower",
-    "sha256": "f1f52ec402e23ef7e63a2a18974cc8aaebf9c13f504d7d94a1714ef1ec79aaac",
+    "sha256": "f42a368b5269174cc12dafc24e536369e9e7d4998ea17b1298beb57aa002e9a2",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.9427,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1044,
-    "width": 2.78712368011475
+    "triangles": 1116,
+    "width": 2.00281810760498
   },
   {
     "bounds_blender": [
@@ -5921,8 +5921,8 @@
     ],
     "culture": "river",
     "delivery": "river_graniteMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.58717155456543,
+    "height": 1.99285864830017,
     "id": "building/river/graniteMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5932,7 +5932,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Granitbergwerk",
     "path": "assets_m8/river/graniteMine.glb",
@@ -5954,20 +5954,20 @@
       ]
     },
     "role": "graniteMine",
-    "sha256": "f6df56c0e95441a96512442855154ed6478b49c6664cc0e66b15c886b9efb5fd",
+    "sha256": "95d17119fb56bccc86f58a0e4754bd82257b122482f2e742b8fa7f49a57ef3b9",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3972,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.85836291313171
   },
   {
     "bounds_blender": [
@@ -5986,8 +5986,8 @@
     ],
     "culture": "river",
     "delivery": "river_saltMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.63822793960571,
+    "height": 1.99285864830017,
     "id": "building/river/saltMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -5997,7 +5997,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Salzbergwerk",
     "path": "assets_m8/river/saltMine.glb",
@@ -6019,20 +6019,20 @@
       ]
     },
     "role": "saltMine",
-    "sha256": "419c14a1789e680259d9970ff42ad3488303eca64b104d969b39c9404baa3d94",
+    "sha256": "18417c6d1cbe2d16bbf05aea1929db2eed179c3a290eb064a8b46a8eb53aedbb",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3249,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 4.22617626190186
   },
   {
     "bounds_blender": [
@@ -6051,8 +6051,8 @@
     ],
     "culture": "river",
     "delivery": "river_gemMine.glb",
-    "depth": 3.74354934692383,
-    "height": 2.96675992012024,
+    "depth": 3.57229447364807,
+    "height": 1.99285864830017,
     "id": "building/river/gemMine",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6062,7 +6062,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 15,
+    "mesh_groups": 37,
     "moving_nodes": [],
     "name": "Edelsteinbergwerk",
     "path": "assets_m8/river/gemMine.glb",
@@ -6084,20 +6084,20 @@
       ]
     },
     "role": "gemMine",
-    "sha256": "6681ef0e8c7c92a776a2bbea6538ffbdc66f464dcd422c7e09899116322a398a",
+    "sha256": "0a54e4b781cef7f91c8f22cb9a04ffd153706801c2c3c5294ae61bf0f0c720b1",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3923,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1948,
-    "width": 4.43920230865479
+    "triangles": 3420,
+    "width": 3.8628351688385
   },
   {
     "bounds_blender": [
@@ -6116,8 +6116,8 @@
     ],
     "culture": "river",
     "delivery": "river_hunter.glb",
-    "depth": 3.04404807090759,
-    "height": 1.69499778747559,
+    "depth": 2.15999984741211,
+    "height": 1.86387991905212,
     "id": "building/river/hunter",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6133,7 +6133,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 21,
+    "mesh_groups": 27,
     "moving_nodes": [],
     "name": "Jägerhütte",
     "path": "assets_m8/river/hunter.glb",
@@ -6155,20 +6155,20 @@
       ]
     },
     "role": "hunter",
-    "sha256": "945ae3d6163400099f83d2d716bee58ebfced2b8d7fd1c44e85ac4dd2c33d05e",
+    "sha256": "87b014e72853f430e66433efbb84db707b7460972cd5bd32a8784b8b32f71902",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3675,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2188,
-    "width": 3.4318995475769
+    "triangles": 2016,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -6187,8 +6187,8 @@
     ],
     "culture": "river",
     "delivery": "river_curing.glb",
-    "depth": 2.97852802276611,
-    "height": 1.95610392093658,
+    "depth": 2.15999984741211,
+    "height": 2.17887997627258,
     "id": "building/river/curing",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6203,7 +6203,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Pökelei",
     "path": "assets_m8/river/curing.glb",
@@ -6225,20 +6225,20 @@
       ]
     },
     "role": "curing",
-    "sha256": "80b500acf5d739dfda32dcc351f0f3a882beb03a6de71799e52c09095b5ded7d",
+    "sha256": "061b3f96db6e9a1ac8f1cf90c9809985586c467a50f5a4a68ef723ed91666eb7",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4061,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -6257,8 +6257,8 @@
     ],
     "culture": "river",
     "delivery": "river_brickworks.glb",
-    "depth": 2.88066577911377,
-    "height": 1.8964159488678,
+    "depth": 2.11999988555908,
+    "height": 2.21000003814697,
     "id": "building/river/brickworks",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6273,7 +6273,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 24,
+    "mesh_groups": 34,
     "moving_nodes": [],
     "name": "Ziegelbrennerei",
     "path": "assets_m8/river/brickworks.glb",
@@ -6295,20 +6295,20 @@
       ]
     },
     "role": "brickworks",
-    "sha256": "f375d8533a4186d4af8b697f8df3eae1e4ad432310da9878441a48d3cbf8dcba",
+    "sha256": "66eca90e64b51fd24e0161eecb4fc482f9d85d250b0d379865ecc1cac9db983d",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4071,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2256,
-    "width": 3.27226400375366
+    "triangles": 2332,
+    "width": 2.5521285533905
   },
   {
     "bounds_blender": [
@@ -6327,8 +6327,8 @@
     ],
     "culture": "river",
     "delivery": "river_tannery.glb",
-    "depth": 2.97852802276611,
-    "height": 1.95610392093658,
+    "depth": 2.15999984741211,
+    "height": 2.17887997627258,
     "id": "building/river/tannery",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6344,7 +6344,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 33,
     "moving_nodes": [],
     "name": "Gerberei",
     "path": "assets_m8/river/tannery.glb",
@@ -6366,20 +6366,20 @@
       ]
     },
     "role": "tannery",
-    "sha256": "d8b2fe5c6a06357588355fc5f3b0260c900afacc788a71e331227c5071ccb4f8",
+    "sha256": "27a42db4527be1447a9ef7c9cdb0b19acb8e7ee03300fd3891644c905ba5afeb",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4061,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2372,
-    "width": 3.54152011871338
+    "triangles": 2272,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -6398,8 +6398,8 @@
     ],
     "culture": "river",
     "delivery": "river_bowmaker.glb",
-    "depth": 2.97852802276611,
-    "height": 1.95610392093658,
+    "depth": 2.15999984741211,
+    "height": 2.17887997627258,
     "id": "building/river/bowmaker",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6414,7 +6414,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 23,
+    "mesh_groups": 30,
     "moving_nodes": [],
     "name": "Bogenmacher",
     "path": "assets_m8/river/bowmaker.glb",
@@ -6436,20 +6436,20 @@
       ]
     },
     "role": "bowmaker",
-    "sha256": "3ff9afcbeebe67536b2e36db2cbc6baefbe9da8f57d814ec4047a83f4d4a0774",
+    "sha256": "0345833fec3cb88f259a7a7fdc729edde1045a3fda72bf6114e8c1e8c28c0094",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.4061,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2308,
-    "width": 3.5617880821228
+    "triangles": 2196,
+    "width": 2.41625690460205
   },
   {
     "bounds_blender": [
@@ -6468,8 +6468,8 @@
     ],
     "culture": "river",
     "delivery": "river_irrigation.glb",
-    "depth": 2.71934247016907,
-    "height": 1.80812740325928,
+    "depth": 2.11999988555908,
+    "height": 1.78284001350403,
     "id": "building/river/irrigation",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6478,7 +6478,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 27,
+    "mesh_groups": 36,
     "moving_nodes": [
       "WaterWheel"
     ],
@@ -6502,20 +6502,20 @@
       ]
     },
     "role": "irrigation",
-    "sha256": "d15b538c1b4c6c07e55998e99eee6032c4386d26b01fd7af72cacaf24d1d42f6",
+    "sha256": "76e55f40608c88ead5b56e3b6d6cb9532d7034d91fa1bd43d62cd290eb09360f",
     "size": [
       2.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       0.5458,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2672,
-    "width": 3.24422788619995
+    "triangles": 2744,
+    "width": 2.35412859916687
   },
   {
     "bounds_blender": [
@@ -6534,8 +6534,8 @@
     ],
     "culture": "river",
     "delivery": "river_guardhut.glb",
-    "depth": 3.65303254127502,
-    "height": 2.90700006484985,
+    "depth": 2.2632360458374,
+    "height": 3.7813572883606,
     "id": "building/river/guardhut",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6550,7 +6550,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "moving_nodes": [],
     "name": "Wachhütte",
     "path": "assets_m8/river/guardhut.glb",
@@ -6572,20 +6572,20 @@
       ]
     },
     "role": "guardhut",
-    "sha256": "58429ce80ac022b34e214223cb625594475f609c284596bf3142a4d0e82f76cf",
+    "sha256": "4a13d6fb32a1bd18122204f35a9b65d88bff23fd82deee39674ced6fc1df158f",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       0.3636,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1012,
-    "width": 3.65303254127502
+    "triangles": 1164,
+    "width": 2.2632360458374
   },
   {
     "bounds_blender": [
@@ -6604,8 +6604,8 @@
     ],
     "culture": "river",
     "delivery": "river_fortress.glb",
-    "depth": 3.66376399993896,
-    "height": 3.17302417755127,
+    "depth": 2.63936614990234,
+    "height": 3.66351819038391,
     "id": "building/river/fortress",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6622,7 +6622,7 @@
       "wood",
       "woodLight"
     ],
-    "mesh_groups": 25,
+    "mesh_groups": 50,
     "moving_nodes": [],
     "name": "Festung",
     "path": "assets_m8/river/fortress.glb",
@@ -6644,20 +6644,20 @@
       ]
     },
     "role": "fortress",
-    "sha256": "dfecdcdaddaabdc709bb49eb290275df02632d6ab0dbc0f64dd7a728fcc3feaa",
+    "sha256": "013c4d2aff83d7585ae00fc1d8c33401749fc1ec537606dbd87fa0f0fcc61c4e",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       0.9752,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2684,
-    "width": 5.455979347229
+    "triangles": 3956,
+    "width": 5.04288673400879
   },
   {
     "bounds_blender": [
@@ -6676,8 +6676,8 @@
     ],
     "culture": "river",
     "delivery": "river_scouttower.glb",
-    "depth": 1.8480486869812,
-    "height": 6.19004678726196,
+    "depth": 1.54156017303467,
+    "height": 6.7577600479126,
     "id": "building/river/scouttower",
     "lod1_target": 10000.0,
     "material_grain_maps": [
@@ -6688,7 +6688,7 @@
       "trim",
       "wood"
     ],
-    "mesh_groups": 12,
+    "mesh_groups": 14,
     "moving_nodes": [],
     "name": "Spähturm",
     "path": "assets_m8/river/scouttower.glb",
@@ -6710,29 +6710,29 @@
       ]
     },
     "role": "scouttower",
-    "sha256": "aa8b767f53964db60f000bf99e9d814abda43e5e2956a90198e25446ff1e92bd",
+    "sha256": "7e096e468bd6993fa34bc6aa3582a5bf8ded50f9241b40b626c59044d6d059f5",
     "size": [
       1.0,
       1.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.3889,
       0.82
     ],
     "triangle_limit": 30000.0,
-    "triangles": 936,
-    "width": 2.06207990646362
+    "triangles": 1056,
+    "width": 1.78726005554199
   },
   {
     "culture": "alpine",
     "delivery": "alpine_house.glb",
-    "depth": 2.17000007629395,
-    "height": 2.08156394958496,
+    "depth": 2.15999984741211,
+    "height": 2.38689756393433,
     "id": "building/alpine/house",
     "lod1_target": 10000.0,
-    "mesh_groups": 18,
+    "mesh_groups": 29,
     "name": "Wohnhaus",
     "path": "assets_m8/alpine/house.glb",
     "points": {
@@ -6753,29 +6753,29 @@
       ]
     },
     "role": "house",
-    "sha256": "b150a0328373f3afcf48d66575d7ba52bc72d4b0d77915e1716d28e6adbbd7c3",
+    "sha256": "c5af4812fa78d5ae770890cc922abe69b49dfc8bd5134521040efcb15401d719",
     "size": [
       1.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.2421,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1904,
-    "width": 2.41000008583069
+    "triangles": 2032,
+    "width": 2.41625690460205
   },
   {
     "culture": "alpine",
     "delivery": "alpine_port.glb",
-    "depth": 2.42700004577637,
-    "height": 1.87060236930847,
+    "depth": 2.40238189697266,
+    "height": 2.01500010490417,
     "id": "building/alpine/port",
     "lod1_target": 10000.0,
-    "mesh_groups": 22,
+    "mesh_groups": 35,
     "name": "Hafen",
     "path": "assets_m8/alpine/port.glb",
     "points": {
@@ -6796,29 +6796,29 @@
       ]
     },
     "role": "port",
-    "sha256": "353ae69f787566df3a7c42011b02f4652f31474196fe8d3af809689a3da14a66",
+    "sha256": "afdc42e60ded4532ee2b2217298afe38b019087401179ca88cfbb08e49d42a39",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.7514,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2872,
-    "width": 2.39400005340576
+    "triangles": 3416,
+    "width": 2.41012859344482
   },
   {
     "culture": "alpine",
     "delivery": "alpine_shipyard.glb",
-    "depth": 2.42700004577637,
-    "height": 1.87060236930847,
+    "depth": 2.40238189697266,
+    "height": 2.01500010490417,
     "id": "building/alpine/shipyard",
     "lod1_target": 10000.0,
-    "mesh_groups": 22,
+    "mesh_groups": 35,
     "name": "Schiffswerft",
     "path": "assets_m8/alpine/shipyard.glb",
     "points": {
@@ -6839,29 +6839,29 @@
       ]
     },
     "role": "shipyard",
-    "sha256": "2631017a40c052a853e2c2d7411f768e88c647db43370742023b3ad834b35ec0",
+    "sha256": "7778d65051c06f29744e7a2afd18f1fb01f9fb8444d222f2f23d7f12642d5049",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.7514,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2872,
-    "width": 2.39400005340576
+    "triangles": 3416,
+    "width": 2.41012859344482
   },
   {
     "culture": "alpine",
     "delivery": "alpine_shrine.glb",
-    "depth": 2.11199998855591,
-    "height": 2.31957006454468,
+    "depth": 2.01022338867188,
+    "height": 3.31087779998779,
     "id": "building/alpine/shrine",
     "lod1_target": 10000.0,
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "name": "Kulturstätte",
     "path": "assets_m8/alpine/shrine.glb",
     "points": {
@@ -6882,29 +6882,29 @@
       ]
     },
     "role": "shrine",
-    "sha256": "21ea2817ecf5837a30db23634692b806597d7f91cb830af79c48fbcbb894d66a",
+    "sha256": "e635f6d077c66c868943cb08f3118ad3e5a7bb593f65c9c7ee67f087809241d7",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       2.5663,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3524,
-    "width": 2.079913854599
+    "triangles": 2836,
+    "width": 2.01022338867188
   },
   {
     "culture": "alpine",
     "delivery": "alpine_storage.glb",
-    "depth": 2.28999996185303,
-    "height": 1.73675775527954,
+    "depth": 2.32000017166138,
+    "height": 1.93300008773804,
     "id": "building/alpine/storage",
     "lod1_target": 10000.0,
-    "mesh_groups": 19,
+    "mesh_groups": 30,
     "name": "Warenlager",
     "path": "assets_m8/alpine/storage.glb",
     "points": {
@@ -6925,29 +6925,29 @@
       ]
     },
     "role": "storage",
-    "sha256": "ccc401848cbbead41206b1e3628fff1159ae42e0f9e0be00a1e153da1a84802f",
+    "sha256": "fbdc8cdf1dc0db80100817c294bbe59b5dc9fc6a66253c2046b38584247da8ba",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.6498,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1796,
-    "width": 2.63000011444092
+    "triangles": 2196,
+    "width": 2.68025684356689
   },
   {
     "culture": "highland",
     "delivery": "highland_house.glb",
-    "depth": 2.17000007629395,
-    "height": 2.27683997154236,
+    "depth": 2.15999984741211,
+    "height": 2.6529643535614,
     "id": "building/highland/house",
     "lod1_target": 10000.0,
-    "mesh_groups": 18,
+    "mesh_groups": 29,
     "name": "Wohnhaus",
     "path": "assets_m8/highland/house.glb",
     "points": {
@@ -6968,29 +6968,29 @@
       ]
     },
     "role": "house",
-    "sha256": "7753de8ade3725d4ce900fa95a2d9bf3533d071317bfbefb8d8d2158620180eb",
+    "sha256": "054b4ccdcacf8c05f7f705ef1a197b480e932b8e96eb99bae18b1327aff04126",
     "size": [
       1.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.2421,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1904,
-    "width": 2.41000008583069
+    "triangles": 2032,
+    "width": 2.41625690460205
   },
   {
     "culture": "highland",
     "delivery": "highland_port.glb",
-    "depth": 2.42700004577637,
-    "height": 2.02011775970459,
+    "depth": 2.40238189697266,
+    "height": 2.16899991035461,
     "id": "building/highland/port",
     "lod1_target": 10000.0,
-    "mesh_groups": 22,
+    "mesh_groups": 35,
     "name": "Hafen",
     "path": "assets_m8/highland/port.glb",
     "points": {
@@ -7011,29 +7011,29 @@
       ]
     },
     "role": "port",
-    "sha256": "07dd44edfa78df0e1a132ef50ba21d8d4067eaaa694be23010bf28e45793362c",
+    "sha256": "b35a27047b01c6c8f92870c9ce82c6be5c3b2a53fec430ab14fbf7bddc71309f",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.7817,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2872,
-    "width": 2.39400005340576
+    "triangles": 3416,
+    "width": 2.41012859344482
   },
   {
     "culture": "highland",
     "delivery": "highland_shipyard.glb",
-    "depth": 2.42700004577637,
-    "height": 2.02011775970459,
+    "depth": 2.40238189697266,
+    "height": 2.16899991035461,
     "id": "building/highland/shipyard",
     "lod1_target": 10000.0,
-    "mesh_groups": 22,
+    "mesh_groups": 35,
     "name": "Schiffswerft",
     "path": "assets_m8/highland/shipyard.glb",
     "points": {
@@ -7054,29 +7054,29 @@
       ]
     },
     "role": "shipyard",
-    "sha256": "ed457bc8f039610c76774aa7632e4d5649b5910cf0ddf5df05edb6e56b3bee9f",
+    "sha256": "7a616602457d3ee359d8cad4e61d4b7841b350a0475f0786c2233ee3c466fd98",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.7817,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2872,
-    "width": 2.39400005340576
+    "triangles": 3416,
+    "width": 2.41012859344482
   },
   {
     "culture": "highland",
     "delivery": "highland_shrine.glb",
-    "depth": 2.11199998855591,
-    "height": 2.31957006454468,
+    "depth": 2.01022338867188,
+    "height": 3.31087779998779,
     "id": "building/highland/shrine",
     "lod1_target": 10000.0,
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "name": "Kulturstätte",
     "path": "assets_m8/highland/shrine.glb",
     "points": {
@@ -7097,29 +7097,29 @@
       ]
     },
     "role": "shrine",
-    "sha256": "8a71fde9b7d3dca35afbf6560ff8e7c83309c02a4648d8a0ef7fe9cfaa6976a9",
+    "sha256": "a4a9da5b582657e58dad4f34bab17c40272068e834d762926fd5e7fe427456b7",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       2.5663,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3524,
-    "width": 2.079913854599
+    "triangles": 2836,
+    "width": 2.01022338867188
   },
   {
     "culture": "highland",
     "delivery": "highland_storage.glb",
-    "depth": 2.28999996185303,
-    "height": 1.93883776664734,
+    "depth": 2.32000017166138,
+    "height": 2.08772015571594,
     "id": "building/highland/storage",
     "lod1_target": 10000.0,
-    "mesh_groups": 19,
+    "mesh_groups": 30,
     "name": "Warenlager",
     "path": "assets_m8/highland/storage.glb",
     "points": {
@@ -7140,29 +7140,29 @@
       ]
     },
     "role": "storage",
-    "sha256": "67b6afb84da31de7217df612c53c8e411fbe7c12fcca1ad25c97d0cb45ea563c",
+    "sha256": "b8aedcee23f393ce42b14d53d6a326a148f064359f5a0132829b48b9cf9e3bf4",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.7778,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1796,
-    "width": 2.63000011444092
+    "triangles": 2196,
+    "width": 2.68025684356689
   },
   {
     "culture": "river",
     "delivery": "river_house.glb",
-    "depth": 2.17000007629395,
-    "height": 1.95610392093658,
+    "depth": 2.15999984741211,
+    "height": 2.17887997627258,
     "id": "building/river/house",
     "lod1_target": 10000.0,
-    "mesh_groups": 18,
+    "mesh_groups": 29,
     "name": "Wohnhaus",
     "path": "assets_m8/river/house.glb",
     "points": {
@@ -7183,29 +7183,29 @@
       ]
     },
     "role": "house",
-    "sha256": "69b21b3926525ff3e30c0fe8a6090d3e3c0e6eedfb4def5fdf46082d85bbc847",
+    "sha256": "3f5d68827eab91c7d95113018761401351fe1784fdfc9cb9aac1c599927e6bee",
     "size": [
       1.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       0.84,
       1.2421,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1904,
-    "width": 2.41000008583069
+    "triangles": 2032,
+    "width": 2.41625690460205
   },
   {
     "culture": "river",
     "delivery": "river_port.glb",
-    "depth": 2.42700004577637,
-    "height": 1.87060236930847,
+    "depth": 2.40238189697266,
+    "height": 1.93759834766388,
     "id": "building/river/port",
     "lod1_target": 10000.0,
-    "mesh_groups": 22,
+    "mesh_groups": 35,
     "name": "Hafen",
     "path": "assets_m8/river/port.glb",
     "points": {
@@ -7226,29 +7226,29 @@
       ]
     },
     "role": "port",
-    "sha256": "81d25922db74914ece5c318fe0076a20deadf657156456b4df4bf97c3bc44450",
+    "sha256": "541d3f6ebbdcbb62d1d1b0aca778e02c536bd7408d5925c02723c1001c6be983",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.7514,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2872,
-    "width": 2.39400005340576
+    "triangles": 3416,
+    "width": 2.41012859344482
   },
   {
     "culture": "river",
     "delivery": "river_shipyard.glb",
-    "depth": 2.42700004577637,
-    "height": 1.87060236930847,
+    "depth": 2.40238189697266,
+    "height": 1.93759834766388,
     "id": "building/river/shipyard",
     "lod1_target": 10000.0,
-    "mesh_groups": 22,
+    "mesh_groups": 35,
     "name": "Schiffswerft",
     "path": "assets_m8/river/shipyard.glb",
     "points": {
@@ -7269,29 +7269,29 @@
       ]
     },
     "role": "shipyard",
-    "sha256": "43434bbdc2c6d5f34f8fa9b197a349b8de535eccfd255524b2ac9e0f719952fc",
+    "sha256": "d32ee54458d3448e1187c4fe178d584570ac333560c82528f76095a3fc88bbd4",
     "size": [
       3.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       2.52,
       1.7514,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 2872,
-    "width": 2.39400005340576
+    "triangles": 3416,
+    "width": 2.41012859344482
   },
   {
     "culture": "river",
     "delivery": "river_shrine.glb",
-    "depth": 2.11199998855591,
-    "height": 2.31957006454468,
+    "depth": 2.01022338867188,
+    "height": 3.31087779998779,
     "id": "building/river/shrine",
     "lod1_target": 10000.0,
-    "mesh_groups": 13,
+    "mesh_groups": 15,
     "name": "Kulturstätte",
     "path": "assets_m8/river/shrine.glb",
     "points": {
@@ -7312,29 +7312,29 @@
       ]
     },
     "role": "shrine",
-    "sha256": "c7632afb4b80e0501ae02757d9c243874e1268126fb934a2ebc3afd6b0e5db9d",
+    "sha256": "549e065734376704fafd30b173d4425f3481ac7dee943cea1b004787724671e1",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       2.5663,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 3524,
-    "width": 2.079913854599
+    "triangles": 2836,
+    "width": 2.01022338867188
   },
   {
     "culture": "river",
     "delivery": "river_storage.glb",
-    "depth": 2.28999996185303,
-    "height": 1.59995770454407,
+    "depth": 2.32000017166138,
+    "height": 1.76884007453918,
     "id": "building/river/storage",
     "lod1_target": 10000.0,
-    "mesh_groups": 19,
+    "mesh_groups": 30,
     "name": "Warenlager",
     "path": "assets_m8/river/storage.glb",
     "points": {
@@ -7355,19 +7355,19 @@
       ]
     },
     "role": "storage",
-    "sha256": "6350ef16ee8ecba2054c501af8ae5addec1d6fa44cdb5f2f2b1db76803f47d47",
+    "sha256": "95ac60507fb98ef68d1b82c00fcd818c1bf1244a1fdafa47c9628feea2bda64b",
     "size": [
       2.0,
       2.0
     ],
-    "source": "original stylized Blender 4.2 PBR model",
+    "source": "original realistic medieval Blender 4.2 + Poly Haven CC0 PBR model",
     "target_m": [
       1.68,
       1.2658,
       1.64
     ],
     "triangle_limit": 30000.0,
-    "triangles": 1796,
-    "width": 2.63000011444092
+    "triangles": 2196,
+    "width": 2.68025684356689
   }
 ]
