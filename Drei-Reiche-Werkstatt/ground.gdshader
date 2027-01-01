@@ -39,9 +39,9 @@ void fragment(){
  ALBEDO=mix(ALBEDO,mix(soil,turf,grass)*(1.-wetness*.21)*(1.-shade*cloudiness*.31),fog_factor*.88);
  float closeup=1.-smoothstep(.007,.032,length(fwidth(p)));
  float crags=noise(p*4.8+noise(p*2.7));
- float cliff=smoothstep(.021,.168,grade+.036*(crags-.5));
+ float cliff=smoothstep(.085,.30,grade+.065*(crags-.5));
  float layer=sin(world_pos.y*37.+noise(p*3.)*5.);
- vec3 shale=mix(vec3(.064,.052,.045),vec3(.265,.236,.192),.12+.79*crags+.09*layer);
+ vec3 shale=mix(vec3(.145,.119,.096),vec3(.40,.352,.285),clamp(.12+.79*crags+.035*layer,0.,1.));
  float sand=1.-smoothstep(-.04,.18,world_pos.y+.047*(crags-.5));
  vec3 beach=mix(vec3(.156,.109,.063),vec3(.41,.309,.162),fleck);
  ALBEDO=mix(ALBEDO,beach,sand*.56*fog_factor);
