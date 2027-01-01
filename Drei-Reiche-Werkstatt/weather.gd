@@ -10,6 +10,7 @@ var elapsed:float=0.
 var hour:float=9.5
 var wind_dir:=Vector2(.86,.51).normalized()
 var effects:=true
+var day_locked:=false
 var environment:Environment
 var sun:DirectionalLight3D
 var sky_mat:ShaderMaterial
@@ -93,7 +94,7 @@ func jump_hour():
 
 func update(dt:float,focus:Vector3):
 	elapsed+=dt
-	hour=fposmod(hour+dt*24./480.,24.)
+	if not day_locked:hour=fposmod(hour+dt*24./480.,24.)
 	var target:Dictionary=PRESETS[mode]
 	var a:=1.-exp(-dt*1.5)
 	strength=lerpf(strength,target.wind,a)
@@ -109,10 +110,10 @@ func update(dt:float,focus:Vector3):
 	sun_rotation=Vector3(-maxf(2.,asin(clampf(elevation,-1.,1.))*180./PI*.72),-125.+hour*10.,0.)
 	var day_color:=Color("#fff0cf").lerp(Color("#ffad63"),twilight*.92)
 	light_color=day_color.lerp(Color("#d8e4ed"),cloud*.70)
-	light_energy=pow(direct_sun,.6)*1.14*(1.-cloud*.73)
-	ambient=Color("#7084b8").lerp(Color("#d2e3e7"),daylight).lerp(Color("#a6bac5"),rain*.55)
+	light_energy=maxf(.18,pow(direct_sun,.6)*1.14*(1.-cloud*.73))
+	ambient=Color("#8fa4cc").lerp(Color("#d2e3e7"),daylight).lerp(Color("#a6bac5"),rain*.55)
 	ambient=ambient.lerp(Color("#caa8a6"),twilight*.19)
-	ambient_energy=lerpf(.23,.47,daylight)+cloud*.09*daylight
+	ambient_energy=lerpf(.46,.54,daylight)+cloud*.08*daylight
 	# Orthographic camera sits 170 world units away: keep aerial haze subtle.
 	fog_density=lerpf(.00017,.00065,cloud)+rain*.0011
 	sun.rotation_degrees=sun_rotation
