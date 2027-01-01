@@ -29,10 +29,13 @@ func setup(env:Environment,directional:DirectionalLight3D):
 	environment=env
 	var advanced:=RenderingServer.get_current_rendering_method()=="forward_plus"
 	environment.glow_enabled=true
-	environment.glow_intensity=.42
-	environment.glow_strength=.84
-	environment.glow_bloom=.045
-	environment.glow_hdr_threshold=1.12
+	environment.glow_intensity=.46
+	environment.glow_strength=.88
+	environment.glow_bloom=.07
+	environment.glow_hdr_threshold=1.05
+	environment.glow_hdr_scale=1.8
+	environment.ambient_light_source=Environment.AMBIENT_SOURCE_SKY
+	environment.ambient_light_sky_contribution=0.65
 	if advanced:
 		environment.ssr_enabled=true
 		environment.ssr_max_steps=48
@@ -104,7 +107,7 @@ func update(dt:float,focus:Vector3):
 	wetness=lerpf(wetness,rain,1.-exp(-dt*(.20 if rain>wetness else .04)))
 	var warm:=twilight
 	sun_rotation=Vector3(-maxf(2.,asin(clampf(elevation,-1.,1.))*180./PI*.72),-125.+hour*10.,0.)
-	var day_color:=Color("#fff2da").lerp(Color("#ffb274"),twilight*.90)
+	var day_color:=Color("#fff0cf").lerp(Color("#ffad63"),twilight*.92)
 	light_color=day_color.lerp(Color("#d8e4ed"),cloud*.70)
 	light_energy=pow(direct_sun,.6)*1.14*(1.-cloud*.73)
 	ambient=Color("#7084b8").lerp(Color("#d2e3e7"),daylight).lerp(Color("#a6bac5"),rain*.55)
@@ -115,7 +118,7 @@ func update(dt:float,focus:Vector3):
 	sun.rotation_degrees=sun_rotation
 	sun.light_color=light_color
 	sun.light_energy=light_energy
-	sun.shadow_blur=1.25+cloud*1.1
+	sun.shadow_blur=1.55+cloud*1.25
 	sun.shadow_enabled=direct_sun>.02
 	environment.ambient_light_color=ambient
 	environment.ambient_light_energy=ambient_energy

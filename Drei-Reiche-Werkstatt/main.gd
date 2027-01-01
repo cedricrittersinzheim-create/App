@@ -112,11 +112,13 @@ func _ready():
 	var env := Environment.new()
 	env.background_mode = Environment.BG_COLOR
 	env.background_color = Color("#bfcac3")
-	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	env.ambient_light_color = Color("#c5d6e4")
-	env.ambient_light_energy = 0.68
-	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
-	env.tonemap_exposure=1.0
+	env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
+	env.ambient_light_color = Color("#d8e3dc")
+	env.ambient_light_sky_contribution = 0.65
+	env.ambient_light_energy = 0.72
+	env.tonemap_mode = Environment.TONE_MAPPER_AGX
+	env.tonemap_exposure = 1.06
+	env.tonemap_white = 6.0
 	var we := WorldEnvironment.new()
 	we.environment=env
 	add_child(we)
@@ -125,9 +127,15 @@ func _ready():
 	sun.light_energy=1.65
 	sun.light_color=Color("#ffe3b5")
 	sun.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
-	sun.shadow_blur=1.8
+	sun.directional_shadow_blend_splits=true
+	sun.directional_shadow_split_1=0.12
+	sun.directional_shadow_split_2=0.28
+	sun.directional_shadow_split_3=0.55
+	sun.shadow_bias=0.03
+	sun.shadow_normal_bias=1.25
+	sun.shadow_blur=1.65
 	sun.shadow_enabled=true
-	sun.directional_shadow_max_distance=60
+	sun.directional_shadow_max_distance=95
 	add_child(sun)
 	add_child(weather)
 	weather.setup(env,sun)

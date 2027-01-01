@@ -49,7 +49,12 @@ void fragment(){
  float grit=noise(p*64.);
  float blades=noise(vec2(p.x*46.,p.y*17.)+crags*4.);
  ALBEDO*=1.+closeup*fog_factor*((grit-.5)*.24+(blades-.5)*.22);
- NORMAL_MAP=normalize(vec3(grit-.5,blades-.5,5.)).xyz*.5+.5;
+ float nx=noise((p+vec2(.04,0.))*24.)-noise((p-vec2(.04,0.))*24.);
+ float nz=noise((p+vec2(0.,.04))*24.)-noise((p-vec2(0.,.04))*24.);
+ NORMAL_MAP=normalize(vec3(nx*1.35+(grit-.5)*.28,nz*1.35+(blades-.5)*.28,2.6))*.5+.5;
+ NORMAL_MAP_DEPTH=mix(.55,.95,closeup)*fog_factor;
+ ROUGHNESS=mix(mix(.86,.74,cliff),0.32,clamp(wetness*.75+puddle*.65,0.,1.));
+ SPECULAR=mix(.36,.52,clamp(wetness+cliff*.4,0.,1.));
  ALBEDO*=1.-puddle*.12;
  if(winter){
   float cover=smoothstep(.22,.62,.35*field+.5*fleck+.22*noise(p*1.6)-grade*.45);
