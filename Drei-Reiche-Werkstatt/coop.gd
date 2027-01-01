@@ -245,6 +245,10 @@ func stop():
 	previous_orders=""
 	hide_map()
 	last_world=""
+	last_struct_key=""
+	last_map_send=0
+	cooldown=0
+	pending_cmds.clear()
 	guest.move_people([])
 	guest.ready_map=false
 	if peer:peer.close()
@@ -260,6 +264,8 @@ func stop():
 
 func start_host(separate:bool=false):
 	stop()
+	if menu!=null and menu.game!=null and menu.game.has_method("is_walk_mode") and menu.game.is_walk_mode():
+		menu.game.player_avatar.exit()
 	if separate and not menu.game.rival_controller.active:
 		status="Zuerst ein Gefecht starten"
 		return
@@ -287,6 +293,8 @@ func join(ip:String,code:String):
 		status="Bitte IP und Raumcode prüfen"
 		return
 	stop()
+	if menu!=null and menu.game!=null and menu.game.has_method("is_walk_mode") and menu.game.is_walk_mode():
+		menu.game.player_avatar.exit()
 	peer=ENetMultiplayerPeer.new()
 	if peer.create_client(ip,PORT)!=OK:
 		stop()
@@ -298,6 +306,7 @@ func join(ip:String,code:String):
 	peer.peer_connected.connect(func(id):send(id,["join",pin]))
 
 func send(id:int,data:Array):
+	if peer==null:return
 	peer.set_target_peer(id)
 	peer.put_packet(JSON.stringify(data).to_utf8_buffer())
 
@@ -423,6 +432,9 @@ func _process(_dt):
 		if host and partner!=0 and now>=next_send:
 			next_send=now+500
 			var s=realm()
+			if s==null:
+				stop()
+				return
 			var lines:=("Gegenreich   ·   " if duel_mode else "Koop   ·   ")+"Gebäude %d    Wege %d    Spielzeit %d s\n"%[s.buildings.size(),s.roads.size(),int(s.simulation_ticks/10.)]
 			for i in range(GOODS.size()):
 				lines+=NAMES[i]+"   %d     Priorität %+d\n"%[s.stock.get(GOODS[i],0),s.transport_priorities.get(GOODS[i],0)]

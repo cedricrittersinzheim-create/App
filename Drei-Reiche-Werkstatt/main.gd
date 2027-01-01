@@ -433,6 +433,7 @@ func toggle_walk_mode():
 
 func reset_world(c:String,s:int,n:int,initialize:bool=true,ai_level:String="",origin:=Vector2i(-1,-1)):
 	if is_walk_mode():player_avatar.exit()
+	accumulator=0.0
 	views.clear()
 	stop_pan()
 	chapter_time=0.
@@ -514,7 +515,12 @@ func reset_world(c:String,s:int,n:int,initialize:bool=true,ai_level:String="",or
 		ai_job_visual=JobVisual.new();ai_job_visual.setup(self,rival_controller.ai,true)
 
 func save_current_world(path:String="user://drei_reiche_m8_visual.save")->bool:
-	return sim.save_game(path,{"weather_mode":weather.mode,"hour":weather.hour,"elapsed":weather.elapsed,"strength":weather.strength,"rain":weather.rain,"wetness":weather.wetness,"cloud":weather.cloud,"effects":weather.effects,"camera_focus":focus,"yaw":yaw,"zoom":zoom,"opponent":rival_controller.state(),"menu_m7":menu_m7.state() if is_instance_valid(menu_m7) else {}})
+	var avatar_parcel:Dictionary={}
+	var avatar_pickup:=Vector2i(-1,-1)
+	if is_walk_mode() and not player_avatar.carried_parcel.is_empty():
+		avatar_parcel=player_avatar.carried_parcel.duplicate(true)
+		avatar_pickup=player_avatar.pickup_flag
+	return sim.save_game(path,{"weather_mode":weather.mode,"hour":weather.hour,"elapsed":weather.elapsed,"strength":weather.strength,"rain":weather.rain,"wetness":weather.wetness,"cloud":weather.cloud,"effects":weather.effects,"camera_focus":focus,"yaw":yaw,"zoom":zoom,"opponent":rival_controller.state(),"menu_m7":menu_m7.state() if is_instance_valid(menu_m7) else {},"avatar_parcel":avatar_parcel,"avatar_pickup_flag":avatar_pickup})
 
 func load_saved_world(path:String=""):
 	if path=="":
@@ -534,6 +540,10 @@ func load_saved_world(path:String=""):
 	rival_controller.restore(sim,sim.saved_extras.get("opponent",{}))
 	reset_world(sim.culture,sim.seed_value,sim.size,false)
 	var extra:Dictionary=sim.saved_extras
+	var saved_parcel:Variant=extra.get("avatar_parcel",{})
+	if saved_parcel is Dictionary and not saved_parcel.is_empty():
+		var saved_pickup:Vector2i=extra.get("avatar_pickup_flag",sim.hq_flag)
+		sim.player_return_parcel(saved_parcel.duplicate(true),saved_pickup,sim.start)
 	weather.set_mode(int(extra.get("weather_mode",0)))
 	weather_choice.select(weather.mode)
 	weather.hour=float(extra.get("hour",9.5))
@@ -1457,7 +1467,7 @@ func _process(dt:float):
 		ground.set_shader_parameter("build_grid",not menu_open and selection!="road" and not is_instance_valid(hud_m8.gallery) and (selection=="flag" or sim.catalogue.has(selection) or (is_instance_valid(build_overlay) and build_overlay.show_sites)))
 		ground.set_shader_parameter("realm",["alpine","highland","river"].find(sim.culture))
 	m8_buildings.update_motions(dt,weather.effects and current_speed>0.,current_speed)
-	accumulator+=dt*current_speed
+	accumulator=minf(accumulator+minf(dt,0.25)*current_speed,0.5)
 	while accumulator>=0.1:
 		sim.tick(0.1)
 		if rival_controller.active:rival_controller.tick(.1)

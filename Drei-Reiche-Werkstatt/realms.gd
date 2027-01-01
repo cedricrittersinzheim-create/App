@@ -122,7 +122,7 @@ static func sail(s,r):
 		var b=s.buildings[v.target]
 		b.pending[timber]=b.pending.get(timber,0)+v.cargo
 		r.message="Fracht gelöscht. Träger übernehmen den Rücktransport."
-	elif v.target==0 and s.territory(v.land)==0 and not s.foreign_occupied(v.land) and not s.flags.has(v.land) and not s.occupied.has(v.land) and s.tiles[v.land].trees==0 and not s.job_claims.has(v.land):
+	elif v.target==0 and s.flags.has(v.origin) and s.tiles.has(v.land) and s.territory(v.land)==0 and not s.foreign_occupied(v.land) and not s.flags.has(v.land) and not s.occupied.has(v.land) and s.tiles[v.land].trees==0 and not s.job_claims.has(v.land):
 		r.settlements.append(v.land)
 		s.update_fog()
 		s.revision+=1

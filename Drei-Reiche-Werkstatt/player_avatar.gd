@@ -287,6 +287,8 @@ func update_camera(dt: float):
 func handle_input(event: InputEvent) -> bool:
 	if not active:
 		return false
+	if game != null and game.has_method("typing_focus") and game.typing_focus():
+		return false
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_ESCAPE:
 			exit()
@@ -350,6 +352,8 @@ func find_nearby_interaction() -> Dictionary:
 		return _dist_to_cell(a) < _dist_to_cell(b)
 	)
 	if not carried_parcel.is_empty():
+		if sim.has_method("sanitize_player_parcel"):
+			sim.sanitize_player_parcel(carried_parcel)
 		var res_name := good_label(String(carried_parcel.get("res", "")))
 		var dest_flag: Vector2i = sim.destination(carried_parcel)
 		# Prefer dropping at the parcel's destination flag if in range.
@@ -398,6 +402,9 @@ func find_nearby_interaction() -> Dictionary:
 	return {}
 
 func interact() -> Dictionary:
+	if game != null and "current_speed" in game and float(game.current_speed) <= 0.0:
+		set_notice("Spiel ist pausiert")
+		return {"ok": false, "reason": "paused"}
 	var action := find_nearby_interaction()
 	if action.is_empty():
 		set_notice("Nichts zum Interagieren in der Nähe")
