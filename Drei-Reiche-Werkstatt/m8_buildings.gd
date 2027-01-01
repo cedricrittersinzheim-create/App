@@ -258,6 +258,8 @@ var finishes:Dictionary={}
 func finish_model(model:Node3D,culture:String):
 	for node in model.find_children("*","MeshInstance3D",true,false):
 		if node.mesh==null:continue
+		var active_mat:Material=node.get_active_material(0) if node.mesh.get_surface_count()>0 else null
+		if active_mat is StandardMaterial3D and (active_mat.albedo_texture!=null or active_mat.normal_texture!=null):continue
 		var key:String=String(node.name).to_lower()
 		var shade:=Color.WHITE
 		var kind:=0

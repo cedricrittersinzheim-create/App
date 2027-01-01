@@ -154,7 +154,7 @@ func base(p:Vector2i)->float:
 			var nt:Dictionary=sim.tiles[q]
 			nearby+=float(nt.height)
 			if nt.water:water_near+=1
-	var height:=lerpf(float(tile.height),nearby/maxi(1,count),.27)
+	var height:=lerpf(float(tile.height),nearby/maxi(1,count),.34)
 	# Only presentation changes. The path picker, roads and models sample this same surface.
 	var relief:=smoothstep(.18,1.15,height)
 	var fold:=noise.get_noise_2d(p.x*.59+9.,p.y*.59-11.)
@@ -209,10 +209,12 @@ func sample(x:float,z:float)->float:
 	return h*(1.-u-v)+corner(p,i)*u+corner(p,i+1)*v
 
 func normal(x:float,z:float)->Vector3:
-	var d:=.12
+	var d:=.24
 	var key:=Vector2(x,z).snapped(Vector2(.0001,.0001))
 	if normals_cache.has(key):return normals_cache[key]
-	var value:=Vector3(sample(x-d,z)-sample(x+d,z),2*d,sample(x,z-d)-sample(x,z+d)).normalized()
+	var gx:=(sample(x-d,z)-sample(x+d,z))*2.+(sample(x-d,z-d)-sample(x+d,z-d))+(sample(x-d,z+d)-sample(x+d,z+d))
+	var gz:=(sample(x,z-d)-sample(x,z+d))*2.+(sample(x-d,z-d)-sample(x-d,z+d))+(sample(x+d,z-d)-sample(x+d,z+d))
+	var value:=Vector3(gx,8.*d,gz).normalized()
 	normals_cache[key]=value
 	return value
 
