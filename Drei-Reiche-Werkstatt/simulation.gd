@@ -559,7 +559,7 @@ func rebuild_reservations():
 		for parcel in r.cargo:
 			if parcel.get("exchange",false):
 				parcel.reserved=r.a if r.dir>0 else r.b
-				reserved[parcel.reserved]+=1
+				reserved[parcel.reserved]=int(reserved.get(parcel.reserved,0))+1
 				continue
 			parcel.reserved=null
 			if destination(parcel)!=endpoint:
@@ -803,7 +803,7 @@ func tick(dt:float):
 			revision+=1
 	for p in saplings.keys():
 		if float(saplings[p])<=growth_clock:
-			if not occupied.has(p) and not road_cells.has(p) and not flags.has(p) and not foreign_occupied(p) and (rival()==null or territory(p)!=2):
+			if tiles.has(p) and not tiles[p].water and not tiles[p].rock and tiles[p].ore=="" and not occupied.has(p) and not road_cells.has(p) and not flags.has(p) and not foreign_occupied(p) and (rival()==null or territory(p)!=2):
 				tiles[p].trees+=1
 				touch_resource(p)
 				revision+=1
@@ -941,9 +941,9 @@ func tick(dt:float):
 				if fv>1:b.food_credit=int(b.get("food_credit",0))+(fv-1)
 			if b.type=="wood": tiles[tree].trees-=1; touch_resource(tree); revision+=1
 			if b.type=="quarry":
-				stone_reserves[rock]-=int(d.output.get("stone",1))
+				stone_reserves[rock]=maxi(0,int(stone_reserves.get(rock,0))-int(d.output.get("stone",1)))
 				touch_resource(rock)
-				if int(stone_reserves[rock])<=0:tiles[rock].rock=false; revision+=1
+				if int(stone_reserves[rock])<=0:stone_reserves.erase(rock);tiles[rock].rock=false; revision+=1
 			
 			if b.type=="forester":
 				var plant:=forest_target(b.p)
@@ -1012,6 +1012,8 @@ func load_state(data:Variant)->bool:
 	if data.culture not in ["alpine","highland","river"] or data.size not in [64,128,256]:return false
 	if not data.tiles is Dictionary or data.tiles.size()!=data.size*data.size:return false
 	if not data.buildings is Dictionary or not data.buildings.has(1) or not data.flags is Dictionary or not data.flags.has(data.hq_flag):return false
+	data=data.duplicate(true)
+	rival_ref=null
 	build_rules=JSON.parse_string(FileAccess.get_file_as_string("res://DATADAV/build_classes.json"))
 	construction=JSON.parse_string(FileAccess.get_file_as_string("res://DATADAV/construction.json"))
 	industry=JSON.parse_string(FileAccess.get_file_as_string("res://DATADAV/industry.json"))
@@ -1406,16 +1408,32 @@ func promote(b:Dictionary,units:Array):
 		break
 
 func army_path(a:Vector2i,b:Vector2i)->Array:
-	var open:Array=[a]
+	if a==b:return [a]
+	if not tiles.has(a) or not tiles.has(b) or tiles[b].water:return []
+	var other=rival()
+	var other_occ:Dictionary=other.occupied if other!=null else {}
+	var has_other:bool=not other_occ.is_empty()
+	var heap:Array=[]
+	var g:Dictionary={a:0}
 	var previous:Dictionary={a:a}
-	var cursor:=0
-	while cursor<open.size():
-		var p:Vector2i=open[cursor];cursor+=1
+	var serial:=0
+	graph.push(heap,[float(Hex.distance(a,b)),serial,a,0])
+	while not heap.is_empty():
+		var item:Array=graph.pop(heap)
+		var p:Vector2i=item[2]
+		var cur_g:int=item[3]
+		if cur_g>int(g[p]):continue
 		if p==b:break
+		var ng:int=cur_g+1
 		for d in Hex.DIRS:
 			var q:Vector2i=p+d
-			if previous.has(q) or not tiles.has(q) or tiles[q].water or (q!=b and (occupied.has(q) or (rival()!=null and rival().occupied.has(q)))):continue
-			previous[q]=p;open.append(q)
+			if not tiles.has(q) or tiles[q].water:continue
+			if q!=b and (occupied.has(q) or (has_other and other_occ.has(q))):continue
+			if ng>=int(g.get(q,999999)):continue
+			g[q]=ng
+			previous[q]=p
+			serial+=1
+			graph.push(heap,[float(ng+Hex.distance(q,b)),serial,q,ng])
 	if not previous.has(b):return []
 	var path:Array=[b]
 	while path.front()!=a:path.push_front(previous[path.front()])
@@ -1441,7 +1459,10 @@ func attack(source:int,target:Vector2i,number:int=1)->String:
 
 func advance_battles(dt:float):
 	for battle in battles.duplicate():
-		if not enemy_posts.has(battle.target):continue
+		if not enemy_posts.has(battle.target):
+			return_soldiers(battle.get("troops",[]))
+			battles.erase(battle)
+			continue
 		var e:Dictionary=enemy_posts[battle.target]
 		if battle.state=="march":
 			battle.distance=minf(float(battle.path.size()-1),float(battle.distance)+dt*float(military.march_speed))
@@ -1456,6 +1477,9 @@ func advance_battles(dt:float):
 			battle_history.append({"id":battle.id,"target":battle.target,"result":"capture"})
 			battles.erase(battle);update_fog()
 		elif battle.troops.is_empty():
+			if e.garrison.is_empty() and int(e.get("owner",2))==1:
+				enemy_posts.erase(battle.target)
+				revision+=1
 			battle_history.append({"id":battle.id,"target":battle.target,"result":"repelled"})
 			battles.erase(battle);update_fog()
 		else:revision+=1
@@ -1722,7 +1746,8 @@ func dismantle(id:int,ruined:bool=false,ignite:bool=false)->String:
 	var realm=Realms.state(self)
 	if not realm.voyage.is_empty() and (realm.voyage.origin==b.flag or realm.voyage.target==id):
 		var v:Dictionary=realm.voyage
-		stock[v.resource]=int(stock.get(v.resource,0))+v.cargo
+		var v_res:String=String(v.get("resource",""))
+		if v_res!="" and int(v.get("cargo",0))>0:stock[v_res]=int(stock.get(v_res,0))+int(v.cargo)
 		realm.ships+=1
 		realm.voyage={}
 	for cell in job_claims.keys():
@@ -1748,7 +1773,7 @@ func dismantle(id:int,ruined:bool=false,ignite:bool=false)->String:
 			var edge:Dictionary=roads[edges[0]]
 			if edge.get("ferry",false):realm.settlements.erase(edge.b)
 			var other:Vector2i=edge.b if edge.a==b.flag else edge.a
-			for parcel in edge.cargo+flags[b.flag]:
+			for parcel in edge.cargo+(flags[b.flag] if flags.has(b.flag) else []):
 				if parcel.dest==other:
 					parcel.reserved=null
 					if not transfer(other,edges[0],parcel):
@@ -1761,6 +1786,12 @@ func dismantle(id:int,ruined:bool=false,ignite:bool=false)->String:
 					parcel.erase("exchange")
 					flags[other].append(parcel)
 			unlink(edges[0])
+		elif flags.has(b.flag):
+			for parcel in flags[b.flag]:
+				stock[parcel.res]=int(stock.get(parcel.res,0))+1
+				if buildings.has(parcel.target) and parcel.target!=1:
+					var receiver_unlinked:Dictionary=buildings[parcel.target]
+					receiver_unlinked.requested[parcel.res]=maxi(0,int(receiver_unlinked.requested.get(parcel.res,0))-1)
 		flags.erase(b.flag)
 		reserved.erase(b.flag)
 		refresh_routes()
@@ -1803,9 +1834,28 @@ func player_pickup_from_flag(flag_pos: Vector2i) -> Dictionary:
 	logistics_revision += 1
 	return {"ok": true, "parcel": parcel}
 
+func sanitize_player_parcel(parcel: Dictionary) -> void:
+	if parcel.is_empty():
+		return
+	var target_id := int(parcel.get("target", 1))
+	if target_id != 1:
+		var invalid_target := not buildings.has(target_id)
+		if not invalid_target:
+			var tb: Dictionary = buildings[target_id]
+			if tb.has("fire") or bool(tb.get("captured", false)):
+				invalid_target = true
+		if invalid_target:
+			parcel["target"] = 1
+			parcel["dest"] = hq_flag
+			parcel["path"] = []
+			parcel["route_rev"] = -1
+			parcel["reserved"] = null
+			parcel.erase("exchange")
+
 func player_drop_at_flag(flag_pos: Vector2i, parcel: Dictionary) -> Dictionary:
 	if parcel.is_empty() or not flags.has(flag_pos):
 		return {"ok": false, "message": "Keine gültige Fahne"}
+	sanitize_player_parcel(parcel)
 	var is_final: bool = destination(parcel) == flag_pos
 	if not transfer(flag_pos, -1, parcel):
 		return {"ok": false, "message": "Lager oder Fahne ist voll"}
@@ -1814,6 +1864,7 @@ func player_drop_at_flag(flag_pos: Vector2i, parcel: Dictionary) -> Dictionary:
 func player_return_parcel(parcel: Dictionary, preferred_flag: Vector2i, near_cell: Vector2i) -> Dictionary:
 	if parcel.is_empty():
 		return {"ok": true, "returned": "none"}
+	sanitize_player_parcel(parcel)
 	if flags.has(preferred_flag) and transfer(preferred_flag, -1, parcel):
 		return {"ok": true, "returned": "preferred_flag"}
 	for q in Hex.range_cells(near_cell, 3):
@@ -1833,6 +1884,8 @@ func player_help_construction(building_id: int, boost_seconds: float = 0.75) -> 
 	if not buildings.has(building_id) or boost_seconds <= 0.0:
 		return {"ok": false, "message": "Keine Baustelle"}
 	var b: Dictionary = buildings[building_id]
+	if b.has("fire"):
+		return {"ok": false, "message": "Gebäude brennt"}
 	if bool(b.get("done", false)):
 		return {"ok": false, "message": "Bereits fertig"}
 	if not crew.has(b.id) or b.has("crew_path") or not bool(b.get("phase_paid", false)):

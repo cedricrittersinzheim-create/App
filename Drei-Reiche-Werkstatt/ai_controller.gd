@@ -62,15 +62,19 @@ func prepare_starter(s,anchor:Vector2i):
 		if not s.tiles.has(p):continue
 		s.tiles[p].height=0.;s.tiles[p].water=false;s.tiles[p].trees=0;s.tiles[p].ore="";s.tiles[p].reserve=0;s.tiles[p].rock=false;s.stone_reserves.erase(p)
 	for q in s.cells(anchor+Vector2i(5,2),Vector2i(3,3)):
+		if not s.tiles.has(q):continue
 		s.tiles[q].water=true;s.tiles[q].height=0.;s.tiles[q].trees=0;s.tiles[q].ore="";s.tiles[q].reserve=0;s.tiles[q].rock=false;s.stone_reserves.erase(q)
 	for i in range(6):
 		var p:=anchor+Vector2i(i*2-4,-6)
+		if not s.tiles.has(p):continue
 		s.tiles[p].ore=s.ore_types[i];s.tiles[p].reserve=int(s.industry.ore_deposit);s.tiles[p].water=false;s.tiles[p].trees=0;s.tiles[p].rock=true;s.stone_reserves.erase(p)
 		for q in Hex.range_cells(p,1):
 			if s.tiles.has(q) and not s.tiles[q].water:s.tiles[q].height=minf(float(s.tiles[q].height),.35)
 	for p in [anchor+Vector2i(-5,0),anchor+Vector2i(-5,1),anchor+Vector2i(5,0)]:
+		if not s.tiles.has(p):continue
 		s.tiles[p].trees=4;s.tiles[p].water=false
 	for p in [anchor+Vector2i(6,0),anchor+Vector2i(6,1)]:
+		if not s.tiles.has(p):continue
 		s.tiles[p].rock=true;s.tiles[p].water=false;s.stone_reserves[p]=int(s.construction.quarry.capacity)
 
 func tick(dt:float):
@@ -179,8 +183,9 @@ func try_build(type:String)->bool:
 			var id:int=ai.place(type,p,rot)
 			if id<=0:continue
 			var connected:bool=attached or ai.connect_road(path)
-			assert(connected)
-			if not connected:return false
+			if not connected:
+				ai.dismantle(id)
+				continue
 			events.append({"tick":ai.simulation_ticks,"type":type,"id":id,"p":p,"road":path.size()})
 			return true
 	return false
@@ -189,8 +194,10 @@ func route_to_network(start:Vector2i,footprint:Array)->Array:
 	var queue:Array=[start]
 	var previous:Dictionary={start:start}
 	var cursor:=0
-	while cursor<queue.size():
+	var max_dist:int=maxi(28,int(settings.get("expand_radius",22))+6)
+	while cursor<queue.size() and cursor<1600:
 		var p:Vector2i=queue[cursor];cursor+=1
+		if Hex.distance(p,start)>max_dist:continue
 		if p!=start and ai.flags.has(p):
 			# Existing flag -> prospective building entrance, all individual adjacent Hexes.
 			var path:Array=[p]
@@ -320,10 +327,11 @@ func advance_battles(dt:float):
 		if before!=b.units.size()+guards.size():defender.revision+=1
 		if guards.is_empty() and not b.units.is_empty():
 			if reclaim:
-				var lost=defender.enemy_posts[target.p]
-				if lost.has("march_unit"):defender.return_soldiers([lost.march_unit])
-				elif lost.has("march_path"):defender.stock.soldier+=1
-				defender.enemy_posts.erase(target.p)
+				if defender.enemy_posts.has(target.p):
+					var lost:Dictionary=defender.enemy_posts[target.p]
+					if lost.has("march_unit"):defender.return_soldiers([lost.march_unit])
+					elif lost.has("march_path"):defender.stock.soldier+=1
+					defender.enemy_posts.erase(target.p)
 				target.erase("guard_goal")
 				target.erase("captured")
 				var limit=int(attacker.military.garrisons[target.type].capacity)
@@ -342,13 +350,30 @@ func advance_battles(dt:float):
 				target.march_path.reverse()
 				target.march_step=target.march_path.size()-1-target.march_step
 				target.march_home=true
-			attacker.enemy_posts[target.p]={"p":target.p,"owner":1,"radius":float(defender.military.garrisons[target.type].radius),"garrison":b.units.duplicate(true),"burned":false}
+			var cap_limit:=int(defender.military.garrisons[target.type].capacity)
+			var kept_units:Array=b.units.slice(0,cap_limit).duplicate(true)
+			if b.units.size()>cap_limit:attacker.return_soldiers(b.units.slice(cap_limit))
+			attacker.enemy_posts[target.p]={"p":target.p,"owner":1,"radius":float(defender.military.garrisons[target.type].radius),"garrison":kept_units,"burned":false}
 			attacker.secure_post(attacker.enemy_posts[target.p],b.get("path",[]),target)
 			defender.cancel_deliveries(target.id)
 			var burning:Array=defender.ignite_near(target)
 			events.append({"burning":burning,"tick":ai.simulation_ticks,"type":"capture","map_x":target.p.x,"map_y":target.p.y,"side":b.side,"target":b.target})
 			battles.erase(b);attacker.update_fog();defender.update_fog()
 		elif b.units.is_empty():
+			if guards.is_empty():
+				if reclaim:
+					if defender.enemy_posts.has(target.p):
+						var lost_m:Dictionary=defender.enemy_posts[target.p]
+						if lost_m.has("march_unit"):defender.return_soldiers([lost_m.march_unit])
+						elif lost_m.has("march_path"):defender.stock.soldier+=1
+						defender.enemy_posts.erase(target.p)
+					target.erase("guard_goal")
+					target.erase("captured")
+					target.occupied=false
+				else:
+					target.occupied=false
+				attacker.revision+=1
+				defender.revision+=1
 			events.append({"tick":ai.simulation_ticks,"type":"repelled","map_x":target.p.x,"map_y":target.p.y,"side":b.side,"target":b.target})
 			battles.erase(b);attacker.update_fog();defender.update_fog()
 		elif before!=b.units.size()+guards.size():human.revision+=1
