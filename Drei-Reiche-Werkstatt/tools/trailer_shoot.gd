@@ -527,9 +527,11 @@ func shoot_alpine(g: Node):
 
 	if wanted("07"):
 		await set_weather_fast(g, 15.9, 0, 3)
-		var wt := military_building(g)
+		var wt := find_building_of_type(g, ["tower", "fortress", "barracks"])
+		if wt.is_empty() or wt.get("garrison", []).is_empty():
+			wt = military_building(g)
 		if not wt.is_empty():
-			frame_building(g, cam, wt, 7.2, 27.0, true)
+			frame_building(g, cam, wt, 7.5, 48.0, false)
 			await save_shot("07_Wachturm_und_Soldaten.png")
 
 	if wanted("08"):
@@ -739,7 +741,8 @@ func shoot_coast(g: Node):
 	var target: Vector3 = center_of(g, port_b) if not port_b.is_empty() else g.position_of(s.start)
 	var cam := create_cine_cam(g)
 	hide_all_hud(g)
-	await set_weather_fast(g, 15.0, 0, 4)
+	# Morning light avoids the harsh specular glare of the afternoon sea.
+	await set_weather_fast(g, 11.0, 0, 4)
 
 	# Frame the actual ferry supplied by the simulation together with the harbour.
 	var ferry: Node3D = null
@@ -769,7 +772,15 @@ func shoot_coast(g: Node):
 	var dist := 11.5
 	if ferry != null:
 		dist = maxf(dist, ferry.global_position.distance_to(target) * 1.3)
+	look = target + Vector3.UP * .45
 	frame_camera(g, cam, look, minf(dist, 18.0), 27.0, sea.rotated(Vector3.UP, .65), -1, 1.2)
+	# Diagonal view along the shoreline keeps both the harbour and the ferry clear.
+	var coast_dir: Vector3 = sea.rotated(Vector3.UP, -1.25)
+	var coast_elev := deg_to_rad(35.0)
+	cam.global_position = look + coast_dir * 10.5 * cos(coast_elev) + Vector3.UP * 10.5 * sin(coast_elev)
+	cam.global_position.y = maxf(cam.global_position.y, g.landscape.sample(cam.global_position.x, cam.global_position.z) + 1.0)
+	cam.look_at(look)
+	g.focus = look
 	await save_shot("06_Kueste_Hafen_und_Schiffe.png")
 	cam.queue_free()
 	g.camera.current = true
