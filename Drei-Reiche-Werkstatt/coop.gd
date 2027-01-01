@@ -43,6 +43,9 @@ var controls:VBoxContainer
 var play:Button
 var next_send:=0
 var cooldown:=0
+var pending_cmds:Array=[]
+var last_map_send:=0
+var last_struct_key:=""
 var result:=""
 var deadline:=0
 var pending:=0
@@ -327,9 +330,11 @@ func receive(id:int,data:Array):
 			next_send=0
 		else:peer.disconnect_peer(id)
 		return
-	if id!=partner or data.size()!=3 or typeof(data[1])!=TYPE_FLOAT or typeof(data[2])!=TYPE_FLOAT:return
-	if Time.get_ticks_msec()<cooldown:return
-	cooldown=Time.get_ticks_msec()+250
+	if id!=partner or data.size()<3 or typeof(data[1])!=TYPE_FLOAT or typeof(data[2])!=TYPE_FLOAT:return
+	if Time.get_ticks_msec()<cooldown:
+		if pending_cmds.size()<16:pending_cmds.append([id,data.duplicate()])
+		return
+	cooldown=Time.get_ticks_msec()+120
 	var s=realm()
 	var i:=int(data[1])
 	if menu.open_flag:
@@ -359,9 +364,10 @@ func receive(id:int,data:Array):
 				result="Betrieb pausiert" if site.paused else "Betrieb aktiv"
 		if first!=s.next_carrier_id:s.dispatch_new(first)
 	elif data[0]=="attack" and menu.game.rival_controller.active and data[2]>0 and data[2]<400000:
-		var number:=int(data[2])%4
-		if number==0:return
-		result=menu.game.rival_controller.launch(2 if duel_mode else 1,i,int(data[2])/4,number)
+		var target_id:int=int(data[2])/4
+		var number:int=int(data[3]) if data.size()>=4 and typeof(data[3]) in [TYPE_INT,TYPE_FLOAT] else int(data[2])%4
+		if number<=0:return
+		result=menu.game.rival_controller.launch(2 if duel_mode else 1,i,target_id,number)
 		if result=="":result="Angriff beginnt"
 	elif data[0]=="priority" and i>=0 and i<GOODS.size() and absf(data[2])==1.:
 		s.adjust_priority(GOODS[i],int(data[2]))
@@ -378,16 +384,16 @@ func receive(id:int,data:Array):
 			for rotation in range(6):
 				if not s.tiles.has(target) or not s.tiles[target].seen or s.placement(BUILD[i],target,rotation)!="":continue
 				var fp:Dictionary=s.footprint(BUILD[i],target,rotation)
-				var path:Array=planner.route_to_network(fp.flag,fp.cells)
+				var attached:bool=s.flags.has(fp.flag) or s.road_cells.has(fp.flag)
+				var path:Array=[fp.flag] if attached else planner.route_to_network(fp.flag,fp.cells)
 				if path.is_empty():continue
 				var placed:int=s.place(BUILD[i],target,rotation)
 				if placed>0:
-					ok=s.connect_road(path)
-					if not ok:
-						s.dismantle(placed)
-						s.flags.erase(fp.flag)
-						s.reserved.erase(fp.flag)
-				break
+					ok=attached or s.connect_road(path)
+					if ok:break
+					s.dismantle(placed)
+					s.flags.erase(fp.flag)
+					s.reserved.erase(fp.flag)
 		if ok:
 			s.dispatch_new(first)
 			result="Bauauftrag angenommen"
@@ -405,6 +411,9 @@ func _process(_dt):
 			if pending!=0:peer.disconnect_peer(pending)
 			deadline=0
 		if peer:
+			if not pending_cmds.is_empty() and now>=cooldown:
+				var queued:Array=pending_cmds.pop_front()
+				receive(int(queued[0]),queued[1])
 			for n in range(mini(16,peer.get_available_packet_count())):
 				var id:=peer.get_packet_peer()
 				var bytes:=peer.get_packet()
@@ -427,10 +436,13 @@ func _process(_dt):
 			var ending=preload("res://realms.gd").state(s).result
 			send(partner,["state",lines+(ending if ending!="" else result)])
 			if menu.game.rival_controller.active:send(partner,["orders",orders()])
-			var key:=str([s.rival().revision if s.rival() else 0,s.revision,s.terrain_epoch,s.decor_epoch,s.buildings.size(),s.roads.size(),s.flags.size()])
-			if key!=last_world:
+			var struct_key:=str([s.terrain_epoch,s.buildings.size(),s.roads.size(),s.flags.size()])
+			var key:=str([s.rival().revision if s.rival() else 0,s.revision,s.decor_epoch,struct_key])
+			if struct_key!=last_struct_key or (key!=last_world and now-last_map_send>=2000):
 				send(partner,["map",View.describe(s)])
 				last_world=key
+				last_struct_key=struct_key
+				last_map_send=now
 		if host and partner!=0 and now>=next_people:
 			next_people=now+200
 			send(partner,["traffic",View.traffic(realm(),menu.game.rival_controller,2 if duel_mode else 1)])

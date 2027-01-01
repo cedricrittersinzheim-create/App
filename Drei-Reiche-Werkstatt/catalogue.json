@@ -812,13 +812,13 @@
         "stone": 3
       },
       "input": {
-        "boards": 2,
+        "boards": 1,
         "bars": 1
       },
       "output": {
-        "weapons": 1
+        "weapons": 2
       },
-      "cycle": 11,
+      "cycle": 9,
       "description": "Steuert Armbrüste zum allgemeinen Waffenvorrat bei. Unterschiedliche Kampfeinheiten folgen.",
       "enabled": true,
       "profession": "Bogenbauer",
@@ -1039,7 +1039,7 @@
       "radius": 4,
       "storage": 64,
       "output_storage": 4,
-      "productivity": 95
+      "productivity": 105
     },
     "forester": {
       "name": "Förster",
@@ -1089,7 +1089,7 @@
       "radius": 0,
       "storage": 64,
       "output_storage": 4,
-      "productivity": 90
+      "productivity": 105
     },
     "quarry": {
       "name": "Steinbruch",
@@ -1290,7 +1290,7 @@
       "output": {
         "whisky": 2
       },
-      "cycle": 11,
+      "cycle": 9,
       "description": "Whisky für die Garnison.",
       "enabled": true,
       "profession": "Brenner",
@@ -1546,8 +1546,7 @@
         "boards": 1
       },
       "output": {
-        "weapons": 1,
-        "shield": 1
+        "weapons": 2
       },
       "cycle": 10,
       "description": "Fiktive Ausrüstung zur Ausbildung von Soldaten.",
@@ -1601,13 +1600,12 @@
       "input": {
         "weapons": 1,
         "whisky": 1,
-        "kilt": 1,
-        "shield": 1
+        "kilt": 1
       },
       "output": {
         "soldier": 1
       },
-      "cycle": 10,
+      "cycle": 9,
       "description": "Wehrdienst: Waffen und Kulturwaren erforderlich.",
       "enabled": true,
       "profession": "Ausbilder",
@@ -1983,6 +1981,34 @@
       "enabled": true,
       "profession": "Metzger",
       "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "oxstable": {
+      "name": "Ponyhof",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "grain": 2,
+        "water": 1
+      },
+      "output": {
+        "ox": 1
+      },
+      "cycle": 16,
+      "description": "Ochsen werden einem viel genutzten Straßenabschnitt zugeteilt; verdoppelte Last.",
+      "enabled": true,
+      "profession": "Ponyzüchter",
+      "tool": "hoe",
       "radius": 0,
       "storage": 64,
       "output_storage": 4,
@@ -2785,13 +2811,13 @@
         "clay": 3
       },
       "input": {
-        "wood": 2,
+        "wood": 1,
         "leather": 1
       },
       "output": {
-        "weapons": 1
+        "weapons": 2
       },
-      "cycle": 11,
+      "cycle": 9,
       "description": "Bögen werden als Waffen zur Rekrutierung geliefert. Fernkämpfer folgen.",
       "enabled": true,
       "profession": "Bogenbauer",
@@ -2961,6 +2987,34 @@
       "enabled": true,
       "profession": "",
       "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "oxstable": {
+      "name": "Eselstall",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 3
+      },
+      "input": {
+        "grain": 2,
+        "water": 1
+      },
+      "output": {
+        "ox": 1
+      },
+      "cycle": 16,
+      "description": "Ochsen werden einem viel genutzten Straßenabschnitt zugeteilt; verdoppelte Last.",
+      "enabled": true,
+      "profession": "Eselzüchter",
+      "tool": "hoe",
       "radius": 0,
       "storage": 64,
       "output_storage": 4,

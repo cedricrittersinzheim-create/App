@@ -16,24 +16,24 @@
     "spade": 5,
     "tongs": 5
   },
-  "labor_capacity": 64,
+  "labor_capacity": 18,
   "food_preference": [
-    "fish",
-    "bread",
-    "pretzel",
-    "meat",
     "preserved",
-    "cheese"
+    "cheese",
+    "pretzel",
+    "bread",
+    "meat",
+    "fish"
   ],
   "hq_storage_per_resource": 4096,
   "building_storage_per_resource": 64,
   "survey_seconds_per_hex": 0.35,
   "start": {
-    "boards": 44,
+    "boards": 0,
     "stone": 52,
     "wood": 10,
     "clay": 0,
-    "brick": 10,
+    "brick": 0,
     "grain": 8,
     "water": 8,
     "fish": 12,
@@ -43,8 +43,15 @@
     "bars": 0
   },
   "regional": {
+    "alpine": {
+      "boards": 44
+    },
+    "highland": {
+      "boards": 44
+    },
     "river": {
-      "clay": 44
+      "clay": 44,
+      "brick": 10
     }
   },
   "residents_per_home": 8,
@@ -64,7 +71,7 @@
   "blessing_ticks": 1200,
   "peace_ticks": 1800,
   "trade_ticks": 600,
-  "depot_target": 4,
+  "depot_target": 16,
   "storage_goals": [
     0,
     10,
@@ -77,24 +84,68 @@
   "season_seconds": 600,
   "autosave_ticks": 3000,
   "stall_ticks": 300,
-  "ore_deposit": 70,
+  "ore_deposit": 300,
   "offerings": {
     "bless": {
       "resource": "grain",
       "amount": 3,
-      "label": "Korn"
-    },
-    "bless_gem": {
-      "resource": "gemstone",
-      "amount": 1,
-      "label": "Edelstein"
+      "label": "Korn",
+      "duration_ticks": 1200,
+      "power": 1.15,
+      "specialty_power": 1.3
     },
     "bless_hide": {
       "resource": "hide",
       "amount": 3,
       "label": "Felle",
-      "culture": "alpine"
+      "culture": "alpine",
+      "duration_ticks": 2400,
+      "power": 1.25,
+      "specialty_power": 1.5
+    },
+    "bless_gem": {
+      "resource": "gemstone",
+      "amount": 1,
+      "label": "Edelstein",
+      "duration_ticks": 3600,
+      "power": 1.35,
+      "specialty_power": 1.65
     }
   },
-  "sawmill_walk_seconds": 1.25
+  "sawmill_walk_seconds": 1.25,
+  "food_value": {
+    "fish": 1,
+    "meat": 2,
+    "bread": 2,
+    "pretzel": 2,
+    "cheese": 3,
+    "preserved": 3
+  },
+  "peace_cooldown_ticks": 3600,
+  "monument_stages": [
+    {
+      "name": "Fundament des Weltwunders",
+      "stone": 12,
+      "granite": 4,
+      "timber": 10
+    },
+    {
+      "name": "Säulenhalle der Kulturen",
+      "granite": 8,
+      "bars": 6,
+      "coins": 4
+    },
+    {
+      "name": "Schatzkammer der Drei Reiche",
+      "gemstone": 3,
+      "coins": 8,
+      "bars": 6
+    },
+    {
+      "name": "Krone der Drei Reiche",
+      "granite": 10,
+      "gemstone": 5,
+      "coins": 12
+    }
+  ]
 }

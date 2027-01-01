@@ -63,7 +63,7 @@ func run():
 			assert(int(s.catalogue.sawmill.productivity)==120 and int(s.catalogue.quarry.productivity)==90)
 		elif c=="highland":
 			unique=["sheep","shepherd","weaver","distillery"];results=["kilt","whisky"]
-			assert(not s.rules.can_pave and int(s.catalogue.quarry.productivity)==120 and int(s.catalogue.sawmill.productivity)==90)
+			assert(not s.rules.can_pave and int(s.catalogue.quarry.productivity)==120 and int(s.catalogue.sawmill.productivity)==105)
 		else:
 			unique=["clay","brickworks","dairy","cheese"];results=["brick","cheese"]
 			assert(not s.catalogue.has("sawmill") and s.catalogue.farm.input.water==1 and int(s.catalogue.clay.productivity)==120)

@@ -10,7 +10,7 @@
         2.48000001907349
       ],
       [
-        0.0,
+        0,
         5.23000001907349
       ]
     ],
@@ -19,33 +19,33 @@
     "depth": 4.64343929290771,
     "height": 4.92587566375732,
     "id": "building/alpine/hq",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 31,
     "moving_nodes": [],
     "name": "Haupthaus",
     "path": "assets_m8/alpine/hq.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "hq",
     "sha256": "abf258a7c6ee05187f8c84229d82de03b2719e038d936c615385aa7b292740ba",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -53,7 +53,7 @@
       1.4431,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3384,
     "width": 4.68309450149536
   },
@@ -68,7 +68,7 @@
         2.24475002288818
       ],
       [
-        0.0,
+        0,
         2.25029366465317
       ]
     ],
@@ -77,7 +77,7 @@
     "depth": 2.80848932266235,
     "height": 2.08156394958496,
     "id": "building/alpine/wood",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -97,26 +97,26 @@
     "path": "assets_m8/alpine/wood.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "wood",
     "sha256": "c2434ca97c1cc5238fb2727f716fe4f8e2b55dc3677730b65ea91d1f7606cf6f",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -124,7 +124,7 @@
       0.4123,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 4000,
     "width": 3.47590017318726
   },
@@ -139,7 +139,7 @@
         2.467
       ],
       [
-        0.0,
+        0,
         2.75702948278993
       ]
     ],
@@ -148,7 +148,7 @@
     "depth": 3.04404807090759,
     "height": 2.3442440032959,
     "id": "building/alpine/forester",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -169,26 +169,26 @@
     "path": "assets_m8/alpine/forester.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "forester",
     "sha256": "44333eedeefba81935b5a231595ef4da445a902ad455fb6021a5b2e8644c8ef0",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -196,7 +196,7 @@
       0.5011,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2644,
     "width": 3.19707202911377
   },
@@ -211,7 +211,7 @@
         2.14000010490417
       ],
       [
-        0.0,
+        0,
         3.30749988555908
       ]
     ],
@@ -220,33 +220,33 @@
     "depth": 3.2169017791748,
     "height": 2.34718990325928,
     "id": "building/alpine/sawmill",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 28,
     "moving_nodes": [],
     "name": "Sägewerk",
     "path": "assets_m8/alpine/sawmill.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "sawmill",
     "sha256": "b509afbd4fcd46b03a7bdf1df5a0f68bab382ea09c2e1b6bd148666fcc68b31c",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -254,7 +254,7 @@
       0.5758,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3548,
     "width": 3.63616633415222
   },
@@ -269,7 +269,7 @@
         1.96050000190735
       ],
       [
-        0.0,
+        0,
         2.18
       ]
     ],
@@ -278,7 +278,7 @@
     "depth": 2.44269704818726,
     "height": 1.66619777679443,
     "id": "building/alpine/quarry",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "stone",
@@ -291,26 +291,26 @@
     "path": "assets_m8/alpine/quarry.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "quarry",
     "sha256": "82f24084d8064a96ee8dc1ee891dbfce879650cb23acf7788c8f2a437e879805",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -318,7 +318,7 @@
       0.3951,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1932,
     "width": 2.85255193710327
   },
@@ -333,7 +333,7 @@
         2.19
       ],
       [
-        0.0,
+        0,
         2.44921095086655
       ]
     ],
@@ -342,7 +342,7 @@
     "depth": 3.32821607589722,
     "height": 2.14206862449646,
     "id": "building/alpine/fish",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -362,26 +362,26 @@
     "path": "assets_m8/alpine/fish.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "fish",
     "sha256": "d48279f05240be6191685f0445979b86bb2d990a9f209da229b352c27632b719",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -389,7 +389,7 @@
       0.442,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2896,
     "width": 3.42468214035034
   },
@@ -404,7 +404,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         3.1943472658243
       ]
     ],
@@ -413,7 +413,7 @@
     "depth": 3.06965112686157,
     "height": 2.59989738464355,
     "id": "building/alpine/farm",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -434,26 +434,26 @@
     "path": "assets_m8/alpine/farm.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         1.23
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.861
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.861
       ]
     },
     "role": "farm",
     "sha256": "99755daada8a2a1fbee713cf5975bde225a381d65ab300ced9ce76e704bead22",
     "size": [
-      2.0,
-      3.0
+      2,
+      3
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -461,7 +461,7 @@
       1.108,
       2.46
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2732,
     "width": 3.9476170539856
   },
@@ -476,7 +476,7 @@
         1.16991349461819
       ],
       [
-        0.0,
+        0,
         2.63
       ]
     ],
@@ -485,7 +485,7 @@
     "depth": 2.76220798492432,
     "height": 2.38828229904175,
     "id": "building/alpine/well",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -499,26 +499,26 @@
     "path": "assets_m8/alpine/well.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "well",
     "sha256": "294a3d32d7cb4b344c197826fbc18f8dc069b76d1c8fc95734f78c9d8350777b",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -526,7 +526,7 @@
       0.5298,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2072,
     "width": 2.72024369239807
   },
@@ -550,7 +550,7 @@
     "depth": 2.60793781280518,
     "height": 4.95078611373901,
     "id": "building/alpine/mill",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 14,
     "moving_nodes": [
       "MillSails"
@@ -559,26 +559,26 @@
     "path": "assets_m8/alpine/mill.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "mill",
     "sha256": "89772fe824df31d82126c8cd114b794b3cc1c081b1eeb470c2a381e09a510172",
     "size": [
-      1.0,
-      2.0
+      1,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -586,7 +586,7 @@
       1.0333,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1448,
     "width": 2.94087553024292
   },
@@ -601,7 +601,7 @@
         2.26500010490417
       ],
       [
-        0.0,
+        0,
         4.02299976348877
       ]
     ],
@@ -610,33 +610,33 @@
     "depth": 3.03439998626709,
     "height": 2.9695999622345,
     "id": "building/alpine/bakery",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 24,
     "moving_nodes": [],
     "name": "Brezelbäckerei",
     "path": "assets_m8/alpine/bakery.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "bakery",
     "sha256": "6c94530c8dc2d2f59a1ddc5a355398e5f32bd41f48275ca2911ff2e3e518ff02",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -644,7 +644,7 @@
       0.7133,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2256,
     "width": 3.60956287384033
   },
@@ -659,7 +659,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         3.32715457007123
       ]
     ],
@@ -668,7 +668,7 @@
     "depth": 3.17713308334351,
     "height": 2.58265614509583,
     "id": "building/alpine/brewery",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -688,26 +688,26 @@
     "path": "assets_m8/alpine/brewery.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "brewery",
     "sha256": "48cf5fb8735cf7c43d1173eb928817875c3e722831af28872b78228f48b6fbe1",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -715,7 +715,7 @@
       0.6226,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2748,
     "width": 3.62736797332764
   },
@@ -730,7 +730,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.63797059733977
       ]
     ],
@@ -739,7 +739,7 @@
     "depth": 3.33929014205933,
     "height": 1.88830161094666,
     "id": "building/alpine/pig",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -759,26 +759,26 @@
     "path": "assets_m8/alpine/pig.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "pig",
     "sha256": "bf596915de5379dbf5957e7cc44af9e4ea2314c8bc200ca5525cbfbf0faaef16",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -786,7 +786,7 @@
       0.9211,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2488,
     "width": 3.67361283302307
   },
@@ -810,7 +810,7 @@
     "depth": 2.65410375595093,
     "height": 1.8425977230072,
     "id": "building/alpine/geo",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -823,26 +823,26 @@
     "path": "assets_m8/alpine/geo.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "geo",
     "sha256": "7260d57bbcedc195c0f01ca32d39173f0c75be5dd64f219b6b019c1eef1d7b14",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -850,7 +850,7 @@
       0.3589,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2028,
     "width": 3.46171998977661
   },
@@ -865,7 +865,7 @@
         2.06625439942555
       ],
       [
-        0.0,
+        0,
         1.85095
       ]
     ],
@@ -874,7 +874,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/alpine/coal",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -888,26 +888,26 @@
     "path": "assets_m8/alpine/coal.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "coal",
     "sha256": "720767bc4f8db5a1be4e70ebfabe416980a142544c9d03ca8dc64ecccd725cb0",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -915,7 +915,7 @@
       0.3094,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -930,7 +930,7 @@
         2.38833919923407
       ],
       [
-        0.0,
+        0,
         2.2846
       ]
     ],
@@ -939,7 +939,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/alpine/iron",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -953,26 +953,26 @@
     "path": "assets_m8/alpine/iron.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "iron",
     "sha256": "830572e1ec7a159491bea6c875e7e43e98b19ba5489714f71bcdf626641906d9",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -980,7 +980,7 @@
       0.3819,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -995,7 +995,7 @@
         2.22729679932981
       ],
       [
-        0.0,
+        0,
         2.067775
       ]
     ],
@@ -1004,7 +1004,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/alpine/gold",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1018,26 +1018,26 @@
     "path": "assets_m8/alpine/gold.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "gold",
     "sha256": "4dbce43cf2bd44ce8e2a57da24b42b0e755e3a47740425aad2e861eccae962f3",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1045,7 +1045,7 @@
       0.3457,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -1060,7 +1060,7 @@
         2.285
       ],
       [
-        0.0,
+        0,
         2.87
       ]
     ],
@@ -1069,7 +1069,7 @@
     "depth": 2.99408006668091,
     "height": 2.32844257354736,
     "id": "building/alpine/smelter",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1089,26 +1089,26 @@
     "path": "assets_m8/alpine/smelter.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "smelter",
     "sha256": "9b5f801338c5f9a1a5ef95cee4e6a7a4f2fdf0b57988ca84d424fb638a9b21da",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1116,7 +1116,7 @@
       0.9489,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.65899038314819
   },
@@ -1131,7 +1131,7 @@
         2.234
       ],
       [
-        0.0,
+        0,
         2.48
       ]
     ],
@@ -1140,7 +1140,7 @@
     "depth": 2.96470403671265,
     "height": 2.11157250404358,
     "id": "building/alpine/smith",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -1161,26 +1161,26 @@
     "path": "assets_m8/alpine/smith.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "smith",
     "sha256": "4250cad7dfaac1426afee4aa046e2d894751803dde3cfa17020f4cdfefd4a028",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1188,7 +1188,7 @@
       0.4753,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.45953607559204
   },
@@ -1203,7 +1203,7 @@
         2.42
       ],
       [
-        0.0,
+        0,
         2.57142029752802
       ]
     ],
@@ -1212,7 +1212,7 @@
     "depth": 3.07183980941772,
     "height": 2.16240906715393,
     "id": "building/alpine/armory",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1232,26 +1232,26 @@
     "path": "assets_m8/alpine/armory.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "armory",
     "sha256": "87427e93ee69e65a1eccdbcc1d24b930c0d0f0c9fba744641c1164b706fbdf66",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1259,7 +1259,7 @@
       0.4722,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.50774717330933
   },
@@ -1274,7 +1274,7 @@
         2.234
       ],
       [
-        0.0,
+        0,
         3.17
       ]
     ],
@@ -1283,7 +1283,7 @@
     "depth": 2.96470403671265,
     "height": 2.49526596069336,
     "id": "building/alpine/mint",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1303,26 +1303,26 @@
     "path": "assets_m8/alpine/mint.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "mint",
     "sha256": "00a82b7cca4a9fb11ef8cfed7bb94b814b06b89aeab3ee344372b9d0581313ac",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1330,7 +1330,7 @@
       0.567,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.45953607559204
   },
@@ -1345,7 +1345,7 @@
         2.338
       ],
       [
-        0.0,
+        0,
         3.46102778384803
       ]
     ],
@@ -1354,7 +1354,7 @@
     "depth": 3.35711574554443,
     "height": 3.49371337890625,
     "id": "building/alpine/barracks",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1374,26 +1374,26 @@
     "path": "assets_m8/alpine/barracks.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "barracks",
     "sha256": "91807cedbeb9781c69cd46ce2cced3b6241594a461185aa978ccfd7bd9bf710c",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1401,7 +1401,7 @@
       1.1468,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2684,
     "width": 4.97617340087891
   },
@@ -1416,7 +1416,7 @@
         1.48880004882812
       ],
       [
-        0.0,
+        0,
         4.66
       ]
     ],
@@ -1425,7 +1425,7 @@
     "depth": 2.78712368011475,
     "height": 5.63322496414185,
     "id": "building/alpine/tower",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "roof",
@@ -1441,26 +1441,26 @@
     "path": "assets_m8/alpine/tower.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "tower",
     "sha256": "3b10aa9d25aba4aa6062c27255e1957f80bf8167bb7e16290ca3e95765d5d24c",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1468,7 +1468,7 @@
       0.9427,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1044,
     "width": 2.78712368011475
   },
@@ -1483,7 +1483,7 @@
         1.98049708438876
       ],
       [
-        0.0,
+        0,
         2.37617063522339
       ]
     ],
@@ -1492,7 +1492,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/alpine/graniteMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1506,26 +1506,26 @@
     "path": "assets_m8/alpine/graniteMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "graniteMine",
     "sha256": "d9cd75c14bc953a302c1e391de9b8b051736a920ad79465bc5457efa8060f870",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1533,7 +1533,7 @@
       0.3972,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -1548,7 +1548,7 @@
         2.13527257081309
       ],
       [
-        0.0,
+        0,
         1.943875
       ]
     ],
@@ -1557,7 +1557,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/alpine/saltMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1571,26 +1571,26 @@
     "path": "assets_m8/alpine/saltMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "saltMine",
     "sha256": "543577c731037217b7912518fea44a09b33829730eccb14517c67353b3848479",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1598,7 +1598,7 @@
       0.3249,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -1613,7 +1613,7 @@
         2.43435131349243
       ],
       [
-        0.0,
+        0,
         2.34655
       ]
     ],
@@ -1622,7 +1622,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/alpine/gemMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1636,26 +1636,26 @@
     "path": "assets_m8/alpine/gemMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "gemMine",
     "sha256": "ad38308e06be72afecc3244258020a65c6feb10d6b677cae51196f0dea4870b7",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1663,7 +1663,7 @@
       0.3923,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -1678,7 +1678,7 @@
         2.467
       ],
       [
-        0.0,
+        0,
         2.75664882127596
       ]
     ],
@@ -1687,7 +1687,7 @@
     "depth": 3.04404807090759,
     "height": 2.12400722503662,
     "id": "building/alpine/hunter",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1708,26 +1708,26 @@
     "path": "assets_m8/alpine/hunter.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "hunter",
     "sha256": "61395cc1d710fb1b8bc95ad02a6ae744898a3903847539147abe8598634d2eb1",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1735,7 +1735,7 @@
       0.4824,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2188,
     "width": 3.4318995475769
   },
@@ -1750,7 +1750,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.83779055939998
       ]
     ],
@@ -1759,7 +1759,7 @@
     "depth": 2.97852802276611,
     "height": 2.39145636558533,
     "id": "building/alpine/curing",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1779,26 +1779,26 @@
     "path": "assets_m8/alpine/curing.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "curing",
     "sha256": "e21ce544d159561f55837a5ed383c3219c33e54aa0870344ebbe8e1bde59dd18",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1806,7 +1806,7 @@
       0.531,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -1830,7 +1830,7 @@
     "depth": 3.33929014205933,
     "height": 2.00703763961792,
     "id": "building/alpine/oxstable",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1853,26 +1853,26 @@
     "path": "assets_m8/alpine/oxstable.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "oxstable",
     "sha256": "cc3f3e5a3664e6cd0965756e7751439390ea2cb710929632df96f5bb55e9ac7f",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1880,7 +1880,7 @@
       0.9154,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3348,
     "width": 3.92590093612671
   },
@@ -1895,7 +1895,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.84667631131449
       ]
     ],
@@ -1904,7 +1904,7 @@
     "depth": 3.00624799728394,
     "height": 2.39665102958679,
     "id": "building/alpine/crossbow",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1924,26 +1924,26 @@
     "path": "assets_m8/alpine/crossbow.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "crossbow",
     "sha256": "16f50ad234fc5e6458f78b1ddef691ea67bbafd2d26021a824d47c8f8d651977",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -1951,7 +1951,7 @@
       0.5261,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2308,
     "width": 3.5617880821228
   },
@@ -1966,7 +1966,7 @@
         1.965
       ],
       [
-        0.0,
+        0,
         2.55538899466878
       ]
     ],
@@ -1975,7 +1975,7 @@
     "depth": 3.65303254127502,
     "height": 3.02582001686096,
     "id": "building/alpine/guardhut",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -1995,26 +1995,26 @@
     "path": "assets_m8/alpine/guardhut.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "guardhut",
     "sha256": "952eb4f22937811a33f337d77ec6eb36acf057425ea1f1c44b8d3193c6724c79",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2022,7 +2022,7 @@
       0.4646,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1012,
     "width": 3.65303254127502
   },
@@ -2037,7 +2037,7 @@
         2.48
       ],
       [
-        0.0,
+        0,
         3.36212084402325
       ]
     ],
@@ -2046,7 +2046,7 @@
     "depth": 3.66457486152649,
     "height": 3.43816709518433,
     "id": "building/alpine/fortress",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2066,26 +2066,26 @@
     "path": "assets_m8/alpine/fortress.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "fortress",
     "sha256": "c6d52d287144f2024f2deefacc71754bc9220e17c32ab0aada27b4e6c2af9a86",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2093,7 +2093,7 @@
       1.1345,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2684,
     "width": 5.45756053924561
   },
@@ -2117,7 +2117,7 @@
     "depth": 1.8480486869812,
     "height": 6.19004678726196,
     "id": "building/alpine/scouttower",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "roof",
@@ -2132,26 +2132,26 @@
     "path": "assets_m8/alpine/scouttower.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "scouttower",
     "sha256": "7e54fc55005d8c6390809c04f2d04546f61bf164edd4364d43237f4a023d6785",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2159,7 +2159,7 @@
       1.3889,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 936,
     "width": 2.06207990646362
   },
@@ -2174,7 +2174,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.84526033640017
       ]
     ],
@@ -2183,7 +2183,7 @@
     "depth": 2.97852802276611,
     "height": 2.39582324028015,
     "id": "building/alpine/butcher",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2204,26 +2204,26 @@
     "path": "assets_m8/alpine/butcher.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "butcher",
     "sha256": "581f72a87302088ed2ebc8a010fa24bad73b4484267f4454588a6876350032d9",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2231,7 +2231,7 @@
       0.9522,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -2246,7 +2246,7 @@
         2.446
       ],
       [
-        0.0,
+        0,
         3.58220434188843
       ]
     ],
@@ -2255,7 +2255,7 @@
     "depth": 4.32548809051514,
     "height": 3.37389922142029,
     "id": "building/highland/hq",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2276,26 +2276,26 @@
     "path": "assets_m8/highland/hq.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "hq",
     "sha256": "d1dad521198512799f28f22b6744d28c74135ff71a9d6d2f5ec6092c9cfd8921",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2303,7 +2303,7 @@
       1.0705,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3408,
     "width": 4.37401294708252
   },
@@ -2318,7 +2318,7 @@
         2.24475002288818
       ],
       [
-        0.0,
+        0,
         2.0246524810791
       ]
     ],
@@ -2327,7 +2327,7 @@
     "depth": 2.80848932266235,
     "height": 2.27683997154236,
     "id": "building/highland/wood",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2348,26 +2348,26 @@
     "path": "assets_m8/highland/wood.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "wood",
     "sha256": "440939e92001557a028bf8b6f406c2b773c5ebd1c8be8db40cac65c3ce91772e",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2375,7 +2375,7 @@
       0.3709,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 4000,
     "width": 3.47590017318726
   },
@@ -2390,7 +2390,7 @@
         2.467
       ],
       [
-        0.0,
+        0,
         2.46054363250732
       ]
     ],
@@ -2399,7 +2399,7 @@
     "depth": 3.04404807090759,
     "height": 2.37118196487427,
     "id": "building/highland/forester",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -2421,26 +2421,26 @@
     "path": "assets_m8/highland/forester.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "forester",
     "sha256": "fd8b4bf6614ac397356af36e3e57124651e8895abfaec8818320ca1c59aa0202",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2448,7 +2448,7 @@
       0.4472,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2644,
     "width": 3.19707202911377
   },
@@ -2463,7 +2463,7 @@
         2.467
       ],
       [
-        0.0,
+        0,
         2.46054363250732
       ]
     ],
@@ -2472,7 +2472,7 @@
     "depth": 3.10000252723694,
     "height": 2.06267261505127,
     "id": "building/highland/sawmill",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2495,26 +2495,26 @@
     "path": "assets_m8/highland/sawmill.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "sawmill",
     "sha256": "ad6b45f472341b011d3b139c6a384e8add0ae18338488f19687ab5b09a2a9eee",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2522,7 +2522,7 @@
       0.4472,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3548,
     "width": 3.23514556884766
   },
@@ -2537,7 +2537,7 @@
         1.96050000190735
       ],
       [
-        0.0,
+        0,
         2.18
       ]
     ],
@@ -2546,7 +2546,7 @@
     "depth": 2.44269704818726,
     "height": 1.8639577627182,
     "id": "building/highland/quarry",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "stone",
@@ -2559,26 +2559,26 @@
     "path": "assets_m8/highland/quarry.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "quarry",
     "sha256": "5c9169e6565349addeee00a74cb1a709f4cf7dc1455d7f260b29fd9c58b8aa84",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2586,7 +2586,7 @@
       0.3951,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1932,
     "width": 2.85255193710327
   },
@@ -2601,7 +2601,7 @@
         2.19
       ],
       [
-        0.0,
+        0,
         2.20178437232971
       ]
     ],
@@ -2610,7 +2610,7 @@
     "depth": 3.32821607589722,
     "height": 2.25524973869324,
     "id": "building/highland/fish",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2631,26 +2631,26 @@
     "path": "assets_m8/highland/fish.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "fish",
     "sha256": "130c1a5d32b37012a97337e159a85aaa1d868b9c72a61817ceab43a518c4094e",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2658,7 +2658,7 @@
       0.3973,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2896,
     "width": 3.42468214035034
   },
@@ -2673,7 +2673,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.91762638092041
       ]
     ],
@@ -2682,7 +2682,7 @@
     "depth": 3.06965112686157,
     "height": 2.6532998085022,
     "id": "building/highland/farm",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -2704,26 +2704,26 @@
     "path": "assets_m8/highland/farm.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         1.23
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.861
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.861
       ]
     },
     "role": "farm",
     "sha256": "8afda3c1da2797a40c61610f17257da08d6b0bfb25c3aef855c5dca302738445",
     "size": [
-      2.0,
-      3.0
+      2,
+      3
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2731,7 +2731,7 @@
       1.012,
       2.46
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2732,
     "width": 3.9476170539856
   },
@@ -2746,7 +2746,7 @@
         1.16991349461819
       ],
       [
-        0.0,
+        0,
         2.63
       ]
     ],
@@ -2755,7 +2755,7 @@
     "depth": 2.76220798492432,
     "height": 2.38828229904175,
     "id": "building/highland/well",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2769,26 +2769,26 @@
     "path": "assets_m8/highland/well.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "well",
     "sha256": "0e15c6e1d342c6ef7ac86d935c45daf29510049d25107b764f2dd809048e4b32",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2796,7 +2796,7 @@
       0.5298,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2072,
     "width": 2.72024369239807
   },
@@ -2811,7 +2811,7 @@
         1.66
       ],
       [
-        0.0,
+        0,
         4.12076950073242
       ]
     ],
@@ -2820,7 +2820,7 @@
     "depth": 2.84486389160156,
     "height": 4.12618780136108,
     "id": "building/highland/mill",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2837,26 +2837,26 @@
     "path": "assets_m8/highland/mill.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "mill",
     "sha256": "542f12dd295d81d9a7eb67b8332087b4c857410f5fdeae90c8f88f699b8b4626",
     "size": [
-      1.0,
-      2.0
+      1,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2864,7 +2864,7 @@
       0.7709,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1448,
     "width": 2.84486389160156
   },
@@ -2879,7 +2879,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.54484891891479
       ]
     ],
@@ -2888,7 +2888,7 @@
     "depth": 2.94752740859985,
     "height": 2.34659600257874,
     "id": "building/highland/bakery",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -2910,26 +2910,26 @@
     "path": "assets_m8/highland/bakery.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "bakery",
     "sha256": "6f270e4aaa893efac674757002726b2506cc689fda1f579c24e9c704b2b076c8",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -2937,7 +2937,7 @@
       0.4692,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2256,
     "width": 3.62736797332764
   },
@@ -2952,7 +2952,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.35762619972229
       ]
     ],
@@ -2961,7 +2961,7 @@
     "depth": 3.33929014205933,
     "height": 1.9313725233078,
     "id": "building/highland/pig",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -2982,26 +2982,26 @@
     "path": "assets_m8/highland/pig.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "pig",
     "sha256": "9a9535dd0e24c11f211e9918009d628bf2feadbc75d1e93cc0613110780f68fe",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3009,7 +3009,7 @@
       0.8232,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2488,
     "width": 3.67361283302307
   },
@@ -3024,7 +3024,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         3.1
       ]
     ],
@@ -3033,7 +3033,7 @@
     "depth": 3.17713308334351,
     "height": 2.67252850532532,
     "id": "building/highland/distillery",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3054,26 +3054,26 @@
     "path": "assets_m8/highland/distillery.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "distillery",
     "sha256": "3a7dfe1c06b669dc14742cdbd8b8cf4c0092c95af001cd283f956716c1cada0d",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3081,7 +3081,7 @@
       0.5801,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2748,
     "width": 3.62736797332764
   },
@@ -3096,7 +3096,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.35762619972229
       ]
     ],
@@ -3105,7 +3105,7 @@
     "depth": 3.33929014205933,
     "height": 1.9313725233078,
     "id": "building/highland/sheep",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3126,26 +3126,26 @@
     "path": "assets_m8/highland/sheep.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "sheep",
     "sha256": "4e72061d50c9341c3354273e947d3f83f2ffb107ee33ce80d77cf0d614274411",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3153,7 +3153,7 @@
       0.8232,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2488,
     "width": 3.67361283302307
   },
@@ -3168,7 +3168,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.54484891891479
       ]
     ],
@@ -3177,7 +3177,7 @@
     "depth": 2.97852802276611,
     "height": 2.42321634292603,
     "id": "building/highland/weaver",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3198,26 +3198,26 @@
     "path": "assets_m8/highland/weaver.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "weaver",
     "sha256": "4bab5416fa02865926fd661377814b1bc545e1c101a42d099e07c0c97681566d",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3225,7 +3225,7 @@
       0.4762,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -3249,7 +3249,7 @@
     "depth": 2.65410375595093,
     "height": 2.0511577129364,
     "id": "building/highland/geo",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3262,26 +3262,26 @@
     "path": "assets_m8/highland/geo.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "geo",
     "sha256": "895a0fb9b8910270cba189c1b3c756545e54d5b21f310b121eb2cd4038895293",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3289,7 +3289,7 @@
       0.3589,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2028,
     "width": 3.46171998977661
   },
@@ -3304,7 +3304,7 @@
         2.06625439942555
       ],
       [
-        0.0,
+        0,
         1.85095
       ]
     ],
@@ -3313,7 +3313,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/highland/coal",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3327,26 +3327,26 @@
     "path": "assets_m8/highland/coal.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "coal",
     "sha256": "a1a04cd8f8d2d32489efac970db1c13a73b8ba248b252d549c18219fbf0b8174",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3354,7 +3354,7 @@
       0.3094,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -3369,7 +3369,7 @@
         2.38833919923407
       ],
       [
-        0.0,
+        0,
         2.2846
       ]
     ],
@@ -3378,7 +3378,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/highland/iron",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3392,26 +3392,26 @@
     "path": "assets_m8/highland/iron.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "iron",
     "sha256": "54c344423cc86d2caf272ff575534f85cc2f11d11d83a03186ba60d713f8bc14",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3419,7 +3419,7 @@
       0.3819,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -3434,7 +3434,7 @@
         2.22729679932981
       ],
       [
-        0.0,
+        0,
         2.067775
       ]
     ],
@@ -3443,7 +3443,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/highland/gold",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3457,26 +3457,26 @@
     "path": "assets_m8/highland/gold.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "gold",
     "sha256": "8cbe353be361cdd80118bd06e02a77760bcf4bd21b5dbe1b20c74c9912ad6cbb",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3484,7 +3484,7 @@
       0.3457,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -3499,7 +3499,7 @@
         2.285
       ],
       [
-        0.0,
+        0,
         2.87
       ]
     ],
@@ -3508,7 +3508,7 @@
     "depth": 2.99408006668091,
     "height": 2.53749418258667,
     "id": "building/highland/smelter",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3529,26 +3529,26 @@
     "path": "assets_m8/highland/smelter.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "smelter",
     "sha256": "441afb50e1045e044319eb40bb2d7e5e3e53b8d3f93c6437872e13503e1d4320",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3556,7 +3556,7 @@
       0.9489,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.65899038314819
   },
@@ -3571,7 +3571,7 @@
         2.234
       ],
       [
-        0.0,
+        0,
         2.48
       ]
     ],
@@ -3580,7 +3580,7 @@
     "depth": 2.96470403671265,
     "height": 2.30852293968201,
     "id": "building/highland/smith",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -3602,26 +3602,26 @@
     "path": "assets_m8/highland/smith.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "smith",
     "sha256": "53ad995356dbb981d6192140d86b58c939f74659c140a1f2e9e6200f0704e396",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3629,7 +3629,7 @@
       0.4753,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.45953607559204
   },
@@ -3644,7 +3644,7 @@
         2.42
       ],
       [
-        0.0,
+        0,
         2.30331993103027
       ]
     ],
@@ -3653,7 +3653,7 @@
     "depth": 3.07183980941772,
     "height": 2.20736002922058,
     "id": "building/highland/armory",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3674,26 +3674,26 @@
     "path": "assets_m8/highland/armory.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "armory",
     "sha256": "30cf92107fb497e755121f66f9b42563078173d33283a5a2c95a5f137edddc96",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3701,7 +3701,7 @@
       0.423,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.50774717330933
   },
@@ -3716,7 +3716,7 @@
         2.234
       ],
       [
-        0.0,
+        0,
         3.17
       ]
     ],
@@ -3725,7 +3725,7 @@
     "depth": 2.96470403671265,
     "height": 2.71362590789795,
     "id": "building/highland/mint",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3746,26 +3746,26 @@
     "path": "assets_m8/highland/mint.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "mint",
     "sha256": "75eeb089a5ffb4264dbbb30b8663fdd579a8d0b4071ce99f104ef79fca4ca753",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3773,7 +3773,7 @@
       0.567,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.45953607559204
   },
@@ -3788,7 +3788,7 @@
         2.338
       ],
       [
-        0.0,
+        0,
         3.03942203521729
       ]
     ],
@@ -3797,7 +3797,7 @@
     "depth": 3.35637617111206,
     "height": 3.25693941116333,
     "id": "building/highland/barracks",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3818,26 +3818,26 @@
     "path": "assets_m8/highland/barracks.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "barracks",
     "sha256": "54b64bd80e676f37001f20aecbb3076f15c762b884c3bbf0a4868b664085715f",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3845,7 +3845,7 @@
       1.0071,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2684,
     "width": 4.9747314453125
   },
@@ -3860,7 +3860,7 @@
         1.48880004882812
       ],
       [
-        0.0,
+        0,
         4.66
       ]
     ],
@@ -3869,7 +3869,7 @@
     "depth": 2.78712368011475,
     "height": 5.63322496414185,
     "id": "building/highland/tower",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "roof",
@@ -3885,26 +3885,26 @@
     "path": "assets_m8/highland/tower.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "tower",
     "sha256": "ba43804a2d872474f8a5b1d8454f9b2e8fa6c91b8a8ea0d45d2ab36af6d295b7",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3912,7 +3912,7 @@
       0.9427,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1044,
     "width": 2.78712368011475
   },
@@ -3927,7 +3927,7 @@
         1.98049708438876
       ],
       [
-        0.0,
+        0,
         2.37617063522339
       ]
     ],
@@ -3936,7 +3936,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/highland/graniteMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -3950,26 +3950,26 @@
     "path": "assets_m8/highland/graniteMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "graniteMine",
     "sha256": "63ceb54be1a9bb992e231432d3fd88c1d964aa2dc8a787abe8694a4a0d1c7997",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -3977,7 +3977,7 @@
       0.3972,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -3992,7 +3992,7 @@
         2.13527257081309
       ],
       [
-        0.0,
+        0,
         1.943875
       ]
     ],
@@ -4001,7 +4001,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/highland/saltMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4015,26 +4015,26 @@
     "path": "assets_m8/highland/saltMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "saltMine",
     "sha256": "7dfe721ad5dcf967c69301e6e91d712eb2ab9975f98b906ce55b8ba57ca6216a",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4042,7 +4042,7 @@
       0.3249,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -4057,7 +4057,7 @@
         2.43435131349243
       ],
       [
-        0.0,
+        0,
         2.34655
       ]
     ],
@@ -4066,7 +4066,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/highland/gemMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4080,26 +4080,26 @@
     "path": "assets_m8/highland/gemMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "gemMine",
     "sha256": "c78c3a50622d8a0d3dd34a9dfc29bd36adf6d571f6c9cc346b04d63b5165e64e",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4107,7 +4107,7 @@
       0.3923,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -4122,7 +4122,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.54484891891479
       ]
     ],
@@ -4131,7 +4131,7 @@
     "depth": 2.97852802276611,
     "height": 2.42321634292603,
     "id": "building/highland/curing",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4152,26 +4152,26 @@
     "path": "assets_m8/highland/curing.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "curing",
     "sha256": "f279f1e8ce0ce49c5240b1bb1839e8ba4a5207fcd65a2649cf17949fe1343a2f",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4179,7 +4179,7 @@
       0.4762,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -4194,7 +4194,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.35762619972229
       ]
     ],
@@ -4203,7 +4203,7 @@
     "depth": 3.33929014205933,
     "height": 1.9313725233078,
     "id": "building/highland/shepherd",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4224,26 +4224,26 @@
     "path": "assets_m8/highland/shepherd.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "shepherd",
     "sha256": "07ed3409b4d07f0286a484a16adb64645cda4119b8a1c909746536e40e2b7f72",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4251,7 +4251,7 @@
       0.3876,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2488,
     "width": 3.89134073257446
   },
@@ -4266,7 +4266,7 @@
         1.965
       ],
       [
-        0.0,
+        0,
         2.28901338577271
       ]
     ],
@@ -4275,7 +4275,7 @@
     "depth": 3.65303254127502,
     "height": 2.90700006484985,
     "id": "building/highland/guardhut",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4296,26 +4296,26 @@
     "path": "assets_m8/highland/guardhut.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "guardhut",
     "sha256": "df95f376afc57d9529bb995bcf8a3d3aa92a5b912aaaf297fe178a08580c3eca",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4323,7 +4323,7 @@
       0.4162,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1012,
     "width": 3.65303254127502
   },
@@ -4338,7 +4338,7 @@
         2.48
       ],
       [
-        0.0,
+        0,
         3.05338430404663
       ]
     ],
@@ -4347,7 +4347,7 @@
     "depth": 3.6640510559082,
     "height": 3.26478052139282,
     "id": "building/highland/fortress",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4368,26 +4368,26 @@
     "path": "assets_m8/highland/fortress.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "fortress",
     "sha256": "7eed5111d8aa4ce243a23ff860b0264b942dbe1c492021be0f245622f18726b5",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4395,7 +4395,7 @@
       1.0304,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2684,
     "width": 5.45653915405273
   },
@@ -4419,7 +4419,7 @@
     "depth": 1.8480486869812,
     "height": 6.19004678726196,
     "id": "building/highland/scouttower",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "roof",
@@ -4434,26 +4434,26 @@
     "path": "assets_m8/highland/scouttower.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "scouttower",
     "sha256": "97eb2e922bdf5d1a0286cf4308227e01762bd07eb9f2546917b9813df4efddae",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4461,7 +4461,7 @@
       1.3889,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 936,
     "width": 2.06207990646362
   },
@@ -4476,7 +4476,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.54484891891479
       ]
     ],
@@ -4485,7 +4485,7 @@
     "depth": 2.97852802276611,
     "height": 2.42321634292603,
     "id": "building/highland/butcher",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4507,26 +4507,26 @@
     "path": "assets_m8/highland/butcher.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "butcher",
     "sha256": "82771852b90015309a9396b9f9a4aa52b19d6fc45eb53209d842d9f9e7a49bd3",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4534,7 +4534,7 @@
       0.8517,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -4549,7 +4549,7 @@
         2.446
       ],
       [
-        0.0,
+        0,
         3.14
       ]
     ],
@@ -4558,7 +4558,7 @@
     "depth": 4.32548809051514,
     "height": 2.9574089050293,
     "id": "building/river/hq",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -4577,26 +4577,26 @@
     "path": "assets_m8/river/hq.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "hq",
     "sha256": "330b531f51e86a767c83d504837606dc9803a0f5c53eabf97be76ddab0f97356",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4604,7 +4604,7 @@
       0.9383,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3520,
     "width": 4.37401294708252
   },
@@ -4619,7 +4619,7 @@
         2.24475002288818
       ],
       [
-        0.0,
+        0,
         1.9
       ]
     ],
@@ -4628,7 +4628,7 @@
     "depth": 2.80848932266235,
     "height": 1.95610392093658,
     "id": "building/river/wood",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -4647,26 +4647,26 @@
     "path": "assets_m8/river/wood.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "wood",
     "sha256": "734ac45a041dd272e3e3dec549712dd1248c819103611d5e7143e9e563f3ee6b",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4674,7 +4674,7 @@
       0.3481,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 4000,
     "width": 3.47590017318726
   },
@@ -4689,7 +4689,7 @@
         1.96050000190735
       ],
       [
-        0.0,
+        0,
         2.18
       ]
     ],
@@ -4698,7 +4698,7 @@
     "depth": 2.44269704818726,
     "height": 1.53659772872925,
     "id": "building/river/quarry",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "stone",
@@ -4711,26 +4711,26 @@
     "path": "assets_m8/river/quarry.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "quarry",
     "sha256": "4263abac5c7bafb0dafc0c7eb05ee1b6a37ef5770993263b3e198802da05f7ca",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4738,7 +4738,7 @@
       0.3951,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1932,
     "width": 2.85255193710327
   },
@@ -4753,7 +4753,7 @@
         2.18
       ],
       [
-        0.0,
+        0,
         1.83
       ]
     ],
@@ -4762,7 +4762,7 @@
     "depth": 2.5343599319458,
     "height": 1.53659772872925,
     "id": "building/river/clay",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -4781,26 +4781,26 @@
     "path": "assets_m8/river/clay.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "clay",
     "sha256": "3f875220c63dcc75fa06adab42e5705851fcd9173994e080bac4328273980661",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4808,7 +4808,7 @@
       0.2946,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1932,
     "width": 3.12959361076355
   },
@@ -4823,7 +4823,7 @@
         2.19
       ],
       [
-        0.0,
+        0,
         1.97
       ]
     ],
@@ -4832,7 +4832,7 @@
     "depth": 3.32821607589722,
     "height": 1.95165002346039,
     "id": "building/river/fish",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -4851,26 +4851,26 @@
     "path": "assets_m8/river/fish.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "fish",
     "sha256": "08ccce06a4e9bdc0b5824de4c521b0d3006b6105f566bc8698137522b0552411",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4878,7 +4878,7 @@
       0.3555,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2896,
     "width": 3.42468214035034
   },
@@ -4893,7 +4893,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.6
       ]
     ],
@@ -4902,7 +4902,7 @@
     "depth": 3.06965112686157,
     "height": 2.11109375953674,
     "id": "building/river/farm",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -4921,26 +4921,26 @@
     "path": "assets_m8/river/farm.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         1.23
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.861
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.861
       ]
     },
     "role": "farm",
     "sha256": "cf69de4c6c6c5038f65524ef289ddc1c14ae7b7c2d71a8d3091d533ca4470a1d",
     "size": [
-      2.0,
-      3.0
+      2,
+      3
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -4948,7 +4948,7 @@
       0.9018,
       2.46
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2732,
     "width": 3.9476170539856
   },
@@ -4963,7 +4963,7 @@
         1.16991349461819
       ],
       [
-        0.0,
+        0,
         2.63
       ]
     ],
@@ -4972,7 +4972,7 @@
     "depth": 2.76220798492432,
     "height": 2.38828229904175,
     "id": "building/river/well",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -4986,26 +4986,26 @@
     "path": "assets_m8/river/well.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "well",
     "sha256": "46d439b8392a3caf3739ca2388a6b7a1d5882854186d91ba587eece287e3d386",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5013,7 +5013,7 @@
       0.5298,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2072,
     "width": 2.72024369239807
   },
@@ -5028,7 +5028,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.36
       ]
     ],
@@ -5037,7 +5037,7 @@
     "depth": 2.94752740859985,
     "height": 1.92279803752899,
     "id": "building/river/bakery",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5056,26 +5056,26 @@
     "path": "assets_m8/river/bakery.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "bakery",
     "sha256": "fad23731c93a982302c11f56705dc4c7109a5b018d0e3d61e4ee80aa74fbc1f1",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5083,7 +5083,7 @@
       0.4351,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2256,
     "width": 3.62736797332764
   },
@@ -5098,7 +5098,7 @@
         2.432
       ],
       [
-        0.0,
+        0,
         2.04
       ]
     ],
@@ -5107,7 +5107,7 @@
     "depth": 3.33929014205933,
     "height": 1.56827771663666,
     "id": "building/river/dairy",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5126,26 +5126,26 @@
     "path": "assets_m8/river/dairy.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "dairy",
     "sha256": "54a005b799c7fce5db02484fbcd50ed45ca2e5737358f1bdd2bd5b0fd35d114b",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5153,7 +5153,7 @@
       0.6896,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2488,
     "width": 3.79491829872131
   },
@@ -5168,7 +5168,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.36
       ]
     ],
@@ -5177,7 +5177,7 @@
     "depth": 2.97852802276611,
     "height": 1.98383903503418,
     "id": "building/river/cheese",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5196,26 +5196,26 @@
     "path": "assets_m8/river/cheese.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "cheese",
     "sha256": "08f493ec4922a145ca9779957da60afc011e6853b0fa91538b5cb5bd12f8a33d",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5223,7 +5223,7 @@
       0.3949,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -5247,7 +5247,7 @@
     "depth": 2.65410375595093,
     "height": 1.69499778747559,
     "id": "building/river/geo",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -5260,26 +5260,26 @@
     "path": "assets_m8/river/geo.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "geo",
     "sha256": "4ed08b6a45b247f09b1a46637ddfe9b7c1e6b0f3b6ca899fe21f0477d40595ad",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5287,7 +5287,7 @@
       0.3589,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2028,
     "width": 3.46171998977661
   },
@@ -5302,7 +5302,7 @@
         2.06625439942555
       ],
       [
-        0.0,
+        0,
         1.85095
       ]
     ],
@@ -5311,7 +5311,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/river/coal",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -5325,26 +5325,26 @@
     "path": "assets_m8/river/coal.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "coal",
     "sha256": "156d4be9fc8c5da7b86e1ffe65b6699fb180e593d5ad88c88ea2f788b853a245",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5352,7 +5352,7 @@
       0.3094,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -5367,7 +5367,7 @@
         2.38833919923407
       ],
       [
-        0.0,
+        0,
         2.2846
       ]
     ],
@@ -5376,7 +5376,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/river/iron",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -5390,26 +5390,26 @@
     "path": "assets_m8/river/iron.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "iron",
     "sha256": "4177b3b3458778bb7c0f957c061f1b6d1145575cf5b691e3a6156b8de20b8f73",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5417,7 +5417,7 @@
       0.3819,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -5432,7 +5432,7 @@
         2.22729679932981
       ],
       [
-        0.0,
+        0,
         2.067775
       ]
     ],
@@ -5441,7 +5441,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/river/gold",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -5455,26 +5455,26 @@
     "path": "assets_m8/river/gold.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "gold",
     "sha256": "f779cc6e34666042265e427a73635a53973fe75de87622c095f48cb344fd452a",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5482,7 +5482,7 @@
       0.3457,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -5497,7 +5497,7 @@
         2.285
       ],
       [
-        0.0,
+        0,
         2.87
       ]
     ],
@@ -5506,7 +5506,7 @@
     "depth": 2.99408006668091,
     "height": 2.18002343177795,
     "id": "building/river/smelter",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5525,26 +5525,26 @@
     "path": "assets_m8/river/smelter.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "smelter",
     "sha256": "608a977cd7464f777539005d627075c59a9c6e314e05b1b01b48c2fd542e7606",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5552,7 +5552,7 @@
       0.9489,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.65899038314819
   },
@@ -5567,7 +5567,7 @@
         2.234
       ],
       [
-        0.0,
+        0,
         2.48
       ]
     ],
@@ -5576,7 +5576,7 @@
     "depth": 2.96470403671265,
     "height": 1.98332166671753,
     "id": "building/river/smith",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5595,26 +5595,26 @@
     "path": "assets_m8/river/smith.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "smith",
     "sha256": "8ad3cdb172093d700639046b58237befc9094982baf72e1e1f2316e50f76521d",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5622,7 +5622,7 @@
       0.4753,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.45953607559204
   },
@@ -5637,7 +5637,7 @@
         2.42
       ],
       [
-        0.0,
+        0,
         2.23
       ]
     ],
@@ -5646,7 +5646,7 @@
     "depth": 3.07183980941772,
     "height": 1.8964159488678,
     "id": "building/river/armory",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5665,26 +5665,26 @@
     "path": "assets_m8/river/armory.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "armory",
     "sha256": "c53cb075bac6ed51d1b4944f9a2baf2453a957cc1de8f23cf62b5127722f5efc",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5692,7 +5692,7 @@
       0.4095,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.50774717330933
   },
@@ -5707,7 +5707,7 @@
         2.234
       ],
       [
-        0.0,
+        0,
         3.17
       ]
     ],
@@ -5716,7 +5716,7 @@
     "depth": 2.96470403671265,
     "height": 2.33133244514465,
     "id": "building/river/mint",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5736,26 +5736,26 @@
     "path": "assets_m8/river/mint.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "mint",
     "sha256": "652e043c415d5c32b530d19bce84935873e1bd5d20144765fe0e3fdb1583bc1c",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5763,7 +5763,7 @@
       0.567,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2316,
     "width": 3.45953607559204
   },
@@ -5778,7 +5778,7 @@
         2.338
       ],
       [
-        0.0,
+        0,
         2.35
       ]
     ],
@@ -5787,7 +5787,7 @@
     "depth": 3.3550443649292,
     "height": 2.86976003646851,
     "id": "building/river/barracks",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -5806,26 +5806,26 @@
     "path": "assets_m8/river/barracks.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "barracks",
     "sha256": "825efe06cf164e4e6468a3d53fae883f900615796ef665f1627b8422787b2d9d",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5833,7 +5833,7 @@
       0.7787,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2684,
     "width": 4.97213459014893
   },
@@ -5848,7 +5848,7 @@
         1.48880004882812
       ],
       [
-        0.0,
+        0,
         4.66
       ]
     ],
@@ -5857,7 +5857,7 @@
     "depth": 2.78712368011475,
     "height": 5.63322496414185,
     "id": "building/river/tower",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "roof",
@@ -5873,26 +5873,26 @@
     "path": "assets_m8/river/tower.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "tower",
     "sha256": "f1f52ec402e23ef7e63a2a18974cc8aaebf9c13f504d7d94a1714ef1ec79aaac",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5900,7 +5900,7 @@
       0.9427,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1044,
     "width": 2.78712368011475
   },
@@ -5915,7 +5915,7 @@
         1.98049708438876
       ],
       [
-        0.0,
+        0,
         2.37617063522339
       ]
     ],
@@ -5924,7 +5924,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/river/graniteMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -5938,26 +5938,26 @@
     "path": "assets_m8/river/graniteMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "graniteMine",
     "sha256": "f6df56c0e95441a96512442855154ed6478b49c6664cc0e66b15c886b9efb5fd",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -5965,7 +5965,7 @@
       0.3972,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -5980,7 +5980,7 @@
         2.13527257081309
       ],
       [
-        0.0,
+        0,
         1.943875
       ]
     ],
@@ -5989,7 +5989,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/river/saltMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -6003,26 +6003,26 @@
     "path": "assets_m8/river/saltMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "saltMine",
     "sha256": "419c14a1789e680259d9970ff42ad3488303eca64b104d969b39c9404baa3d94",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6030,7 +6030,7 @@
       0.3249,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -6045,7 +6045,7 @@
         2.43435131349243
       ],
       [
-        0.0,
+        0,
         2.34655
       ]
     ],
@@ -6054,7 +6054,7 @@
     "depth": 3.74354934692383,
     "height": 2.96675992012024,
     "id": "building/river/gemMine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -6068,26 +6068,26 @@
     "path": "assets_m8/river/gemMine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "gemMine",
     "sha256": "6681ef0e8c7c92a776a2bbea6538ffbdc66f464dcd422c7e09899116322a398a",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6095,7 +6095,7 @@
       0.3923,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1948,
     "width": 4.43920230865479
   },
@@ -6110,7 +6110,7 @@
         2.467
       ],
       [
-        0.0,
+        0,
         2.1
       ]
     ],
@@ -6119,7 +6119,7 @@
     "depth": 3.04404807090759,
     "height": 1.69499778747559,
     "id": "building/river/hunter",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -6139,26 +6139,26 @@
     "path": "assets_m8/river/hunter.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "hunter",
     "sha256": "945ae3d6163400099f83d2d716bee58ebfced2b8d7fd1c44e85ac4dd2c33d05e",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6166,7 +6166,7 @@
       0.3675,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2188,
     "width": 3.4318995475769
   },
@@ -6181,7 +6181,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.17
       ]
     ],
@@ -6190,7 +6190,7 @@
     "depth": 2.97852802276611,
     "height": 1.95610392093658,
     "id": "building/river/curing",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -6209,26 +6209,26 @@
     "path": "assets_m8/river/curing.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "curing",
     "sha256": "80b500acf5d739dfda32dcc351f0f3a882beb03a6de71799e52c09095b5ded7d",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6236,7 +6236,7 @@
       0.4061,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -6251,7 +6251,7 @@
         2.266
       ],
       [
-        0.0,
+        0,
         2.14
       ]
     ],
@@ -6260,7 +6260,7 @@
     "depth": 2.88066577911377,
     "height": 1.8964159488678,
     "id": "building/river/brickworks",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -6279,26 +6279,26 @@
     "path": "assets_m8/river/brickworks.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "brickworks",
     "sha256": "f375d8533a4186d4af8b697f8df3eae1e4ad432310da9878441a48d3cbf8dcba",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6306,7 +6306,7 @@
       0.4071,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2256,
     "width": 3.27226400375366
   },
@@ -6321,7 +6321,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.17
       ]
     ],
@@ -6330,7 +6330,7 @@
     "depth": 2.97852802276611,
     "height": 1.95610392093658,
     "id": "building/river/tannery",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -6350,26 +6350,26 @@
     "path": "assets_m8/river/tannery.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "tannery",
     "sha256": "d8b2fe5c6a06357588355fc5f3b0260c900afacc788a71e331227c5071ccb4f8",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6377,7 +6377,7 @@
       0.4061,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2372,
     "width": 3.54152011871338
   },
@@ -6392,7 +6392,7 @@
         2.337
       ],
       [
-        0.0,
+        0,
         2.17
       ]
     ],
@@ -6401,7 +6401,7 @@
     "depth": 2.97852802276611,
     "height": 1.95610392093658,
     "id": "building/river/bowmaker",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -6420,26 +6420,26 @@
     "path": "assets_m8/river/bowmaker.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "bowmaker",
     "sha256": "3ff9afcbeebe67536b2e36db2cbc6baefbe9da8f57d814ec4047a83f4d4a0774",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6447,7 +6447,7 @@
       0.4061,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2308,
     "width": 3.5617880821228
   },
@@ -6471,7 +6471,7 @@
     "depth": 2.71934247016907,
     "height": 1.80812740325928,
     "id": "building/river/irrigation",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "stone",
@@ -6486,26 +6486,26 @@
     "path": "assets_m8/river/irrigation.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "irrigation",
     "sha256": "d15b538c1b4c6c07e55998e99eee6032c4386d26b01fd7af72cacaf24d1d42f6",
     "size": [
-      2.0,
-      1.0
+      2,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6513,7 +6513,7 @@
       0.5458,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2672,
     "width": 3.24422788619995
   },
@@ -6528,8 +6528,8 @@
         1.965
       ],
       [
-        0.0,
-        2.0
+        0,
+        2
       ]
     ],
     "culture": "river",
@@ -6537,7 +6537,7 @@
     "depth": 3.65303254127502,
     "height": 2.90700006484985,
     "id": "building/river/guardhut",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "clay",
       "cloth",
@@ -6556,26 +6556,26 @@
     "path": "assets_m8/river/guardhut.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "guardhut",
     "sha256": "58429ce80ac022b34e214223cb625594475f609c284596bf3142a4d0e82f76cf",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6583,7 +6583,7 @@
       0.3636,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1012,
     "width": 3.65303254127502
   },
@@ -6598,7 +6598,7 @@
         2.48
       ],
       [
-        0.0,
+        0,
         2.89
       ]
     ],
@@ -6607,7 +6607,7 @@
     "depth": 3.66376399993896,
     "height": 3.17302417755127,
     "id": "building/river/fortress",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "iron",
@@ -6628,26 +6628,26 @@
     "path": "assets_m8/river/fortress.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "fortress",
     "sha256": "dfecdcdaddaabdc709bb49eb290275df02632d6ab0dbc0f64dd7a728fcc3feaa",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6655,7 +6655,7 @@
       0.9752,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2684,
     "width": 5.455979347229
   },
@@ -6679,7 +6679,7 @@
     "depth": 1.8480486869812,
     "height": 6.19004678726196,
     "id": "building/river/scouttower",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "material_grain_maps": [
       "cloth",
       "roof",
@@ -6694,26 +6694,26 @@
     "path": "assets_m8/river/scouttower.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.41
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.287
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.287
       ]
     },
     "role": "scouttower",
     "sha256": "aa8b767f53964db60f000bf99e9d814abda43e5e2956a90198e25446ff1e92bd",
     "size": [
-      1.0,
-      1.0
+      1,
+      1
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6721,7 +6721,7 @@
       1.3889,
       0.82
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 936,
     "width": 2.06207990646362
   },
@@ -6731,32 +6731,32 @@
     "depth": 2.17000007629395,
     "height": 2.08156394958496,
     "id": "building/alpine/house",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 18,
     "name": "Wohnhaus",
     "path": "assets_m8/alpine/house.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "house",
     "sha256": "b150a0328373f3afcf48d66575d7ba52bc72d4b0d77915e1716d28e6adbbd7c3",
     "size": [
-      1.0,
-      2.0
+      1,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6764,7 +6764,7 @@
       1.2421,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1904,
     "width": 2.41000008583069
   },
@@ -6774,32 +6774,32 @@
     "depth": 2.42700004577637,
     "height": 1.87060236930847,
     "id": "building/alpine/port",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 22,
     "name": "Hafen",
     "path": "assets_m8/alpine/port.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "port",
     "sha256": "353ae69f787566df3a7c42011b02f4652f31474196fe8d3af809689a3da14a66",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6807,7 +6807,7 @@
       1.7514,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2872,
     "width": 2.39400005340576
   },
@@ -6817,32 +6817,32 @@
     "depth": 2.42700004577637,
     "height": 1.87060236930847,
     "id": "building/alpine/shipyard",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 22,
     "name": "Schiffswerft",
     "path": "assets_m8/alpine/shipyard.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "shipyard",
     "sha256": "2631017a40c052a853e2c2d7411f768e88c647db43370742023b3ad834b35ec0",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6850,7 +6850,7 @@
       1.7514,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2872,
     "width": 2.39400005340576
   },
@@ -6860,32 +6860,32 @@
     "depth": 2.11199998855591,
     "height": 2.31957006454468,
     "id": "building/alpine/shrine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 13,
     "name": "Kulturstätte",
     "path": "assets_m8/alpine/shrine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "shrine",
     "sha256": "21ea2817ecf5837a30db23634692b806597d7f91cb830af79c48fbcbb894d66a",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6893,7 +6893,7 @@
       2.5663,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3524,
     "width": 2.079913854599
   },
@@ -6903,32 +6903,32 @@
     "depth": 2.28999996185303,
     "height": 1.73675775527954,
     "id": "building/alpine/storage",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 19,
     "name": "Warenlager",
     "path": "assets_m8/alpine/storage.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "storage",
     "sha256": "ccc401848cbbead41206b1e3628fff1159ae42e0f9e0be00a1e153da1a84802f",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6936,7 +6936,7 @@
       1.6498,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1796,
     "width": 2.63000011444092
   },
@@ -6946,32 +6946,32 @@
     "depth": 2.17000007629395,
     "height": 2.27683997154236,
     "id": "building/highland/house",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 18,
     "name": "Wohnhaus",
     "path": "assets_m8/highland/house.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "house",
     "sha256": "7753de8ade3725d4ce900fa95a2d9bf3533d071317bfbefb8d8d2158620180eb",
     "size": [
-      1.0,
-      2.0
+      1,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -6979,7 +6979,7 @@
       1.2421,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1904,
     "width": 2.41000008583069
   },
@@ -6989,32 +6989,32 @@
     "depth": 2.42700004577637,
     "height": 2.02011775970459,
     "id": "building/highland/port",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 22,
     "name": "Hafen",
     "path": "assets_m8/highland/port.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "port",
     "sha256": "07dd44edfa78df0e1a132ef50ba21d8d4067eaaa694be23010bf28e45793362c",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7022,7 +7022,7 @@
       1.7817,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2872,
     "width": 2.39400005340576
   },
@@ -7032,32 +7032,32 @@
     "depth": 2.42700004577637,
     "height": 2.02011775970459,
     "id": "building/highland/shipyard",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 22,
     "name": "Schiffswerft",
     "path": "assets_m8/highland/shipyard.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "shipyard",
     "sha256": "ed457bc8f039610c76774aa7632e4d5649b5910cf0ddf5df05edb6e56b3bee9f",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7065,7 +7065,7 @@
       1.7817,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2872,
     "width": 2.39400005340576
   },
@@ -7075,32 +7075,32 @@
     "depth": 2.11199998855591,
     "height": 2.31957006454468,
     "id": "building/highland/shrine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 13,
     "name": "Kulturstätte",
     "path": "assets_m8/highland/shrine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "shrine",
     "sha256": "8a71fde9b7d3dca35afbf6560ff8e7c83309c02a4648d8a0ef7fe9cfaa6976a9",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7108,7 +7108,7 @@
       2.5663,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3524,
     "width": 2.079913854599
   },
@@ -7118,32 +7118,32 @@
     "depth": 2.28999996185303,
     "height": 1.93883776664734,
     "id": "building/highland/storage",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 19,
     "name": "Warenlager",
     "path": "assets_m8/highland/storage.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "storage",
     "sha256": "67b6afb84da31de7217df612c53c8e411fbe7c12fcca1ad25c97d0cb45ea563c",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7151,7 +7151,7 @@
       1.7778,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1796,
     "width": 2.63000011444092
   },
@@ -7161,32 +7161,32 @@
     "depth": 2.17000007629395,
     "height": 1.95610392093658,
     "id": "building/river/house",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 18,
     "name": "Wohnhaus",
     "path": "assets_m8/river/house.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.2268,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.2268,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "house",
     "sha256": "69b21b3926525ff3e30c0fe8a6090d3e3c0e6eedfb4def5fdf46082d85bbc847",
     "size": [
-      1.0,
-      2.0
+      1,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7194,7 +7194,7 @@
       1.2421,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1904,
     "width": 2.41000008583069
   },
@@ -7204,32 +7204,32 @@
     "depth": 2.42700004577637,
     "height": 1.87060236930847,
     "id": "building/river/port",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 22,
     "name": "Hafen",
     "path": "assets_m8/river/port.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "port",
     "sha256": "81d25922db74914ece5c318fe0076a20deadf657156456b4df4bf97c3bc44450",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7237,7 +7237,7 @@
       1.7514,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2872,
     "width": 2.39400005340576
   },
@@ -7247,32 +7247,32 @@
     "depth": 2.42700004577637,
     "height": 1.87060236930847,
     "id": "building/river/shipyard",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 22,
     "name": "Schiffswerft",
     "path": "assets_m8/river/shipyard.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.6804,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.6804,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "shipyard",
     "sha256": "43434bbdc2c6d5f34f8fa9b197a349b8de535eccfd255524b2ac9e0f719952fc",
     "size": [
-      3.0,
-      2.0
+      3,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7280,7 +7280,7 @@
       1.7514,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 2872,
     "width": 2.39400005340576
   },
@@ -7290,32 +7290,32 @@
     "depth": 2.11199998855591,
     "height": 2.31957006454468,
     "id": "building/river/shrine",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 13,
     "name": "Kulturstätte",
     "path": "assets_m8/river/shrine.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "shrine",
     "sha256": "c7632afb4b80e0501ae02757d9c243874e1268126fb934a2ebc3afd6b0e5db9d",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7323,7 +7323,7 @@
       2.5663,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 3524,
     "width": 2.079913854599
   },
@@ -7333,32 +7333,32 @@
     "depth": 2.28999996185303,
     "height": 1.59995770454407,
     "id": "building/river/storage",
-    "lod1_target": 10000.0,
+    "lod1_target": 10000,
     "mesh_groups": 19,
     "name": "Warenlager",
     "path": "assets_m8/river/storage.glb",
     "points": {
       "Entrance": [
-        0.0,
-        0.0,
+        0,
+        0,
         0.82
       ],
       "Storage": [
         0.4536,
-        0.0,
+        0,
         0.574
       ],
       "Work": [
         -0.4536,
-        0.0,
+        0,
         0.574
       ]
     },
     "role": "storage",
     "sha256": "6350ef16ee8ecba2054c501af8ae5addec1d6fa44cdb5f2f2b1db76803f47d47",
     "size": [
-      2.0,
-      2.0
+      2,
+      2
     ],
     "source": "original stylized Blender 4.2 PBR model",
     "target_m": [
@@ -7366,8 +7366,156 @@
       1.2658,
       1.64
     ],
-    "triangle_limit": 30000.0,
+    "triangle_limit": 30000,
     "triangles": 1796,
     "width": 2.63000011444092
+  },
+  {
+    "bounds_blender": [
+      [
+        -2.629,
+        2.53
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        -0.18,
+        2.63110768524062
+      ]
+    ],
+    "culture": "highland",
+    "delivery": "alpine_oxstable.glb",
+    "depth": 3.33929014205933,
+    "height": 2.00703763961792,
+    "id": "building/highland/oxstable",
+    "lod1_target": 10000,
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "leather",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "mesh_groups": 32,
+    "moving_nodes": [
+      "CartWheel"
+    ],
+    "name": "Ochsenstall",
+    "path": "assets_m8/alpine/oxstable.glb",
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ]
+    },
+    "role": "oxstable",
+    "sha256": "cc3f3e5a3664e6cd0965756e7751439390ea2cb710929632df96f5bb55e9ac7f",
+    "size": [
+      2,
+      2
+    ],
+    "source": "original stylized Blender 4.2 PBR model",
+    "target_m": [
+      1.68,
+      0.9154,
+      1.64
+    ],
+    "triangle_limit": 30000,
+    "triangles": 3348,
+    "width": 3.92590093612671
+  },
+  {
+    "bounds_blender": [
+      [
+        -2.629,
+        2.53
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        -0.18,
+        2.63110768524062
+      ]
+    ],
+    "culture": "river",
+    "delivery": "alpine_oxstable.glb",
+    "depth": 3.33929014205933,
+    "height": 2.00703763961792,
+    "id": "building/river/oxstable",
+    "lod1_target": 10000,
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "leather",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "mesh_groups": 32,
+    "moving_nodes": [
+      "CartWheel"
+    ],
+    "name": "Ochsenstall",
+    "path": "assets_m8/alpine/oxstable.glb",
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ]
+    },
+    "role": "oxstable",
+    "sha256": "cc3f3e5a3664e6cd0965756e7751439390ea2cb710929632df96f5bb55e9ac7f",
+    "size": [
+      2,
+      2
+    ],
+    "source": "original stylized Blender 4.2 PBR model",
+    "target_m": [
+      1.68,
+      0.9154,
+      1.64
+    ],
+    "triangle_limit": 30000,
+    "triangles": 3348,
+    "width": 3.92590093612671
   }
 ]

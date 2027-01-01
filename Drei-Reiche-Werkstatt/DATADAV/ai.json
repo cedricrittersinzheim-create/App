@@ -3,23 +3,29 @@
     "easy": {
       "interval": 18,
       "max_sites": 1,
-      "max_buildings": 18,
+      "max_buildings": 22,
       "attack_check": 45,
-      "aggression": false
+      "aggression": false,
+      "style": "defensive",
+      "expand_radius": 14
     },
     "normal": {
       "interval": 9,
       "max_sites": 2,
-      "max_buildings": 25,
+      "max_buildings": 30,
       "attack_check": 25,
-      "aggression": true
+      "aggression": true,
+      "style": "balanced",
+      "expand_radius": 22
     },
     "hard": {
       "interval": 4,
       "max_sites": 3,
-      "max_buildings": 32,
+      "max_buildings": 42,
       "attack_check": 12,
-      "aggression": true
+      "aggression": true,
+      "style": "expansionist",
+      "expand_radius": 32
     }
   },
   "plans": {
@@ -30,9 +36,11 @@
       "forester",
       "farm",
       "well",
+      "house",
       "fish",
       "mill",
       "bakery",
+      "storage",
       "brewery",
       "geo",
       "iron",
@@ -45,7 +53,9 @@
       "gold",
       "mint",
       "graniteMine",
-      "fortress"
+      "fortress",
+      "oxstable",
+      "shrine"
     ],
     "highland": [
       "wood",
@@ -54,9 +64,8 @@
       "forester",
       "farm",
       "well",
+      "house",
       "fish",
-      "mill",
-      "bakery",
       "distillery",
       "sheep",
       "shepherd",
@@ -69,10 +78,15 @@
       "armory",
       "barracks",
       "tower",
+      "storage",
+      "mill",
+      "bakery",
       "gold",
       "mint",
       "graniteMine",
-      "fortress"
+      "fortress",
+      "oxstable",
+      "shrine"
     ],
     "river": [
       "wood",
@@ -81,9 +95,11 @@
       "brickworks",
       "well",
       "farm",
+      "house",
       "fish",
       "bakery",
       "dairy",
+      "storage",
       "cheese",
       "geo",
       "iron",
@@ -96,7 +112,9 @@
       "gold",
       "mint",
       "graniteMine",
-      "fortress"
+      "fortress",
+      "oxstable",
+      "shrine"
     ]
   }
 }
