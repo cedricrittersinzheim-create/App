@@ -16,12 +16,26 @@ env:
 
 jobs:
   build-and-release:
-    name: Export macOS, Windows & Linux
+    name: Export & Package Installers (macOS, Windows, Linux)
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Determine release version
+        run: |
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            APP_VERSION="${GITHUB_REF_NAME#v}"
+          else
+            APP_VERSION="1.4.0"
+          fi
+          echo "APP_VERSION=${APP_VERSION}" >> "$GITHUB_ENV"
+
+      - name: Install packaging tools (NSIS & genisoimage)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq nsis genisoimage
 
       - name: Download Godot 4.8 & Export Templates
         run: |
@@ -47,22 +61,30 @@ jobs:
       - name: Export macOS, Windows & Linux builds
         run: |
           set -euo pipefail
-          mkdir -p dist/windows dist/linux
+          mkdir -p dist/windows dist/linux dist/packages
 
           "$GODOT_BIN" --headless --path "$PROJECT_DIR" --export-release "macOS" "../dist/Drei-Reiche-Werkstatt-macOS-universal.zip"
           "$GODOT_BIN" --headless --path "$PROJECT_DIR" --export-release "Windows Desktop" "../dist/windows/Drei-Reiche-Werkstatt.exe"
           "$GODOT_BIN" --headless --path "$PROJECT_DIR" --export-release "Linux" "../dist/linux/Drei-Reiche-Werkstatt.x86_64"
 
-          (cd dist/windows && zip -q -r ../Drei-Reiche-Werkstatt-Windows-x86_64.zip .)
-          (cd dist/linux && zip -q -r ../Drei-Reiche-Werkstatt-Linux-x86_64.zip .)
+      - name: Build platform installers (NSIS, DMG, Linux tar.gz)
+        run: |
+          set -euo pipefail
+          chmod +x installer/build-macos-dmg.sh installer/build-linux-package.sh
 
-          ls -lh dist/*.zip
+          makensis             -DAPP_VERSION="${APP_VERSION}"             -DINPUT_EXE="$PWD/dist/windows/Drei-Reiche-Werkstatt.exe"             -DOUTPUT_SETUP="$PWD/dist/packages/Drei-Reiche-Werkstatt-${APP_VERSION}-Windows-Setup.exe"             installer/windows.nsi
 
-      - name: Upload build artifacts
+          ./installer/build-macos-dmg.sh             "$PWD/dist/Drei-Reiche-Werkstatt-macOS-universal.zip"             "$PWD/dist/packages/Drei-Reiche-Werkstatt-${APP_VERSION}-macOS-universal.dmg"             "${APP_VERSION}"
+
+          ./installer/build-linux-package.sh             "$PWD/dist/linux/Drei-Reiche-Werkstatt.x86_64"             "$PWD/dist/packages/Drei-Reiche-Werkstatt-${APP_VERSION}-Linux-x86_64.tar.gz"             "${APP_VERSION}"
+
+          ls -lh dist/packages/
+
+      - name: Upload installer artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: drei-reiche-werkstatt-builds
-          path: dist/*.zip
+          name: drei-reiche-werkstatt-installers
+          path: dist/packages/*
           retention-days: 14
 
       - name: Create GitHub Release (on tag push)
@@ -73,16 +95,17 @@ jobs:
           body: |
             ## Drei Reiche · Werkstatt (${{ github.ref_name }})
 
-            Enthält den neuen **Endlosspiel**-Modus mit KI-Gegner, nachwachsenden Ressourcen, Ereignissen, steigender KI-Schwierigkeit und automatischer Sicherung.
+            Enthält den **Endlosspiel**-Modus, die Kampagne, den Dorfrundgang sowie die überarbeiteten 3D-Gebäude.
 
-            ### Downloads
-            - **macOS (Apple Silicon & Intel, Universal):** `Drei-Reiche-Werkstatt-macOS-universal.zip`
-            - **Windows (64-Bit):** `Drei-Reiche-Werkstatt-Windows-x86_64.zip`
-            - **Linux (64-Bit):** `Drei-Reiche-Werkstatt-Linux-x86_64.zip`
+            ### Installer-Downloads
+            - **Windows (64-Bit, Setup-Assistent):** `Drei-Reiche-Werkstatt-${{ env.APP_VERSION }}-Windows-Setup.exe`
+            - **macOS (Apple Silicon & Intel, Universal Disk Image):** `Drei-Reiche-Werkstatt-${{ env.APP_VERSION }}-macOS-universal.dmg`
+            - **Linux (64-Bit, Paket mit .desktop & install.sh):** `Drei-Reiche-Werkstatt-${{ env.APP_VERSION }}-Linux-x86_64.tar.gz`
 
-            ### Hinweis zu macOS
-            Die macOS-App ist **nicht signiert / nicht notarisiert**. Beim ersten Start zeigt macOS daher eine Gatekeeper-Warnung. Zum Öffnen: Rechtsklick auf die App → **Öffnen** (oder in *Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen*).
+            ### Hinweise (nicht signierte Builds)
+            - **Windows:** Der Installer ist nicht digital signiert. Windows SmartScreen kann beim ersten Start warnen → *Weitere Informationen → Trotzdem ausführen*.
+            - **macOS:** Die App ist nicht signiert / nicht notarisiert. Beim ersten Start: Rechtsklick auf die App → **Öffnen** (oder *Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen*).
           files: |
-            dist/Drei-Reiche-Werkstatt-macOS-universal.zip
-            dist/Drei-Reiche-Werkstatt-Windows-x86_64.zip
-            dist/Drei-Reiche-Werkstatt-Linux-x86_64.zip
+            dist/packages/Drei-Reiche-Werkstatt-*.exe
+            dist/packages/Drei-Reiche-Werkstatt-*.dmg
+            dist/packages/Drei-Reiche-Werkstatt-*.tar.gz

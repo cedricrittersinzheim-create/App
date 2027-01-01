@@ -1,0 +1,39 @@
+﻿DREI REICHE · WERKSTATT — LIZENZ- UND CREDITS-HINWEISE
+=======================================================
+
+Spiel & Quellcode
+-----------------
+Drei Reiche · Werkstatt (Version 1.4.0)
+Alle 3D-Gebäudemodelle sind eigens erstellte prozedurale Architekturmodelle
+(Blender 4.2.3 LTS, tools/blender/).
+
+Fotogescannte PBR-Texturen (CC0 1.0 Public Domain)
+--------------------------------------------------
+Heruntergeladen über die Poly-Haven-API (https://polyhaven.com/) unter der
+Lizenz CC0 1.0 Universal (Gemeinfrei / Public Domain):
+
+  - clay_roof_tiles_02 (alpine_roof)
+  - plastered_wall (alpine_wall)
+  - weathered_brown_planks (alpine_timber)
+  - rustic_stone_wall_02 (alpine_stone)
+  - roof_slates_02 (highland_roof)
+  - medieval_blocks_03 (highland_wall)
+  - dark_wood (highland_timber)
+  - stone_wall (highland_stone)
+  - ceramic_roof_01 (river_roof)
+  - red_brick_03 (river_wall)
+  - sandstone_blocks_05 (river_stone)
+  - rough_wood (river_timber)
+  - mossy_rock (rock_cliff)
+  - thatch_roof_angled (hay_thatch)
+  - rusty_metal_02 (iron_metal)
+  - aerial_grass_rock (ground_meadow)
+
+Engine
+------
+Erstellt mit Godot Engine 4.8 (MIT-Lizenz, https://godotengine.org/license).
+
+Hinweis
+-------
+Dieses Installationsprogramm ist nicht digital signiert. Windows SmartScreen
+kann beim ersten Start eine Sicherheitsmeldung anzeigen.
