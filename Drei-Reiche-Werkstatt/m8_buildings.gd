@@ -105,11 +105,13 @@ func instantiate(game,parent:Node3D,b:Dictionary,owner,p:Vector3,sz:Vector3,nati
 	finish_model(model,owner.culture)
 	architecture.decorate(model,b.type,owner.culture,dims)
 	if b.type=="hq" and owner.culture=="alpine":
-		var clock:Node3D=preload("res://turmuhr.glb").instantiate()
-		clock.rotation.x=PI*.5
-		clock.scale=Vector3.ONE*.72
-		clock.position=dims.get_center()+Vector3(0,minf(dims.size.y*.39,1.9)-dims.size.y*.5-.42,dims.size.z*.5+.09)
-		model.add_child(clock)
+		var clock_scene:PackedScene=load("res://turmuhr.glb") as PackedScene if ResourceLoader.exists("res://turmuhr.glb") else null
+		if clock_scene!=null:
+			var clock:Node3D=clock_scene.instantiate()
+			clock.rotation.x=PI*.5
+			clock.scale=Vector3.ONE*.72
+			clock.position=dims.get_center()+Vector3(0,minf(dims.size.y*.39,1.9)-dims.size.y*.5-.42,dims.size.z*.5+.09)
+			model.add_child(clock)
 	var detail:=model.get_node_or_null("ArchitecturalDetails") as MeshInstance3D
 	if detail!=null and b.id>=0:
 		detail.add_to_group("M12CloseArchitecture")
@@ -291,7 +293,7 @@ func finish_model(model:Node3D,culture:String):
 			apply_finish(m,kind,shade)
 			m.set_shader_parameter("kind",kind)
 			var normal=Pack.asset("normal/"+str(kind))
-			m.set_shader_parameter("relief",normal if normal is Texture2D else preload("res://ziegel_normal.png"))
+			m.set_shader_parameter("relief",normal if normal is Texture2D else (load("res://ziegel_normal.png") if ResourceLoader.exists("res://ziegel_normal.png") else null))
 			finishes[signature]=m
 		node.material_override=finishes[signature]
 

@@ -43,7 +43,7 @@ func run():
 					assert(part.visible)
 					assert(not model.get_node("OverviewMesh").visible)
 			model.free()
-	assert(total==113)
+	assert(total==115)
 	var pack=preload("res://werkstatt.gd")
 	var mat=ShaderMaterial.new()
 	mat.shader=preload("res://craft.gdshader")

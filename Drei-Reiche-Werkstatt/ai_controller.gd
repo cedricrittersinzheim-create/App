@@ -35,7 +35,9 @@ func setup(player,level:String):
 	ai.setup(c,human.seed_value,human.size)
 	# Symmetric starter terrain at world generation, before either player acts.
 	# Both owners see the same resulting map, but exploration is private.
-	var anchor:Vector2i=human.start+Vector2i(-13,-12)
+	var offset_scale:int=1 if human.size<=64 else (2 if human.size<=128 else 3)
+	var raw_anchor:Vector2i=human.start+Vector2i(-14*offset_scale,-13*offset_scale)
+	var anchor:Vector2i=Vector2i(clampi(raw_anchor.x,10,human.size-11),clampi(raw_anchor.y,10,human.size-11))
 	prepare_starter(human,anchor)
 	human.enemy_posts.clear()
 	ai.tiles=human.tiles.duplicate(true)
@@ -114,6 +116,8 @@ func plan():
 	secure_frontier()
 	if ai.buildings.size()>=int(settings.max_buildings) or construction_sites()>=int(settings.max_sites):return
 	var priorities:Array=[]
+	var labor_cap:int=int(ai.industry.labor_capacity)+int(preload("res://realms.gd").state(ai).people)
+	if ai.professions.size()>=labor_cap-2 and count_type("house")<6:priorities.append("house")
 	if int(ai.stock.get("wood",0))<6 and count_type("wood")<2:priorities.append("wood")
 	if ai.culture!="river" and int(ai.stock.get("boards",0))<8 and count_type("sawmill")<2:priorities.append("sawmill")
 	if ai.culture=="river" and int(ai.stock.get("clay",0))<8 and count_type("clay")<2:priorities.append("clay")
@@ -140,15 +144,26 @@ func protected_stone(cell:Vector2i)->bool:
 
 func try_build(type:String)->bool:
 	var target:Vector2i=ai.start
+	var exp_r:int=int(settings.get("expand_radius",22))
 	if ai.mine_ore(type)!="":
-		for p in Hex.range_cells(ai.start,11):
-			if ai.tiles.has(p) and ai.tiles[p].known and ai.tiles[p].ore==ai.mine_ore(type):target=p;break
+		for p in Hex.range_cells(ai.start,exp_r):
+			if ai.tiles.has(p) and ai.tiles[p].known and ai.tiles[p].ore==ai.mine_ore(type) and int(ai.tiles[p].reserve)>0:target=p;break
 	elif type=="geo":target=ai.start+Vector2i(-2,-4)
 	elif type in ["fish","clay","irrigation"]:target=ai.start+Vector2i(4,2)
 	elif type=="quarry":target=ai.start+Vector2i(5,0)
 	elif type=="wood":target=ai.start+Vector2i(-4,0)
-	elif type in ["tower","fortress"]:target=ai.start+Vector2i(6,4)
-	var candidates:=Hex.range_cells(ai.start,10)
+	elif type in ["tower","fortress"]:
+		var dir:Vector2i=(human.start-ai.start) if human!=null else Vector2i(6,4)
+		var step:Vector2i=Vector2i(clampi(dir.x,-8,8),clampi(dir.y,-8,8))
+		target=ai.start+step
+	var cand_map:Dictionary={}
+	for p in Hex.range_cells(ai.start,10):cand_map[p]=true
+	for b in ai.buildings.values():
+		if b.done and ai.military.garrisons.has(b.type) and not b.get("captured",false):
+			var gr:int=mini(int(ai.military.garrisons[b.type].radius),exp_r)
+			for p in Hex.range_cells(b.p,gr):
+				if Hex.distance(p,ai.start)<=exp_r:cand_map[p]=true
+	var candidates:Array=cand_map.keys()
 	candidates.sort_custom(func(a,b):return Hex.distance(a,target)<Hex.distance(b,target))
 	var ore:String=ai.mine_ore(type)
 	for p in candidates:
@@ -204,7 +219,7 @@ func secure_frontier():
 const Combat=preload("res://combat.gd")
 
 func power(s,post:Dictionary={})->float:
-	var power_value:float=s.military.culture_power[s.culture]
+	var power_value:float=float(s.military.culture_power[s.culture])*s.ranged_bonus()
 	if post.get("fortified",false):power_value*=float(s.military.palisade_power)
 	return power_value
 
@@ -425,10 +440,14 @@ func set_island_planner():
 	island_planner.settings=config.difficulties.normal
 	island_planner.ai=island
 func island_tick(dt):
-	island.tick(dt)
-	if island.simulation_ticks%90==0:
-		island_planner.balance_production()
-		island_planner.plan()
-	if human.simulation_ticks<island_until and island.simulation_ticks%300==0 and island.stock.get("boards",0)>8 and human.has_storage(1,"boards"):
-		island.stock.boards-=1
-		human.stock.boards+=1
+	if human.simulation_ticks%10==0:
+		island.tick(dt*10.0)
+		if island.simulation_ticks%90==0:
+			island_planner.balance_production()
+			island_planner.plan()
+	var timber:String=human.industry.timber[human.culture]
+	if human.simulation_ticks<island_until and human.simulation_ticks%300==0 and human.has_storage(1,timber):
+		var src:String=island.industry.timber[island.culture]
+		if int(island.stock.get(src,0))>8:
+			island.stock[src]=int(island.stock[src])-1
+			human.stock[timber]=int(human.stock.get(timber,0))+1
