@@ -83,42 +83,73 @@ static func regenerate_resources(s,r:Dictionary={})->Dictionary:
 	var stone_candidates:Array=[]
 	var ore_candidates:Array=[]
 
-	for p in s.tiles:
-		var t:Dictionary=s.tiles[p]
+	var tiles:Dictionary=s.tiles
+	var occupied:Dictionary=s.occupied
+	var flags:Dictionary=s.flags
+	var road_cells:Dictionary=s.road_cells
+	var saplings:Dictionary=s.saplings
+	var stone_reserves:Dictionary=s.stone_reserves
+	var start_p:Vector2i=s.start
+	var other=s.rival()
+	var has_other:bool=other!=null
+	var other_start:Vector2i=other.start if has_other else Vector2i(-9999,-9999)
+	var other_occ:Dictionary=other.occupied if has_other else {}
+	var other_flags:Dictionary=other.flags if has_other else {}
+	var other_roads:Dictionary=other.road_cells if has_other else {}
+	var other_saplings:Dictionary=other.saplings if has_other else {}
+
+	for p in tiles:
+		var t:Dictionary=tiles[p]
 		if t.water:continue
-		total_trees+=int(t.trees)
-		if t.ore!="":
-			if int(t.reserve)>0:ore_counts[t.ore]=int(ore_counts.get(t.ore,0))+1
-			if int(t.reserve)<=LOW_ORE_THRESHOLD:low_ores.append(p)
-		elif t.rock:
-			var sr:=int(s.stone_reserves.get(p,0))
+		var tr:int=int(t.trees)
+		total_trees+=tr
+		var ore_name:String=t.ore
+		if ore_name!="":
+			var res_amt:int=int(t.reserve)
+			if res_amt>0:ore_counts[ore_name]=int(ore_counts.get(ore_name,0))+1
+			if res_amt<=LOW_ORE_THRESHOLD:low_ores.append(p)
+			continue
+		var is_rock:bool=t.rock
+		if is_rock:
+			var sr:=int(stone_reserves.get(p,0))
 			total_stone+=sr
 			if sr>=2:quarry_rocks+=1
-		if _tile_free(s,p):
-			if not t.rock and t.ore=="" and int(t.trees)<3:
-				var near_tree:=false
-				if int(t.trees)>0:near_tree=true
-				else:
-					for d in Hex.DIRS:
-						var q:Vector2i=p+d
-						if s.tiles.has(q) and int(s.tiles[q].trees)>0:
-							near_tree=true
-							break
-				if near_tree:adjacent_forest.append(p)
-				else:open_land.append(p)
-			if t.ore=="" and int(t.trees)==0:
-				if not t.rock:stone_candidates.append(p)
-				if float(t.height)>=0.35 or t.rock:ore_candidates.append(p)
+		if occupied.has(p) or flags.has(p) or road_cells.has(p) or saplings.has(p):continue
+		if has_other and (other_occ.has(p) or other_flags.has(p) or other_roads.has(p) or other_saplings.has(p)):continue
+		var dx:int=int(p.x)-start_p.x;var dy:int=int(p.y)-start_p.y
+		if (absi(dx)+absi(dx+dy)+absi(dy))/2<4:continue
+		if has_other:
+			var odx:int=int(p.x)-other_start.x;var ody:int=int(p.y)-other_start.y
+			if (absi(odx)+absi(odx+ody)+absi(ody))/2<4:continue
+		if not is_rock and tr<3:
+			if tr>0:
+				adjacent_forest.append(p)
+			else:
+				open_land.append(p)
+		if tr==0:
+			if not is_rock:stone_candidates.append(p)
+			if float(t.height)>=0.35 or is_rock:ore_candidates.append(p)
 
-	# 1. Natural forest regrowth
-	var min_trees:=maxi(40,int(float(s.tiles.size())*MIN_TREES_RATIO))
+	# 1. Natural forest regrowth (prefer tiles adjacent to existing trees without scanning every open tile)
+	var min_trees:=maxi(40,int(float(tiles.size())*MIN_TREES_RATIO))
 	var tree_budget:=12 if total_trees<min_trees else 6
+	if adjacent_forest.size()<tree_budget and not open_land.is_empty():
+		var probes:=mini(open_land.size(),96)
+		for _k in range(probes):
+			var p:Vector2i=open_land[rng.randi_range(0,open_land.size()-1)]
+			for d in Hex.DIRS:
+				var q:Vector2i=p+d
+				if tiles.has(q) and int(tiles[q].trees)>0:
+					if not adjacent_forest.has(p):adjacent_forest.append(p)
+					break
+			if adjacent_forest.size()>=tree_budget*2:break
 	var tree_pool:Array=adjacent_forest if not adjacent_forest.is_empty() else open_land
 	for _i in range(mini(tree_budget,tree_pool.size())):
 		var idx:=rng.randi_range(0,tree_pool.size()-1)
 		var p:Vector2i=tree_pool[idx]
-		tree_pool.remove_at(idx)
-		s.tiles[p].trees=mini(4,int(s.tiles[p].trees)+1)
+		tree_pool[idx]=tree_pool[tree_pool.size()-1]
+		tree_pool.pop_back()
+		tiles[p].trees=mini(4,int(tiles[p].trees)+1)
 		s.touch_resource(p)
 		summary.trees+=1
 
@@ -128,8 +159,9 @@ static func regenerate_resources(s,r:Dictionary={})->Dictionary:
 	for _i in range(mini(3,low_ores.size())):
 		var idx:=rng.randi_range(0,low_ores.size()-1)
 		var p:Vector2i=low_ores[idx]
-		low_ores.remove_at(idx)
-		s.tiles[p].reserve=mini(full_ore,int(s.tiles[p].reserve)+ore_boost)
+		low_ores[idx]=low_ores[low_ores.size()-1]
+		low_ores.pop_back()
+		tiles[p].reserve=mini(full_ore,int(tiles[p].reserve)+ore_boost)
 		s.touch_resource(p)
 		summary.ores+=1
 
@@ -139,12 +171,13 @@ static func regenerate_resources(s,r:Dictionary={})->Dictionary:
 		if pool.is_empty():break
 		var idx:=rng.randi_range(0,pool.size()-1)
 		var p:Vector2i=pool[idx]
-		pool.remove_at(idx)
-		s.tiles[p].ore=ot
-		s.tiles[p].rock=true
-		s.tiles[p].trees=0
-		s.tiles[p].reserve=full_ore
-		s.stone_reserves.erase(p)
+		pool[idx]=pool[pool.size()-1]
+		pool.pop_back()
+		tiles[p].ore=ot
+		tiles[p].rock=true
+		tiles[p].trees=0
+		tiles[p].reserve=full_ore
+		stone_reserves.erase(p)
 		s.touch_resource(p)
 		summary.ores+=1
 
@@ -152,14 +185,18 @@ static func regenerate_resources(s,r:Dictionary={})->Dictionary:
 	var min_stone:=maxi(80,int(s.size)*2)
 	if (total_stone<min_stone or quarry_rocks<8) and not stone_candidates.is_empty():
 		var cap:=int(s.construction.quarry.capacity)
-		for _i in range(mini(4,stone_candidates.size())):
+		var added_s:=0
+		while added_s<4 and not stone_candidates.is_empty():
 			var idx:=rng.randi_range(0,stone_candidates.size()-1)
 			var p:Vector2i=stone_candidates[idx]
-			stone_candidates.remove_at(idx)
-			s.tiles[p].rock=true
-			s.stone_reserves[p]=cap
+			stone_candidates[idx]=stone_candidates[stone_candidates.size()-1]
+			stone_candidates.pop_back()
+			if tiles[p].ore!="":continue
+			tiles[p].rock=true
+			stone_reserves[p]=cap
 			s.touch_resource(p)
 			summary.stone+=1
+			added_s+=1
 
 	if summary.trees>0 or summary.ores>0 or summary.stone>0:
 		s.decor_epoch+=1
@@ -232,7 +269,8 @@ static func trigger_event(s,r:Dictionary={})->Dictionary:
 		"raid":
 			var other=s.rival()
 			if other!=null:
-				_add_stock(other,"boards",3)
+				var other_timber:String=String(s.industry.timber.get(other.culture,"boards"))
+				_add_stock(other,other_timber,3)
 				_add_stock(other,"stone",3)
 			msg="Endlosspiel · Grenzspannung: Späher melden Bewegungen beim Gegner."
 	var entry:={"tick":int(s.simulation_ticks),"id":ev_id,"text":msg}
