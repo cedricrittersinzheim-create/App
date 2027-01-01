@@ -882,18 +882,24 @@ func tick(dt:float):
 		if ore!="" and tiles[b.p].reserve<=0:continue
 		var ready:=true
 		var inputs: Dictionary=d.input.duplicate()
+		var using_food_credit:=false
+		var consumed_food_item:=""
 		if inputs.has("food"):
 			inputs.erase("food")
-			var food: String="fish"
-			var chosen_food:=false
-			for source in [b.stock,b.requested,stock]:
-				for item in industry.food_preference:
-					if int(source.get(item,0))>0:
-						food=item
-						chosen_food=true
-						break
-				if chosen_food:break
-			inputs[food]=1
+			if int(b.get("food_credit",0))>0:
+				using_food_credit=true
+			else:
+				var food: String="fish"
+				var chosen_food:=false
+				for source in [b.stock,b.requested,stock]:
+					for item in industry.food_preference:
+						if int(source.get(item,0))>0:
+							food=item
+							chosen_food=true
+							break
+					if chosen_food:break
+				inputs[food]=1
+				consumed_food_item=food
 		for res in inputs:
 			order(b,res,int(inputs[res]))
 			if int(b.stock.get(res,0))<int(inputs[res]): ready=false
@@ -914,8 +920,10 @@ func tick(dt:float):
 			b.erase("saw_entry")
 		b.working=true
 		var rate:=1.
-		if Realms.state(self).blessing>simulation_ticks:
-			rate=1.5 if (culture=="river" and b.type in ["farm","well","clay"]) or (culture=="highland" and b.type in ["smith","armory","smelter"]) or (culture=="alpine" and b.type in ["mill","bakery","sawmill"]) else 1.2
+		var realm_state:=Realms.state(self)
+		if realm_state.blessing>simulation_ticks:
+			var is_spec:bool=(culture=="river" and b.type in ["farm","well","clay"]) or (culture=="highland" and b.type in ["smith","armory","smelter"]) or (culture=="alpine" and b.type in ["mill","bakery","sawmill"])
+			rate=float(realm_state.get("blessing_specialty",1.5)) if is_spec else float(realm_state.get("blessing_power",1.2))
 		b.progress+=dt*float(d.productivity)*rate/100.0
 		if b.progress>=d.cycle:
 			b.progress=0
@@ -925,6 +933,11 @@ func tick(dt:float):
 			for res in inputs:
 				b.stock[res]-=int(inputs[res])
 				ledger(b,"input",res,int(inputs[res]))
+			if using_food_credit:
+				b.food_credit=maxi(0,int(b.get("food_credit",0))-1)
+			elif consumed_food_item!="":
+				var fv:int=int(industry.get("food_value",{}).get(consumed_food_item,1))
+				if fv>1:b.food_credit=int(b.get("food_credit",0))+(fv-1)
 			if b.type=="wood": tiles[tree].trees-=1; touch_resource(tree); revision+=1
 			if b.type=="quarry":
 				stone_reserves[rock]-=int(d.output.get("stone",1))
@@ -1846,3 +1859,9 @@ func player_chop_tree(cell: Vector2i) -> Dictionary:
 		return {"ok": true, "parcel": parcel}
 	stock.wood = int(stock.get("wood", 0)) + 1
 	return {"ok": true, "parcel": {}}
+
+func ranged_bonus()->float:
+	for b in buildings.values():
+		if b.done and not b.has("fire") and not b.get("paused",false) and b.type in ["crossbow","bowmaker"]:
+			return 1.08
+	return 1.0
