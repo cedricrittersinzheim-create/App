@@ -84,8 +84,9 @@ func run():
 	assert(s.shipment(c,a,"grain",5,1)==5)
 	for i in range(2500):
 		s.tick(.1);invariant()
-		if s.receipts.size()==14:break
-	assert(s.receipts.size()==14)
+		var expected_receipts:int=(cap-1)+2+5
+		if s.receipts.size()==expected_receipts:break
+	assert(s.receipts.size()==(cap-1)+2+5)
 	assert(s.buildings[id].stock.stone==cap-1 and s.buildings[id].stock.boards==2 and s.stock.grain==13)
 	assert(s.flags[a].is_empty() and s.flags[b].is_empty() and s.flags[c].is_empty())
 	print("PASS resume full-flag bottleneck; 14/14 unique final receipts, bidirectional, no overflow")
