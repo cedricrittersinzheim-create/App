@@ -1,0 +1,29 @@
+test_entrance  ENTRANCE_PASS road split, exclusive entrance and existing terminal
+test_direct_build  CLICK_PASS flag (23, 28)
+test_integration  M2_INTEGRATION_PASS: player input building + road + split; paved mesh; two animated carriers; rain/wind on paved material; weather + economy restored
+test_m10  M10_PASS lobby, gallery, preview, route, deployment, save and arrival
+test_m10_flags  M10_FLAGS_PASS disconnected, linked, full, HQ route
+test_delivery  DELIVERY_PASS 835
+test_m8_site  M8_SITE_PASS actual rotating 4 phases x 3 cultures=12 physical stock visible
+test_m8_cache  M8_CACHE_PASS ten status rebuilds=1 ms; actual tree removed using decor-only update=9 ms; full ground only for fog. Models preserved.
+test_m8_character_audio  M8_MODEL_EXPORT_PASS 73 visible meshes, 15 shared geometry sources
+test_marches  MARCH_PASS walking actor, save, arrival, capacities 2/4/8
+test_hq_walk  STAFF_PASS walking, arrival, reload and returned hammers
+test_m7_jobs  M7_JOB_LOGIC_PASS
+test_m5  M5_MILITARY_PASS
+test_m6_conflict  PASS two real built towers and two actual supplied soldiers, rank coin, cross-owner march, capture and deterministic mid-march replay
+test_m10_military  M10_MILITARY_PASS attack with reserve, duplicate refused, capture
+test_m20  M20_PASS
+test_card  CARD_PASS KASERNE   ·   Ausbildung
+test_ai_visual  M6_VISUAL_PASS visible HQ, actual construction, road, borders, carrier cargo; fog hides all opponent geometry
+test_combat_balance  CAPTURE_PASS damage, timing, saved HP, radius, HQ immunity
+test_demolition  CLEAN_PASS tower
+test_rescue  RESCUE_PASS 120s, active button, exclusive flag, wood, no coins, missing blueprint
+test_veteran  VETERAN_PASS rank, HP, ID across removal and redeployment
+card_render  CARD_PASS KASERNE   ·   Ausbildung
+defense_render  DEFENSE_PASS one highlander vs four, three survive
+rescue_render  RESCUE_PASS 120s, active button, exclusive flag, wood, no coins, missing blueprint
+realms_render  VIEWS_PASS 110 cards, 3 headquarters, 9 characters
+saw_render  SAW_PASS ["enter", "sawing", "boards"]
+handbook  HANDBUCH_PASS 41242
+zuordnung  MAPPING_PASS 113 buildings, 90 figures

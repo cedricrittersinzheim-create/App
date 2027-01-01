@@ -1,0 +1,64 @@
+{
+  "starting_veterans": 4,
+  "health": 100,
+  "fire_seconds": 120,
+  "rescue": {
+    "small": {"wood": 1},
+    "medium": {"wood": 1, "stone": 1},
+    "large": {"wood": 2, "stone": 2},
+    "mine": {"wood": 2, "stone": 2}
+  },
+  "damage": 32,
+  "hq_radius": 10,
+  "garrisons": {
+    "guardhut": {
+      "capacity": 2,
+      "radius": 5.5
+    },
+    "tower": {
+      "capacity": 4,
+      "radius": 8
+    },
+    "fortress": {
+      "capacity": 8,
+      "radius": 12
+    },
+    "scouttower": {
+      "capacity": 1,
+      "radius": 0
+    }
+  },
+  "enemy_posts": [
+    {
+      "offset": [
+        -15,
+        0
+      ],
+      "strength": 1,
+      "radius": 5.5
+    },
+    {
+      "offset": [
+        -18,
+        9
+      ],
+      "strength": 2,
+      "radius": 7
+    }
+  ],
+  "march_speed": 1.45,
+  "duel_seconds": 1.1,
+  "max_rank": 2,
+  "promotion_cost": 1,
+  "culture_power": {
+    "alpine": 1.0,
+    "highland": 1.1,
+    "river": 1.0
+  },
+  "defender_power": 1.0,
+  "capture_points": 2,
+  "win_points": 6,
+  "deadline_ticks": 27000,
+  "post_points": 1,
+  "palisade_power": 1.35
+}

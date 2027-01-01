@@ -1,0 +1,6 @@
+.godot/
+tmp/
+*.save
+.DS_Store
+asset_source/assets_m8/
+asset_source/building_manifest.json

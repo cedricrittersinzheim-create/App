@@ -1,0 +1,300 @@
+M8 final Linux Godot 4.8.stable.official — 28.12.2026
+All actual native tests run in isolated XDG paths. Trackpad namespace assertion initially referenced old M7; corrected expected new M8 name/Save58, all original input checks retained. Audio fixture changed to actual integrated controller, not duplicate listener; playback references explicitly released during shutdown. Retests below replace previous failed/cleanup-only results. No headless FPS claims.
+
+===== test.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: terrain+mineral identical for all cultures at 128x128
+PASS: manual road delivery, sawmill construction and output { "boards": 60, "stone": 49, "wood": 0, "clay": 0, "brick": 10, "grain": 8, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 5, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 5, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 12, "saw": 4, "spade": 5, "tongs": 5 }
+PASS: farm, woodcutter, geologist { "boards": 84, "stone": 43, "wood": 0, "clay": 0, "brick": 10, "grain": 156, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 4, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 11, "saw": 4, "spade": 5, "tongs": 5 }
+MINE RESULT { "boards": 76, "stone": 35, "wood": 0, "clay": 0, "brick": 10, "grain": 563, "water": 8, "fish": 0, "tools": 15, "soldier": 4, "iron": 13, "coal": 17, "bars": 0, "axe": 4, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 9, "saw": 4, "spade": 5, "tongs": 5 }{ "id": 6, "type": "coal", "p": (18, 23), "rot": 0, "size": (1, 1), "flag": (18, 24), "done": true, "stock": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "requested": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "progress": 0, "occupied": false, "pending": {  }, "phase": 4, "phase_paid": false, "build_spent": { "stone": 4, "boards": 4 }, "builder": 0, &"waiting": { "fish": 1 }, &"graded_cells": 0, &"profession_tool": true, &"bound_tool": "pickaxe" }{ "id": 7, "type": "iron", "p": (20, 23), "rot": 2, "size": (1, 1), "flag": (19, 23), "done": true, "stock": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "requested": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "progress": 0, "occupied": false, "pending": {  }, "phase": 4, "phase_paid": false, "build_spent": { "stone": 4, "boards": 4 }, "builder": 0, &"waiting": { "fish": 1 }, &"graded_cells": 0, &"profession_tool": true, &"bound_tool": "pickaxe" }
+PASS: discovered ore, mine output and smelting { "boards": 72, "stone": 31, "wood": 0, "clay": 0, "brick": 10, "grain": 966, "water": 8, "fish": 0, "tools": 15, "soldier": 4, "iron": 0, "coal": 10, "bars": 12, "axe": 4, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 9, "saw": 4, "spade": 5, "tongs": 4 }
+PASS: disconnected building never completes
+PASS: river brickworks { "boards": 44, "stone": 49, "wood": 0, "clay": 19, "brick": 40, "grain": 8, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 5, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 5, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 4, "pickaxe": 12, "saw": 5, "spade": 5, "tongs": 5 }
+PASS: highland sheep wool { "boards": 38, "stone": 48, "wood": 10, "clay": 0, "brick": 10, "grain": 8, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 5, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 4, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 12, "saw": 5, "spade": 5, "tongs": 5, "sheep": 140, "wool": 23 }
+PASS: actual alpine mill + bakery + sawmill, pretzels delivered 20
+SIM_1000_TICKS_5_BUILDINGS_MS 622
+NATIVE_SIMULATION_PASS
+
+===== test_ai_visual.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M6_BATTLE_VISUAL_PASS cross-owner marching, duel, fog and removal
+M6_VISUAL_PASS visible HQ, actual construction, road, borders, carrier cargo; fog hides all opponent geometry
+
+===== test_build_overlay.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS overlay legal exact class and all visible witnesses: 204
+PASS road preview genuine next edge and real dirt-carrier speed: Weg: 1 Kanten · 0.6 s Laufzeit (Träger)
+PASS mode/rotation/revision refresh and hidden on inspect
+PASS alpine rotation 2, 246 markers; refresh+verify 71 ms
+PASS highland rotation 2, 246 markers; refresh+verify 70 ms
+PASS river rotation 2, 246 markers; refresh+verify 73 ms
+PASS build_overlay
+
+===== test_detail05.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+DETAIL05_PASS: all four native imported buildings, animated rotor, rebuild phase preservation and effects toggle
+
+===== test_gameplay03.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: alpine traffic=40 paved=true one without animal, team cap=2
+PASS: highland traffic=56 paved=false one without animal, team cap=2
+PASS: river traffic=36 paved=true one without animal, team cap=3
+PASS animal, upgrade and unit identities preserved at split
+PASS downstream split reroutes single units still traveling upstream
+PASS split reverse=false carrier position + exact 2000-tick save/reload
+PASS split reverse=true carrier position + exact 2000-tick save/reload
+PASS physical one-unit soldier garrison and territory
+GAMEPLAY03_M2_PASS
+
+===== test_hud_m8.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS M8 HUD actual viewport compact left/build, stock and detail rects: [P: (10.0, 10.0), S: (278.0, 344.0)] [P: (300.0, 10.0), S: (845.0, 81.0)] [P: (10.0, 678.0), S: (278.0, 212.0)]
+PASS M8 class-filtered actual build catalogue, selected detail live state, preserved native Zoom button
+PASS M8 SFX toggle/volume signal, state persistence and menu/settings bounds
+M8_HUD_PASS
+
+===== test_integration.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M2_INTEGRATION_PASS: player input building + road + split; paved mesh; two animated carriers; rain/wind on paved material; weather + economy restored
+
+===== test_job_visual.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M7_JOB_VISUAL_PASS three roles, real path interpolation, tool swings, exact return cargo, fog and removal; fixture state unchanged
+
+===== test_m1.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS 30 shared seeds × 3 cultures 64x64
+PASS 30 shared seeds × 3 cultures 128x128
+GENERATION_180_MAPS_MS 6517
+GENERATION_256_MS 262
+PASS shared corner lattice and equal six-neighbor distances
+PASS 500 deterministic placement cases: { "flag": 100, "small": 100, "medium": 100, "large": 100, "mine": 100 }
+PASS six rotations, unique footprints, valid entrance, class slope, water, ore discovery and bounds
+MESH64_REBUILD_MS 470
+PICK_RESULT 720/720 viewport [P: (0.0, 0.0), S: (1440.0, 900.0)]
+PASS actual camera projected center picking 720/720
+PASS six triangle interiors via ray
+MESH128_SETUP_AND_SCENE_MS 2294
+SIM_1000_TICKS_HQ_ONLY_MS 1
+MESH256_SETUP_AND_SCENE_MS 9491
+M1_HEX_PASS
+
+===== test_m2.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS full flag 8/8; actual reservation and waiting carrier, admission refused; wrong destination rejected
+PASS resume full-flag bottleneck; 14/14 unique final receipts, bidirectional, no overflow
+PASS weighted A* picks longer faster animal route, cache hit, upgrade + split invalidation
+BENCH 1000 sections, 999 real units, route admissions ms=711 200 ticks ms=741 receipts=28 cache hits=11368 searches=999
+PASS actual visual state: last animal, two individual loads, queued flag stacks
+M2_LOGISTICS_PASS
+
+===== test_m3.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS exact budget split 113 catalogue entries
+PASS disconnected / no tools / missing foundation inventory prevent advancement
+PASS real inventory, exact phase consumption and reusable tool return; mid-build reload identical 100 ticks
+PASS finite wood: one tree yields precisely two delivered wood; stops depleted
+PASS finite stone output 4, exhausted rock cleared
+PASS delayed forester sapling maturity and real tree growth
+M3_CONSTRUCTION_PASS
+
+===== test_m4.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS farm cannot produce without delivered hoe, actual matching tool bound
+PASS food chain farm-mill-bakery, pig-butcher, well-brewery; actual recipe ledger
+PASS sequential geology, four finite ores exactly 4 each, no mining without real food
+PASS metal chain smelter, matching toolmaker, weapons/shields, gold coins
+PASS full final store blocks real carrier; resumes; 500 ticks after reload equal
+M4_INDUSTRY_PASS
+
+===== test_m5.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS no garrison without actual recruit; weapon shield beer consumed and soldier delivered
+PASS player-selectable march, actual path, duel, failed attack, midfight reload 200 identical ticks
+PASS physically supplied coin promotion, successful capture, hostile territory changes to own
+PASS physical armory/brewery -> barracks -> occupied guardhut, zero starting finished goods or troops
+M5_MILITARY_PASS
+
+===== test_m6.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS three difficulty reaction frequencies at 45s [2, 4, 11] with ordinary starting stocks
+AI_PROGRESS 0 buildings=1
+AI_PROGRESS 4000 buildings=12
+AI_PROGRESS 8000 buildings=16
+AI_PROGRESS 12000 buildings=20
+PASS autonomous AI constructed and produced full economy -> actual recruit, buildings=22 receipts=570 shared exhausted/changed cells=13 time_ms=13091
+PASS two-owner save/load 500 deterministic subsequent ticks
+PASS actual main-scene save/load AI visual entrypoint
+M6_AI_PASS
+
+===== test_m6_conflict.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS two real built towers and two actual supplied soldiers, rank coin, cross-owner march, capture and deterministic mid-march replay
+
+===== test_m6_roads.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS arbitrary 8-edge clicked road stays one carrier by default; Shift adds midpoint and 2 carriers
+
+===== test_m7_cultures.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS culture alpine unique produced ["pretzel", "beer"] ledgers [4, 5, 6]
+PASS culture highland unique produced ["kilt", "whisky"] ledgers [4, 5, 6, 7]
+PASS culture river unique produced ["brick", "cheese"] ledgers [4, 5, 6, 7]
+M7_CULTURE_PASS
+
+===== test_m7_entry.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual main scene: menu UI starts hard skirmish, original campaign portrait, normal two-click sawmill road, actual objective, save/load
+M7_ENTRY_PASS
+
+===== test_m7_jobs.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS wood actual outbound/work/return; tree removed at work completion; 2 cargo held by worker, no output before returned; physical road delivery, save and 400 identical ticks
+PASS real eligible queue earlier/later priority, FIFO default restored
+PASS actual quarry removal/cargo and actual forester walk/plant/return; no output while away
+M7_JOB_LOGIC_PASS
+
+===== test_m7_road.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS arbitrary two-click start/end real obstacle detour preview, one carrier default, Shift subdivides
+
+===== test_m8_assets.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_ASSETS_PASS active=98 unique_sha=98 actual_nodes_total=1165 tris_total=258612 max_nodes=30 max_tris=29144
+
+===== test_m8_budget.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_BUDGET_CPU: 1000 actor instances in 1454 ms; 200 native asset instances in 72 ms; 10 synthetic visibility-capped animation passes 295 ms, 10000 actor updates. Headless CPU only; not 1000-settler rendered FPS or active economy.
+
+===== test_m8_cache.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_CACHE_PASS ten status rebuilds=0 ms; actual tree removed using decor-only update=3 ms; full ground only for fog. Models preserved.
+
+===== test_m8_character_audio.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_WORKER_1000_FAR_SETUP_MS 1010 (headless; not GPU FPS)
+M8_LOD_PASS 1000 workers far, dynamic high/low meshes, articulated gait and cargo
+M8_SFX_PASS ten original valid wave streams, real progress/phase gating, fog/distance, pause, volume/mute, weather and reset
+M8_MODEL_EXPORT_PASS 507 visible meshes, 36 shared geometry sources
+
+===== test_m8_nature.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_NATURE_PASS daylight energy=1.39481039282938 night=0 dusk=1 rain/wetness/fog/effects, wetness persistence, shallow vertices=28 deep=102 unchanged simulation
+M8_BATCH_PASS independent culling chunks=3 all instances=400
+M8_TREE_ALIGNMENT_PASS six pine and six deciduous shape streams matching branches and crowns
+
+===== test_m8_site.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_SITE_PASS actual rotating 4 phases x 3 cultures=12 physical stock visible
+
+===== test_menu_m7.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS M7 menu panel fits real headless viewport: [P: (238.0, 158.0), S: (560.0, 583.0)]
+PASS M7 solo starts actual chosen culture, seed and map size
+PASS M7 skirmish starts actual hard AI with selected culture
+PASS M7 actual minimap hides unseen terrain, click maps to exact axial focus
+PASS M7 HUD priority changes actual simulation's boards priority
+PASS M7 settings change real local game properties
+PASS M7 mission from real connected sawmill + production ledger + final deliveries, starting stock insufficient
+PASS M7 campaign state and actual economy loaded together
+M7_MENU_PASS
+
+===== test_nature05.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NATURE DENSITY 1 batches=16 instances=428 triangles=196046
+NATURE DENSITY 0 batches=13 instances=214 triangles=51424
+NATURE DENSITY 2 batches=22 instances=783 triangles=219924
+NATURE05_PASS visual LOD, independent density, seed, wind/rain, unchanged game state
+
+===== test_trackpad.gd =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS magnify 1.25/.8 true zoom direction and cursor ground anchor <.002 world units
+PASS two-finger scroll, separate mouse wheel; duplicate same scroll ignored
+PASS plus/minus, keypad, text-entry protection and two actual UI buttons
+PASS 8–180 zoom bounds, camera reset and building rotation shortcut
+PASS new M8 save format and isolated user-data namespace
+M5_1_TRACKPAD_PASS
+
+===== native smoke =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NATIVE_SCENE_OK 4096 tiles
+NATIVE_SCENE_OK highland 16384 tiles
+NATIVE_SCENE_OK river 16384 tiles
+
+===== native stress scene =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_STRESS_SCENE: 1000 actor setup 522 ms, 200 models 13 ms. Synthetic; no gameplay/save mutation.
+
+===== actual scene export =====
+RC=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SNAPSHOT_SCENE_PASS alpine buildings=22 roads=21
+WEATHER_WORKERS_PASS alpine states=3 carriers=21
+SNAPSHOT_SCENE_PASS highland buildings=3 roads=2
+WEATHER_WORKERS_PASS highland states=3 carriers=2
+SNAPSHOT_SCENE_PASS river buildings=3 roads=2
+WEATHER_WORKERS_PASS river states=3 carriers=2
+LANDSCAPE_EXPORT_OK

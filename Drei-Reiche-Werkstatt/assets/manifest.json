@@ -1,0 +1,786 @@
+{
+  "version": "0.1",
+  "units": "meters",
+  "assets": [
+    {
+      "culture": "alpine",
+      "role": "hq",
+      "path": "assets/alpine/hq.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.89,
+        0,
+        -2.28
+      ],
+      "bounds_max": [
+        3.67,
+        5,
+        2.635
+      ],
+      "dimensions_xyz": [
+        6.56,
+        5,
+        4.915
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "wood",
+      "path": "assets/alpine/wood.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.619,
+        0.005,
+        -1.655
+      ],
+      "bounds_max": [
+        2.6,
+        3.4,
+        2.86
+      ],
+      "dimensions_xyz": [
+        5.219,
+        3.395,
+        4.515
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "stone",
+      "path": "assets/alpine/stone.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.63
+      ],
+      "bounds_max": [
+        2.71,
+        3.45,
+        2.37
+      ],
+      "dimensions_xyz": [
+        5.265,
+        3.45,
+        4.0
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "farm",
+      "path": "assets/alpine/farm.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.555
+      ],
+      "bounds_max": [
+        2.45,
+        3.35,
+        3.575
+      ],
+      "dimensions_xyz": [
+        5.005,
+        3.35,
+        5.13
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "mine",
+      "path": "assets/alpine/mine.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -2.121
+      ],
+      "bounds_max": [
+        2.76,
+        2.265,
+        3.95
+      ],
+      "dimensions_xyz": [
+        5.315,
+        2.265,
+        6.071
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "forge",
+      "path": "assets/alpine/forge.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0.005,
+        -2.03
+      ],
+      "bounds_max": [
+        3,
+        4.2,
+        2.81
+      ],
+      "dimensions_xyz": [
+        5.555,
+        4.195,
+        4.84
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "watchtower",
+      "path": "assets/alpine/watchtower.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -1.39,
+        0.045,
+        -1.33
+      ],
+      "bounds_max": [
+        1.47,
+        6.1,
+        1.33
+      ],
+      "dimensions_xyz": [
+        2.86,
+        6.055,
+        2.66
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "bakery",
+      "path": "assets/alpine/bakery.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.805
+      ],
+      "bounds_max": [
+        2.29,
+        4.2,
+        2.985
+      ],
+      "dimensions_xyz": [
+        4.845,
+        4.2,
+        4.79
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "brewery",
+      "path": "assets/alpine/brewery.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.805
+      ],
+      "bounds_max": [
+        2.515,
+        4.7,
+        2.336
+      ],
+      "dimensions_xyz": [
+        5.07,
+        4.7,
+        4.141
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "hq",
+      "path": "assets/highland/hq.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.89,
+        0,
+        -2.28
+      ],
+      "bounds_max": [
+        3.67,
+        5,
+        2.635
+      ],
+      "dimensions_xyz": [
+        6.56,
+        5,
+        4.915
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "wood",
+      "path": "assets/highland/wood.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.619,
+        0.005,
+        -1.655
+      ],
+      "bounds_max": [
+        2.6,
+        3.54,
+        2.86
+      ],
+      "dimensions_xyz": [
+        5.219,
+        3.535,
+        4.515
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "stone",
+      "path": "assets/highland/stone.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.63
+      ],
+      "bounds_max": [
+        2.71,
+        3.59,
+        2.37
+      ],
+      "dimensions_xyz": [
+        5.265,
+        3.59,
+        4.0
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "farm",
+      "path": "assets/highland/farm.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.555
+      ],
+      "bounds_max": [
+        2.45,
+        3.49,
+        3.575
+      ],
+      "dimensions_xyz": [
+        5.005,
+        3.49,
+        5.13
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "mine",
+      "path": "assets/highland/mine.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -2.121
+      ],
+      "bounds_max": [
+        2.76,
+        2.265,
+        3.95
+      ],
+      "dimensions_xyz": [
+        5.315,
+        2.265,
+        6.071
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "forge",
+      "path": "assets/highland/forge.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0.005,
+        -2.03
+      ],
+      "bounds_max": [
+        3,
+        4.2,
+        2.81
+      ],
+      "dimensions_xyz": [
+        5.555,
+        4.195,
+        4.84
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "watchtower",
+      "path": "assets/highland/watchtower.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -1.39,
+        0.045,
+        -1.33
+      ],
+      "bounds_max": [
+        1.47,
+        6.1,
+        1.33
+      ],
+      "dimensions_xyz": [
+        2.86,
+        6.055,
+        2.66
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "sheepfold",
+      "path": "assets/highland/sheepfold.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.48
+      ],
+      "bounds_max": [
+        3.595,
+        3.49,
+        3.945
+      ],
+      "dimensions_xyz": [
+        6.15,
+        3.49,
+        5.425
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "weaver",
+      "path": "assets/highland/weaver.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.805
+      ],
+      "bounds_max": [
+        2.29,
+        3.79,
+        2.055
+      ],
+      "dimensions_xyz": [
+        4.845,
+        3.79,
+        3.86
+      ]
+    },
+    {
+      "culture": "highland",
+      "role": "distillery",
+      "path": "assets/highland/distillery.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.805
+      ],
+      "bounds_max": [
+        2.515,
+        4.2,
+        2.68
+      ],
+      "dimensions_xyz": [
+        5.07,
+        4.2,
+        4.485
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "hq",
+      "path": "assets/river/hq.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.685,
+        0,
+        -2.21
+      ],
+      "bounds_max": [
+        3.67,
+        5,
+        2.635
+      ],
+      "dimensions_xyz": [
+        6.355,
+        5,
+        4.845
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "wood",
+      "path": "assets/river/wood.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.619,
+        0.005,
+        -1.585
+      ],
+      "bounds_max": [
+        2.6,
+        2.845,
+        2.86
+      ],
+      "dimensions_xyz": [
+        5.219,
+        2.84,
+        4.445
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "stone",
+      "path": "assets/river/stone.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.56
+      ],
+      "bounds_max": [
+        2.71,
+        2.895,
+        2.37
+      ],
+      "dimensions_xyz": [
+        5.265,
+        2.895,
+        3.93
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "farm",
+      "path": "assets/river/farm.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.485
+      ],
+      "bounds_max": [
+        2.45,
+        2.795,
+        3.575
+      ],
+      "dimensions_xyz": [
+        5.005,
+        2.795,
+        5.06
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "mine",
+      "path": "assets/river/mine.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -2.121
+      ],
+      "bounds_max": [
+        2.76,
+        2.265,
+        3.95
+      ],
+      "dimensions_xyz": [
+        5.315,
+        2.265,
+        6.071
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "forge",
+      "path": "assets/river/forge.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0.005,
+        -1.96
+      ],
+      "bounds_max": [
+        3,
+        4.2,
+        2.81
+      ],
+      "dimensions_xyz": [
+        5.555,
+        4.195,
+        4.77
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "watchtower",
+      "path": "assets/river/watchtower.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -1.2,
+        0.045,
+        -1.2
+      ],
+      "bounds_max": [
+        1.47,
+        6.1,
+        1.2
+      ],
+      "dimensions_xyz": [
+        2.67,
+        6.055,
+        2.4
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "clay",
+      "path": "assets/river/clay.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0.005,
+        -1.735
+      ],
+      "bounds_max": [
+        2.28,
+        4.2,
+        3.46
+      ],
+      "dimensions_xyz": [
+        4.835,
+        4.195,
+        5.195
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "irrigation",
+      "path": "assets/river/irrigation.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.41
+      ],
+      "bounds_max": [
+        3.275,
+        2.795,
+        3.12
+      ],
+      "dimensions_xyz": [
+        5.83,
+        2.795,
+        4.53
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "goat",
+      "path": "assets/river/goat.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        7,
+        8
+      ],
+      "bounds_min": [
+        -2.555,
+        0,
+        -1.41
+      ],
+      "bounds_max": [
+        3.595,
+        2.795,
+        3.945
+      ],
+      "dimensions_xyz": [
+        6.15,
+        2.795,
+        5.355
+      ]
+    },
+    {
+      "culture": "river",
+      "role": "cheese",
+      "path": "assets/river/cheese.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "footprint": [
+        6,
+        6
+      ],
+      "bounds_min": [
+        -2.555,
+        -0.005,
+        -1.735
+      ],
+      "bounds_max": [
+        2.085,
+        3.095,
+        2.53
+      ],
+      "dimensions_xyz": [
+        4.64,
+        3.1,
+        4.265
+      ]
+    }
+  ]
+}

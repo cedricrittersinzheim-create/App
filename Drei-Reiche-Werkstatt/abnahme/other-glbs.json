@@ -1,0 +1,375 @@
+{
+  "turmuhr.glb": {
+    "triangles": 540,
+    "max_png": 0,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/stone.glb": {
+    "triangles": 1857,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/forge.glb": {
+    "triangles": 1969,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/hq.glb": {
+    "triangles": 23602,
+    "max_png": 256,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/sawmill.glb": {
+    "triangles": 10559,
+    "max_png": 256,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/brewery.glb": {
+    "triangles": 2253,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/farm.glb": {
+    "triangles": 3041,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/mill.glb": {
+    "triangles": 29144,
+    "max_png": 256,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/mine.glb": {
+    "triangles": 2083,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/bakery.glb": {
+    "triangles": 16942,
+    "max_png": 256,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/wood.glb": {
+    "triangles": 2273,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/alpine/watchtower.glb": {
+    "triangles": 2929,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/stone.glb": {
+    "triangles": 2815,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/cheese.glb": {
+    "triangles": 3491,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/forge.glb": {
+    "triangles": 3379,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/hq.glb": {
+    "triangles": 5155,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/goat.glb": {
+    "triangles": 2803,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/clay.glb": {
+    "triangles": 3679,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/farm.glb": {
+    "triangles": 4231,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/irrigation.glb": {
+    "triangles": 2323,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/mine.glb": {
+    "triangles": 2083,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/wood.glb": {
+    "triangles": 3259,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/river/watchtower.glb": {
+    "triangles": 2671,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/stone.glb": {
+    "triangles": 2901,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/distillery.glb": {
+    "triangles": 4089,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/forge.glb": {
+    "triangles": 3517,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/hq.glb": {
+    "triangles": 5401,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/weaver.glb": {
+    "triangles": 3421,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/farm.glb": {
+    "triangles": 4325,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/mine.glb": {
+    "triangles": 2083,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/wood.glb": {
+    "triangles": 3317,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/watchtower.glb": {
+    "triangles": 2929,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  },
+  "assets/highland/sheepfold.glb": {
+    "triangles": 2861,
+    "max_png": 128,
+    "issues": [
+      "baseColorTexture",
+      "duplicate",
+      "metallicRoughnessTexture",
+      "no_explicit_LOD1",
+      "normalTexture",
+      "occlusionTexture"
+    ]
+  }
+}

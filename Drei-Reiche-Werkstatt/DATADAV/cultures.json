@@ -1,0 +1,5 @@
+{
+ "alpine":{"name":"Alpenbund","description":"Holzverarbeitung, Brezeln, Bier und Ochsen. Stark in Holzwirtschaft, langsamer im Steinabbau.","productivity":{"wood":115,"sawmill":120,"forester":110,"quarry":90,"bakery":110,"brewery":110},"dress":"Grün/Braun, Filzhut","military":1.0},
+ "highland":{"name":"Hochlandclans","description":"Stein und Bergbau, Wolle/Kilt, Whisky und starke Kämpfer. Unbefestigte Wege, langsamere Holzverarbeitung.","productivity":{"wood":95,"sawmill":90,"quarry":120,"coal":110,"iron":110,"gold":110,"sheep":115,"shepherd":115,"weaver":115,"distillery":110},"dress":"Blau/Violett, Kilt","military":1.1},
+ "river":{"name":"Flussreich","description":"Lehm/Ziegel, Milch/Käse und Bewässerung; leistungsfähige Logistik. Korn braucht Wasser, kein Sägewerk/Förster.","productivity":{"wood":95,"quarry":90,"clay":120,"brickworks":115,"well":120,"irrigation":120,"dairy":115,"cheese":115},"dress":"Türkis/Ocker, Kopftuch","military":1.0}
+}

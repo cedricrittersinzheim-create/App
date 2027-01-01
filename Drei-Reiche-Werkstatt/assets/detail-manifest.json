@@ -1,0 +1,105 @@
+{
+  "version": "0.2-detail",
+  "assets": [
+    {
+      "culture": "alpine",
+      "role": "hq",
+      "path": "assets/alpine/hq.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "front": "+Z",
+      "bounds_min_xyz": [
+        -2.879,
+        0.0,
+        -2.48
+      ],
+      "bounds_max_xyz": [
+        3.21,
+        5.23,
+        2.5
+      ],
+      "mesh_triangles": 23602,
+      "animated_node": null,
+      "dimensions_xyz": [
+        6.089,
+        5.23,
+        4.98
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "bakery",
+      "path": "assets/alpine/bakery.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "front": "+Z",
+      "bounds_min_xyz": [
+        -2.654,
+        0.0,
+        -2.265
+      ],
+      "bounds_max_xyz": [
+        2.332,
+        4.023,
+        2.36
+      ],
+      "mesh_triangles": 16942,
+      "animated_node": null,
+      "dimensions_xyz": [
+        4.986,
+        4.023,
+        4.625
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "mill",
+      "path": "assets/alpine/mill.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "front": "+Z",
+      "bounds_min_xyz": [
+        -2.058,
+        -0.105,
+        -1.763
+      ],
+      "bounds_max_xyz": [
+        2.058,
+        4.958,
+        2.16
+      ],
+      "mesh_triangles": 29144,
+      "animated_node": "MillSails",
+      "dimensions_xyz": [
+        4.116,
+        5.063,
+        3.923
+      ]
+    },
+    {
+      "culture": "alpine",
+      "role": "sawmill",
+      "path": "assets/alpine/sawmill.glb",
+      "pivot": "ground_center",
+      "up": "Y",
+      "front": "+Z",
+      "bounds_min_xyz": [
+        -2.904,
+        0.0,
+        -2.14
+      ],
+      "bounds_max_xyz": [
+        2.701,
+        3.307,
+        2.57
+      ],
+      "mesh_triangles": 10559,
+      "animated_node": null,
+      "dimensions_xyz": [
+        5.605,
+        3.307,
+        4.71
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+113 270358 256
+Counter({'metallicRoughnessTexture': 113, 'no_explicit_LOD1': 113, 'normalTexture': 113, 'occlusionTexture': 113, 'baseColorTexture': 107})
+Additional GLBs 33 Counter({'baseColorTexture': 33, 'metallicRoughnessTexture': 33, 'no_explicit_LOD1': 33, 'normalTexture': 33, 'occlusionTexture': 33, 'duplicate': 10})

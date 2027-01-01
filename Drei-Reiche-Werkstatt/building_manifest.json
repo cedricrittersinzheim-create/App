@@ -1,0 +1,7373 @@
+[
+  {
+    "path": "assets_m8/alpine/hq.glb",
+    "width": 6.088608980178833,
+    "depth": 4.980000019073486,
+    "height": 5.230000019073486,
+    "bounds_blender": [
+      [
+        -2.8786089420318604,
+        3.2100000381469727
+      ],
+      [
+        -2.5,
+        2.4800000190734863
+      ],
+      [
+        0.0,
+        5.230000019073486
+      ]
+    ],
+    "triangles": 23600,
+    "mesh_groups": 26,
+    "moving_nodes": [],
+    "role": "hq",
+    "culture": "alpine",
+    "source": "existing original Alpha detailed model",
+    "name": "Haupthaus",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/alpine/hq",
+    "target_m": [
+      1.68,
+      1.4431,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_hq.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "fedba8264d9255bbb6d924e3a2140210fd644480305a97840f617c2433179706"
+  },
+  {
+    "path": "assets_m8/alpine/wood.glb",
+    "width": 4.585,
+    "depth": 4.2897500228881835,
+    "height": 2.2502936646531695,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.13
+      ],
+      [
+        -2.045,
+        2.2447500228881836
+      ],
+      [
+        0,
+        2.2502936646531695
+      ]
+    ],
+    "triangles": 1754,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "wood",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Holzfäller",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/wood",
+    "target_m": [
+      0.84,
+      0.4123,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_wood.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "84789913dccf86c27df7ae7efba49e4d43aaabd941db1e1489d1e706ef6f228a"
+  },
+  {
+    "path": "assets_m8/alpine/forester.glb",
+    "width": 4.422,
+    "depth": 4.512,
+    "height": 2.7570294827899273,
+    "bounds_blender": [
+      [
+        -2.5220000000000002,
+        1.8999999999999997
+      ],
+      [
+        -2.045,
+        2.4669999999999996
+      ],
+      [
+        0,
+        2.7570294827899273
+      ]
+    ],
+    "triangles": 1474,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "forester",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Förster",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/forester",
+    "target_m": [
+      0.84,
+      0.5011,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_forester.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e6fc46097baae8828b193e2ecef4b72da69df2816e669b504efe336d1aa1754b"
+  },
+  {
+    "path": "assets_m8/alpine/sawmill.glb",
+    "width": 5.604666709899902,
+    "depth": 4.710000038146973,
+    "height": 3.307499885559082,
+    "bounds_blender": [
+      [
+        -2.903609037399292,
+        2.7010576725006104
+      ],
+      [
+        -2.569999933242798,
+        2.140000104904175
+      ],
+      [
+        0.0,
+        3.307499885559082
+      ]
+    ],
+    "triangles": 10557,
+    "mesh_groups": 19,
+    "moving_nodes": [],
+    "role": "sawmill",
+    "culture": "alpine",
+    "source": "existing original Alpha detailed model",
+    "name": "Sägewerk",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/sawmill",
+    "target_m": [
+      1.68,
+      0.5758,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_sawmill.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3055d3e00f6fc58022a6176a40ec8532a5a58ac95bc39e36e20a3e893ef3c761"
+  },
+  {
+    "path": "assets_m8/alpine/quarry.glb",
+    "width": 4.635,
+    "depth": 4.005500001907349,
+    "height": 2.18,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.18
+      ],
+      [
+        -2.045,
+        1.9605000019073486
+      ],
+      [
+        0,
+        2.18
+      ]
+    ],
+    "triangles": 380,
+    "mesh_groups": 5,
+    "moving_nodes": [],
+    "role": "quarry",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Steinbruch",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/quarry",
+    "target_m": [
+      0.84,
+      0.3951,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_quarry.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "c38fb6c4c29f8943fc45b119293261e14f3f7291945e5c2dd6a6da87c0bf008a"
+  },
+  {
+    "path": "assets_m8/alpine/fish.glb",
+    "width": 4.655,
+    "depth": 4.234999999999999,
+    "height": 2.4492109508665476,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.2
+      ],
+      [
+        -2.045,
+        2.19
+      ],
+      [
+        0,
+        2.4492109508665476
+      ]
+    ],
+    "triangles": 1564,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "fish",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Fischer",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/fish",
+    "target_m": [
+      0.84,
+      0.442,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_fish.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "7b5201869796e2ada57f82a78e3b2f92cd50ceee81679a5b87af39032b091422"
+  },
+  {
+    "path": "assets_m8/alpine/farm.glb",
+    "width": 4.843500000000001,
+    "depth": 4.697,
+    "height": 3.1943472658242955,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.2145
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        3.1943472658242955
+      ]
+    ],
+    "triangles": 2844,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "farm",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Bauernhof",
+    "size": [
+      2,
+      3
+    ],
+    "id": "building/alpine/farm",
+    "target_m": [
+      1.68,
+      1.108,
+      2.46
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        1.23
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.861
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.861
+      ]
+    },
+    "delivery": "alpine_farm.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "c9c4ea2643de97d675f09d44047cb9f85376abb24bff2f85c1520e7cad456c08"
+  },
+  {
+    "path": "assets_m8/alpine/well.glb",
+    "width": 4.17,
+    "depth": 3.2149134946181883,
+    "height": 2.63,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.7149999999999999
+      ],
+      [
+        -2.045,
+        1.1699134946181884
+      ],
+      [
+        0,
+        2.63
+      ]
+    ],
+    "triangles": 558,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "well",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Brunnen",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/well",
+    "target_m": [
+      0.84,
+      0.5298,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_well.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "0728484fe8112a891a6166664ac58a51154463f88203c8414a3250a5c08383b2"
+  },
+  {
+    "path": "assets_m8/alpine/mill.glb",
+    "width": 4.116063356399536,
+    "depth": 3.923046588897705,
+    "height": 5.063031651079655,
+    "bounds_blender": [
+      [
+        -2.0580317974090576,
+        2.0580315589904785
+      ],
+      [
+        -2.1600000858306885,
+        1.7630465030670166
+      ],
+      [
+        -0.10499999672174454,
+        4.95803165435791
+      ]
+    ],
+    "triangles": 29144,
+    "mesh_groups": 21,
+    "moving_nodes": [
+      "MillSails"
+    ],
+    "role": "mill",
+    "culture": "alpine",
+    "source": "existing original Alpha detailed model",
+    "name": "Mühle",
+    "size": [
+      1,
+      2
+    ],
+    "id": "building/alpine/mill",
+    "target_m": [
+      0.84,
+      1.0333,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_mill.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "7d30c7150a61cd36e00ac4f5b51dc2b88727362dc0bb5251a999df4d10c75ac9"
+  },
+  {
+    "path": "assets_m8/alpine/bakery.glb",
+    "width": 4.985653638839722,
+    "depth": 4.625,
+    "height": 4.0229997634887695,
+    "bounds_blender": [
+      [
+        -2.653609037399292,
+        2.3320446014404297
+      ],
+      [
+        -2.359999895095825,
+        2.265000104904175
+      ],
+      [
+        0.0,
+        4.0229997634887695
+      ]
+    ],
+    "triangles": 16940,
+    "mesh_groups": 30,
+    "moving_nodes": [],
+    "role": "bakery",
+    "culture": "alpine",
+    "source": "existing original Alpha detailed model",
+    "name": "Brezelbäckerei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/bakery",
+    "target_m": [
+      1.68,
+      0.7133,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_bakery.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e47e8ca757d73bc0c6488a9b78ded842640dd4e4b13251e3ca1442a8f1761639"
+  },
+  {
+    "path": "assets_m8/alpine/brewery.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 3.3271545700712295,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        3.3271545700712295
+      ]
+    ],
+    "triangles": 2198,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "brewery",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Brauerei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/brewery",
+    "target_m": [
+      1.68,
+      0.6226,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_brewery.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "baacdf15fa576e72093281c7c4661102b964fbf7977d9371471ab56224169598"
+  },
+  {
+    "path": "assets_m8/alpine/pig.glb",
+    "width": 4.7940000000000005,
+    "depth": 4.697,
+    "height": 2.637970597339766,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.165
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.637970597339766
+      ]
+    ],
+    "triangles": 1756,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "pig",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Schweinehof",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/alpine/pig",
+    "target_m": [
+      1.68,
+      0.9211,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_pig.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e4afcd777003b6b79d75c6a4104c32378956901fe0f2cff5b959122b12fa852b"
+  },
+  {
+    "path": "assets_m8/alpine/geo.glb",
+    "width": 4.595000000000001,
+    "depth": 3.738301200866699,
+    "height": 1.9630473479628563,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.14
+      ],
+      [
+        -2.045,
+        1.6933012008666992
+      ],
+      [
+        -0.03152366727590561,
+        1.9315236806869507
+      ]
+    ],
+    "triangles": 275,
+    "mesh_groups": 4,
+    "moving_nodes": [],
+    "role": "geo",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "trim",
+      "wood"
+    ],
+    "name": "Geologenzelt",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/geo",
+    "target_m": [
+      0.84,
+      0.3589,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_geo.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "f2b44ace06e44469e53413b214312c5475e1f8b2085b54491b20795d2ee6340c"
+  },
+  {
+    "path": "assets_m8/alpine/coal.glb",
+    "width": 5.025,
+    "depth": 4.53125439942555,
+    "height": 1.8509499999999999,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.0662543994255502
+      ],
+      [
+        0,
+        1.8509499999999999
+      ]
+    ],
+    "triangles": 672,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "coal",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Kohlebergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/coal",
+    "target_m": [
+      0.84,
+      0.3094,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_coal.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "b4187ff67d76f8e9dbe4369ada800eebaa31e9a5505bc8cb2652849236953ee5"
+  },
+  {
+    "path": "assets_m8/alpine/iron.glb",
+    "width": 5.025,
+    "depth": 4.853339199234067,
+    "height": 2.2846,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.388339199234067
+      ],
+      [
+        0,
+        2.2846
+      ]
+    ],
+    "triangles": 672,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "iron",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Eisenbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/iron",
+    "target_m": [
+      0.84,
+      0.3819,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_iron.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "14c910c50e923d7afbdb789aefe8b52d00e539de7620ccb1ba14491a97056a09"
+  },
+  {
+    "path": "assets_m8/alpine/gold.glb",
+    "width": 5.025,
+    "depth": 4.692296799329808,
+    "height": 2.067775,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.2272967993298085
+      ],
+      [
+        0,
+        2.067775
+      ]
+    ],
+    "triangles": 862,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "gold",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Goldbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/gold",
+    "target_m": [
+      0.84,
+      0.3457,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_gold.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "a53390812c32f216868a9d3fff7e0a1e1b0fdf8422a46213dd65e62f58bac692"
+  },
+  {
+    "path": "assets_m8/alpine/smelter.glb",
+    "width": 5.0809999999999995,
+    "depth": 4.33,
+    "height": 2.87,
+    "bounds_blender": [
+      [
+        -2.661,
+        2.42
+      ],
+      [
+        -2.045,
+        2.2849999999999997
+      ],
+      [
+        0,
+        2.87
+      ]
+    ],
+    "triangles": 1354,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "smelter",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Eisenschmelze",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/alpine/smelter",
+    "target_m": [
+      1.68,
+      0.9489,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_smelter.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "abd9b5a50df4e46944fa65594119353deed67dc510da45f400884fe6488c8e61"
+  },
+  {
+    "path": "assets_m8/alpine/smith.glb",
+    "width": 4.69625,
+    "depth": 4.279,
+    "height": 2.48,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.234
+      ],
+      [
+        0,
+        2.48
+      ]
+    ],
+    "triangles": 1488,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "smith",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Werkzeugschmiede",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/smith",
+    "target_m": [
+      1.68,
+      0.4753,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_smith.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3f25e03d95adddf3174bcaa41309f7cbb82db162c14b661992b2acb52d31677d"
+  },
+  {
+    "path": "assets_m8/alpine/armory.glb",
+    "width": 4.78925,
+    "depth": 4.465,
+    "height": 2.5714202975280225,
+    "bounds_blender": [
+      [
+        -2.548,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.42
+      ],
+      [
+        0,
+        2.5714202975280225
+      ]
+    ],
+    "triangles": 1376,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "armory",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Waffenschmiede",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/armory",
+    "target_m": [
+      1.68,
+      0.4722,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_armory.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "572324129c7f713c81fa7b404be386cba198121e22eae86d498ceb6c1a9ac5d7"
+  },
+  {
+    "path": "assets_m8/alpine/mint.glb",
+    "width": 4.69625,
+    "depth": 4.279,
+    "height": 3.17,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.234
+      ],
+      [
+        0,
+        3.17
+      ]
+    ],
+    "triangles": 1542,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "mint",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Münzprägerei",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/mint",
+    "target_m": [
+      0.84,
+      0.567,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_mint.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e94dff839b30141cb0d78d47b3ed5d72442a9c3b7ecdfb364dc53b7efa311dda"
+  },
+  {
+    "path": "assets_m8/alpine/barracks.glb",
+    "width": 5.07,
+    "depth": 4.4030000000000005,
+    "height": 3.4610277838480323,
+    "bounds_blender": [
+      [
+        -2.535,
+        2.535
+      ],
+      [
+        -2.065,
+        2.338
+      ],
+      [
+        0,
+        3.4610277838480323
+      ]
+    ],
+    "triangles": 1654,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "barracks",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Kaserne",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/alpine/barracks",
+    "target_m": [
+      1.68,
+      1.1468,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_barracks.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "13269476647d51961e7329353d5bb645ceabf80b6c9d73640098d2accba35006"
+  },
+  {
+    "path": "assets_m8/alpine/tower.glb",
+    "width": 4.152200059890747,
+    "depth": 3.533800048828125,
+    "height": 4.66,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.697200059890747
+      ],
+      [
+        -2.045,
+        1.488800048828125
+      ],
+      [
+        0,
+        4.66
+      ]
+    ],
+    "triangles": 454,
+    "mesh_groups": 8,
+    "moving_nodes": [],
+    "role": "tower",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Wachturm",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/tower",
+    "target_m": [
+      0.84,
+      0.9427,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_tower.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "1aeb98d05bf4104cf93fbfe6a82cc35d029aac574e028e8b1ee4345faf71d58d"
+  },
+  {
+    "path": "assets_m8/alpine/graniteMine.glb",
+    "width": 5.025,
+    "depth": 4.4454970843887605,
+    "height": 2.3761706352233887,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        1.9804970843887602
+      ],
+      [
+        0,
+        2.3761706352233887
+      ]
+    ],
+    "triangles": 704,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "graniteMine",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Granitbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/graniteMine",
+    "target_m": [
+      0.84,
+      0.3972,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_graniteMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "9f9813bcfa111cd3c54b48f001dad44a7e34575e3a36863e094089205de10c43"
+  },
+  {
+    "path": "assets_m8/alpine/saltMine.glb",
+    "width": 5.025,
+    "depth": 4.60027257081309,
+    "height": 1.943875,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.1352725708130893
+      ],
+      [
+        0,
+        1.943875
+      ]
+    ],
+    "triangles": 774,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "saltMine",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Salzbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/saltMine",
+    "target_m": [
+      0.84,
+      0.3249,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_saltMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "ad3528a0db7ab9edd1b192a7164cb62f5c97ecf9beb3e1aa006895e2c9e62cb2"
+  },
+  {
+    "path": "assets_m8/alpine/gemMine.glb",
+    "width": 5.025,
+    "depth": 4.899351313492426,
+    "height": 2.3465499999999997,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.434351313492426
+      ],
+      [
+        0,
+        2.3465499999999997
+      ]
+    ],
+    "triangles": 862,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "gemMine",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Edelsteinbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/gemMine",
+    "target_m": [
+      0.84,
+      0.3923,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_gemMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "47b88d65cad07ae03b1ea5319e2f9ed561bf355e06ee9d6dde48870d1627f201"
+  },
+  {
+    "path": "assets_m8/alpine/hunter.glb",
+    "width": 4.800000000000001,
+    "depth": 4.512,
+    "height": 2.7566488212759634,
+    "bounds_blender": [
+      [
+        -2.5220000000000002,
+        2.278
+      ],
+      [
+        -2.045,
+        2.4669999999999996
+      ],
+      [
+        0,
+        2.7566488212759634
+      ]
+    ],
+    "triangles": 1384,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "hunter",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "leather",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Jägerhütte",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/hunter",
+    "target_m": [
+      0.84,
+      0.4824,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_hunter.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "81137c81cac59c3c1bc3d4c10a249f2c78070f6c7c8f4a21dcf48cd94200cb05"
+  },
+  {
+    "path": "assets_m8/alpine/curing.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.8377905593999757,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.8377905593999757
+      ]
+    ],
+    "triangles": 1572,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "curing",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Pökelei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/curing",
+    "target_m": [
+      1.68,
+      0.531,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_curing.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e08210c3380531e528e2225a9a7bdc731eafe9a219f69eec3749f7089e18e7c7"
+  },
+  {
+    "path": "assets_m8/alpine/oxstable.glb",
+    "width": 5.159000000000001,
+    "depth": 4.697,
+    "height": 2.81110768524062,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.53
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        -0.18000000000000005,
+        2.63110768524062
+      ]
+    ],
+    "triangles": 2386,
+    "mesh_groups": 19,
+    "moving_nodes": [
+      "CartWheel"
+    ],
+    "role": "oxstable",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "leather",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Ochsenstall",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/alpine/oxstable",
+    "target_m": [
+      1.68,
+      0.9154,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_oxstable.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "5137ec98ad761f17aef85011c89cf410728ee99ee772903ef6446018e760c0af"
+  },
+  {
+    "path": "assets_m8/alpine/crossbow.glb",
+    "width": 5.02,
+    "depth": 4.436999904632568,
+    "height": 2.8466763113144893,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.0999999046325684,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.8466763113144893
+      ]
+    ],
+    "triangles": 1508,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "crossbow",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Armbrustmacher",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/alpine/crossbow",
+    "target_m": [
+      1.68,
+      0.5261,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_crossbow.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "8cf507caa77843f1d99bbbb00ea595a161939062b2872f4cba41379efd303f93"
+  },
+  {
+    "path": "assets_m8/alpine/guardhut.glb",
+    "width": 4.62,
+    "depth": 4.029999999999999,
+    "height": 2.5553889946687796,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.165
+      ],
+      [
+        -2.065,
+        1.9649999999999999
+      ],
+      [
+        0,
+        2.5553889946687796
+      ]
+    ],
+    "triangles": 1494,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "guardhut",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Wachhütte",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/guardhut",
+    "target_m": [
+      0.84,
+      0.4646,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_guardhut.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "0c0a8774dee6f7f4ec667378bcee59082f07fcd37621d55d5508c52ca94993ba"
+  },
+  {
+    "path": "assets_m8/alpine/fortress.glb",
+    "width": 5.5600000000000005,
+    "depth": 4.859999999999999,
+    "height": 3.3621208440232473,
+    "bounds_blender": [
+      [
+        -2.7800000000000002,
+        2.7800000000000002
+      ],
+      [
+        -2.38,
+        2.48
+      ],
+      [
+        0,
+        3.3621208440232473
+      ]
+    ],
+    "triangles": 1734,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "fortress",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Festung",
+    "size": [
+      3,
+      2
+    ],
+    "id": "building/alpine/fortress",
+    "target_m": [
+      2.52,
+      1.1345,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_fortress.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3e6642b5beeb5af2bc239d90f6264f6482a11b9dd9c33e82bbacf91b5ff516c0"
+  },
+  {
+    "path": "assets_m8/alpine/scouttower.glb",
+    "width": 3.609800057411194,
+    "depth": 3.05919997215271,
+    "height": 5.968467513136566,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.1548000574111938
+      ],
+      [
+        -2.045,
+        1.01419997215271
+      ],
+      [
+        -0.008467513136565685,
+        5.96
+      ]
+    ],
+    "triangles": 662,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "scouttower",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "trim",
+      "wood"
+    ],
+    "name": "Spähturm",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/alpine/scouttower",
+    "target_m": [
+      0.84,
+      1.3889,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "alpine_scouttower.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "849905be28a4ae2b0029d6541dce1c94191e64241b84ba29c8a33b9c16602911"
+  },
+  {
+    "path": "assets_m8/alpine/butcher.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.845260336400175,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.845260336400175
+      ]
+    ],
+    "triangles": 1364,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "butcher",
+    "culture": "alpine",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "leather",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Metzgerei",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/alpine/butcher",
+    "target_m": [
+      1.68,
+      0.9522,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_butcher.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "752bf689be07c79f399011f221200cb7e94a949b28000fb8a163e5d60246044c"
+  },
+  {
+    "path": "assets_m8/highland/hq.glb",
+    "width": 5.622000000000001,
+    "depth": 4.596,
+    "height": 3.5822043418884277,
+    "bounds_blender": [
+      [
+        -2.8110000000000004,
+        2.8110000000000004
+      ],
+      [
+        -2.15,
+        2.4459999999999997
+      ],
+      [
+        0,
+        3.5822043418884277
+      ]
+    ],
+    "triangles": 13526,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "hq",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Haupthaus",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/highland/hq",
+    "target_m": [
+      1.68,
+      1.0705,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_hq.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "8cf9c9d2578a327fb27410c5de6d3662f2c7ffb41a080bf4077230b216a35b22"
+  },
+  {
+    "path": "assets_m8/highland/wood.glb",
+    "width": 4.585,
+    "depth": 4.2897500228881835,
+    "height": 2.0246524810791016,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.13
+      ],
+      [
+        -2.045,
+        2.2447500228881836
+      ],
+      [
+        0,
+        2.0246524810791016
+      ]
+    ],
+    "triangles": 3170,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "wood",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Holzfäller",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/wood",
+    "target_m": [
+      0.84,
+      0.3709,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_wood.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "0bf92ffa5b058af7bafe1e0bc45f765bed72afcf17e72a004ded17647c15cdee"
+  },
+  {
+    "path": "assets_m8/highland/forester.glb",
+    "width": 4.422,
+    "depth": 4.512,
+    "height": 2.460543632507324,
+    "bounds_blender": [
+      [
+        -2.5220000000000002,
+        1.8999999999999997
+      ],
+      [
+        -2.045,
+        2.4669999999999996
+      ],
+      [
+        0,
+        2.460543632507324
+      ]
+    ],
+    "triangles": 3938,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "forester",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Förster",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/forester",
+    "target_m": [
+      0.84,
+      0.4472,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_forester.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "eba0f69d0a6e17fa225e611f55d5aff2cad1c1a1c1700863cb896b7041c0090d"
+  },
+  {
+    "path": "assets_m8/highland/sawmill.glb",
+    "width": 4.852,
+    "depth": 4.512,
+    "height": 2.460543632507324,
+    "bounds_blender": [
+      [
+        -2.5220000000000002,
+        2.33
+      ],
+      [
+        -2.045,
+        2.4669999999999996
+      ],
+      [
+        0,
+        2.460543632507324
+      ]
+    ],
+    "triangles": 4416,
+    "mesh_groups": 17,
+    "moving_nodes": [
+      "SawWheel"
+    ],
+    "role": "sawmill",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Sägewerk",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/sawmill",
+    "target_m": [
+      1.68,
+      0.4472,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_sawmill.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3bab1f101f400ba431c968d7de1e368d94cd02f50aec8c1ced5b0e083527f4d5"
+  },
+  {
+    "path": "assets_m8/highland/quarry.glb",
+    "width": 4.635,
+    "depth": 4.005500001907349,
+    "height": 2.18,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.18
+      ],
+      [
+        -2.045,
+        1.9605000019073486
+      ],
+      [
+        0,
+        2.18
+      ]
+    ],
+    "triangles": 388,
+    "mesh_groups": 5,
+    "moving_nodes": [],
+    "role": "quarry",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Steinbruch",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/quarry",
+    "target_m": [
+      0.84,
+      0.3951,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_quarry.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "a20c521eacac25edddcf2a19ebb6c252664ff0fdebf2fb0d8bd2106afb47ac74"
+  },
+  {
+    "path": "assets_m8/highland/fish.glb",
+    "width": 4.655,
+    "depth": 4.234999999999999,
+    "height": 2.201784372329712,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.2
+      ],
+      [
+        -2.045,
+        2.19
+      ],
+      [
+        0,
+        2.201784372329712
+      ]
+    ],
+    "triangles": 3280,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "fish",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Fischer",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/fish",
+    "target_m": [
+      0.84,
+      0.3973,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_fish.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "670e9594ed5434307a9cf70356705f87e142feeaa8a44447516e0182a1119ae8"
+  },
+  {
+    "path": "assets_m8/highland/farm.glb",
+    "width": 4.843500000000001,
+    "depth": 4.697,
+    "height": 2.91762638092041,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.2145
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.91762638092041
+      ]
+    ],
+    "triangles": 5748,
+    "mesh_groups": 17,
+    "moving_nodes": [],
+    "role": "farm",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Bauernhof",
+    "size": [
+      2,
+      3
+    ],
+    "id": "building/highland/farm",
+    "target_m": [
+      1.68,
+      1.012,
+      2.46
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        1.23
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.861
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.861
+      ]
+    },
+    "delivery": "highland_farm.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "f85b131c08f2603aa9a62a5c98784b627246cc309dc78517d1b726457686c833"
+  },
+  {
+    "path": "assets_m8/highland/well.glb",
+    "width": 4.17,
+    "depth": 3.2149134946181883,
+    "height": 2.63,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.7149999999999999
+      ],
+      [
+        -2.045,
+        1.1699134946181884
+      ],
+      [
+        0,
+        2.63
+      ]
+    ],
+    "triangles": 566,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "well",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Brunnen",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/well",
+    "target_m": [
+      0.84,
+      0.5298,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_well.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "593f0855d550a2224166fef3100ad7a8a0fdcccf7cba5591959eca56b2444ba1"
+  },
+  {
+    "path": "assets_m8/highland/mill.glb",
+    "width": 4.49,
+    "depth": 3.705,
+    "height": 4.120769500732422,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.035
+      ],
+      [
+        -2.045,
+        1.6600000000000001
+      ],
+      [
+        0,
+        4.120769500732422
+      ]
+    ],
+    "triangles": 466,
+    "mesh_groups": 10,
+    "moving_nodes": [
+      "MillSails"
+    ],
+    "role": "mill",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Mühle",
+    "size": [
+      1,
+      2
+    ],
+    "id": "building/highland/mill",
+    "target_m": [
+      0.84,
+      0.7709,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_mill.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "54e71f9a5832d4b4224b4b868bb7d3734b5b34439d15828c8ccf047331d546cb"
+  },
+  {
+    "path": "assets_m8/highland/bakery.glb",
+    "width": 5.02,
+    "depth": 4.447563912707746,
+    "height": 2.544848918914795,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.110563912707747,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.544848918914795
+      ]
+    ],
+    "triangles": 4174,
+    "mesh_groups": 17,
+    "moving_nodes": [],
+    "role": "bakery",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Bäckerei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/bakery",
+    "target_m": [
+      1.68,
+      0.4692,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_bakery.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "186315f362b9fb80073dad8d81a99bf67cd6dd404258026f791588b3e0453e07"
+  },
+  {
+    "path": "assets_m8/highland/pig.glb",
+    "width": 4.7940000000000005,
+    "depth": 4.697,
+    "height": 2.35762619972229,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.165
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.35762619972229
+      ]
+    ],
+    "triangles": 4076,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "pig",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Schweinehof",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/highland/pig",
+    "target_m": [
+      1.68,
+      0.8232,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_pig.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "967f3bc9cd69677b6d26fbde40c904e422c51ed7e75ee2fecef875b1153bbb4b"
+  },
+  {
+    "path": "assets_m8/highland/distillery.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 3.1,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        3.1
+      ]
+    ],
+    "triangles": 5380,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "distillery",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Brennerei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/distillery",
+    "target_m": [
+      1.68,
+      0.5801,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_distillery.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "4a880df5140abd6edbbda9a32bc6c8c63821bfb51c89333a48cdde029a8cafc2"
+  },
+  {
+    "path": "assets_m8/highland/sheep.glb",
+    "width": 4.7940000000000005,
+    "depth": 4.697,
+    "height": 2.35762619972229,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.165
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.35762619972229
+      ]
+    ],
+    "triangles": 4076,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "sheep",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Schafzucht",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/highland/sheep",
+    "target_m": [
+      1.68,
+      0.8232,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_sheep.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "be98087c581cb44222f2b8c2e7169c046f487c4066a101e80f5b38935248efb2"
+  },
+  {
+    "path": "assets_m8/highland/weaver.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.544848918914795,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.544848918914795
+      ]
+    ],
+    "triangles": 4100,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "weaver",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Weberei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/weaver",
+    "target_m": [
+      1.68,
+      0.4762,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_weaver.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "d37f9cad1ef7a4090757d6b0d6916ac648bec4266112b02b898e9e6116cf7ec2"
+  },
+  {
+    "path": "assets_m8/highland/geo.glb",
+    "width": 4.595000000000001,
+    "depth": 3.738301200866699,
+    "height": 1.9630473479628563,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.14
+      ],
+      [
+        -2.045,
+        1.6933012008666992
+      ],
+      [
+        -0.03152366727590561,
+        1.9315236806869507
+      ]
+    ],
+    "triangles": 275,
+    "mesh_groups": 4,
+    "moving_nodes": [],
+    "role": "geo",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "trim",
+      "wood"
+    ],
+    "name": "Geologenzelt",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/geo",
+    "target_m": [
+      0.84,
+      0.3589,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_geo.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "cf80d1b21a361db67489ebca57d7aedc09cc6464bd16c6af1ba59f67ccae6ee1"
+  },
+  {
+    "path": "assets_m8/highland/coal.glb",
+    "width": 5.025,
+    "depth": 4.53125439942555,
+    "height": 1.8509499999999999,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.0662543994255502
+      ],
+      [
+        0,
+        1.8509499999999999
+      ]
+    ],
+    "triangles": 672,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "coal",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Kohlebergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/coal",
+    "target_m": [
+      0.84,
+      0.3094,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_coal.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "9f9160cca2a1c014e0e2d832986fa23a3ee5f8c50e2bc74b50663c48954142f9"
+  },
+  {
+    "path": "assets_m8/highland/iron.glb",
+    "width": 5.025,
+    "depth": 4.853339199234067,
+    "height": 2.2846,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.388339199234067
+      ],
+      [
+        0,
+        2.2846
+      ]
+    ],
+    "triangles": 672,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "iron",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Eisenbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/iron",
+    "target_m": [
+      0.84,
+      0.3819,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_iron.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "15fe2a190ce964dc810eb5d258dd4d3bf84a1a40cac531b69b8006b0a95cf375"
+  },
+  {
+    "path": "assets_m8/highland/gold.glb",
+    "width": 5.025,
+    "depth": 4.692296799329808,
+    "height": 2.067775,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.2272967993298085
+      ],
+      [
+        0,
+        2.067775
+      ]
+    ],
+    "triangles": 870,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "gold",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Goldbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/gold",
+    "target_m": [
+      0.84,
+      0.3457,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_gold.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "2e873294497bd9fce55c8b206772b3ab6216801592b23ad8871ca4a769008829"
+  },
+  {
+    "path": "assets_m8/highland/smelter.glb",
+    "width": 5.0809999999999995,
+    "depth": 4.33,
+    "height": 2.87,
+    "bounds_blender": [
+      [
+        -2.661,
+        2.42
+      ],
+      [
+        -2.045,
+        2.2849999999999997
+      ],
+      [
+        0,
+        2.87
+      ]
+    ],
+    "triangles": 3002,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "smelter",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Eisenschmelze",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/highland/smelter",
+    "target_m": [
+      1.68,
+      0.9489,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_smelter.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "897415a2431d5b38263118d9c41f52accb26f37e95867de3ec3fcb50be4e6583"
+  },
+  {
+    "path": "assets_m8/highland/smith.glb",
+    "width": 4.69625,
+    "depth": 4.279,
+    "height": 2.48,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.234
+      ],
+      [
+        0,
+        2.48
+      ]
+    ],
+    "triangles": 3044,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "smith",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Werkzeugschmiede",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/smith",
+    "target_m": [
+      1.68,
+      0.4753,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_smith.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "04f2017159e1afd8e7d8cecdabcf3aa05e7da6705450dddd262eafafeb7317da"
+  },
+  {
+    "path": "assets_m8/highland/armory.glb",
+    "width": 4.78925,
+    "depth": 4.465,
+    "height": 2.3033199310302734,
+    "bounds_blender": [
+      [
+        -2.548,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.42
+      ],
+      [
+        0,
+        2.3033199310302734
+      ]
+    ],
+    "triangles": 3464,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "armory",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Waffenschmiede",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/armory",
+    "target_m": [
+      1.68,
+      0.423,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_armory.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "6974701c3c4e670a485354cffbbdee191046f2f9f0e577bf4b4a0f8fb12027c7"
+  },
+  {
+    "path": "assets_m8/highland/mint.glb",
+    "width": 4.69625,
+    "depth": 4.279,
+    "height": 3.17,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.234
+      ],
+      [
+        0,
+        3.17
+      ]
+    ],
+    "triangles": 3314,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "mint",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Münzprägerei",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/mint",
+    "target_m": [
+      0.84,
+      0.567,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_mint.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e7a5eb54a8d5685509513d1729622a329fd33532d75c4c158ad0000756fe9494"
+  },
+  {
+    "path": "assets_m8/highland/barracks.glb",
+    "width": 5.07,
+    "depth": 4.4030000000000005,
+    "height": 3.039422035217285,
+    "bounds_blender": [
+      [
+        -2.535,
+        2.535
+      ],
+      [
+        -2.065,
+        2.338
+      ],
+      [
+        0,
+        3.039422035217285
+      ]
+    ],
+    "triangles": 5378,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "barracks",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Kaserne",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/highland/barracks",
+    "target_m": [
+      1.68,
+      1.0071,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_barracks.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3f0e3fc42daa79a1e9018b4ca310e45e0feb5a96d61314992d081bab4e572192"
+  },
+  {
+    "path": "assets_m8/highland/tower.glb",
+    "width": 4.152200059890747,
+    "depth": 3.533800048828125,
+    "height": 4.66,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.697200059890747
+      ],
+      [
+        -2.045,
+        1.488800048828125
+      ],
+      [
+        0,
+        4.66
+      ]
+    ],
+    "triangles": 1734,
+    "mesh_groups": 8,
+    "moving_nodes": [],
+    "role": "tower",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Wachturm",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/tower",
+    "target_m": [
+      0.84,
+      0.9427,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_tower.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "1afc8ca7429c663373751d312050fcc13a45e607c9d0560d7de22ded0bf85d35"
+  },
+  {
+    "path": "assets_m8/highland/graniteMine.glb",
+    "width": 5.025,
+    "depth": 4.4454970843887605,
+    "height": 2.3761706352233887,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        1.9804970843887602
+      ],
+      [
+        0,
+        2.3761706352233887
+      ]
+    ],
+    "triangles": 704,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "graniteMine",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Granitbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/graniteMine",
+    "target_m": [
+      0.84,
+      0.3972,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_graniteMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "725a08b18f47f5d292469da7292ef574886a1ffc8c19954202004456431fb87d"
+  },
+  {
+    "path": "assets_m8/highland/saltMine.glb",
+    "width": 5.025,
+    "depth": 4.60027257081309,
+    "height": 1.943875,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.1352725708130893
+      ],
+      [
+        0,
+        1.943875
+      ]
+    ],
+    "triangles": 774,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "saltMine",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Salzbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/saltMine",
+    "target_m": [
+      0.84,
+      0.3249,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_saltMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "16f29e4527d8317129c25a4690c5e4f9f06884084b6f8319ff232d7dfe732152"
+  },
+  {
+    "path": "assets_m8/highland/gemMine.glb",
+    "width": 5.025,
+    "depth": 4.899351313492426,
+    "height": 2.3465499999999997,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.434351313492426
+      ],
+      [
+        0,
+        2.3465499999999997
+      ]
+    ],
+    "triangles": 870,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "gemMine",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Edelsteinbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/gemMine",
+    "target_m": [
+      0.84,
+      0.3923,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_gemMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "7fb9c32d777176f5eb4fb390af1e295c7b09fa0719f74cbfd32bf4128a0c8981"
+  },
+  {
+    "path": "assets_m8/highland/curing.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.544848918914795,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.544848918914795
+      ]
+    ],
+    "triangles": 4164,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "curing",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Pökelei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/highland/curing",
+    "target_m": [
+      1.68,
+      0.4762,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_curing.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "b926f9e841311ae3e15686fc12096016264ec9ddb8d881a6ab3af0ea519a603e"
+  },
+  {
+    "path": "assets_m8/highland/shepherd.glb",
+    "width": 5.109,
+    "depth": 4.697,
+    "height": 2.35762619972229,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.48
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.35762619972229
+      ]
+    ],
+    "triangles": 4130,
+    "mesh_groups": 16,
+    "moving_nodes": [],
+    "role": "shepherd",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Schäfer",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/shepherd",
+    "target_m": [
+      0.84,
+      0.3876,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_shepherd.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "a829763cfe1d1204560bb47b06511e04d663a71f6fd64e3846a4b6553d0f6ec3"
+  },
+  {
+    "path": "assets_m8/highland/guardhut.glb",
+    "width": 4.62,
+    "depth": 4.029999999999999,
+    "height": 2.289013385772705,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.165
+      ],
+      [
+        -2.065,
+        1.9649999999999999
+      ],
+      [
+        0,
+        2.289013385772705
+      ]
+    ],
+    "triangles": 3574,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "guardhut",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Wachhütte",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/guardhut",
+    "target_m": [
+      0.84,
+      0.4162,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_guardhut.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "f9cbc9154522bf429752d4a6117a9043ba42296a7fb270495a507203c5b26a11"
+  },
+  {
+    "path": "assets_m8/highland/fortress.glb",
+    "width": 5.5600000000000005,
+    "depth": 4.859999999999999,
+    "height": 3.053384304046631,
+    "bounds_blender": [
+      [
+        -2.7800000000000002,
+        2.7800000000000002
+      ],
+      [
+        -2.38,
+        2.48
+      ],
+      [
+        0,
+        3.053384304046631
+      ]
+    ],
+    "triangles": 5626,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "fortress",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Festung",
+    "size": [
+      3,
+      2
+    ],
+    "id": "building/highland/fortress",
+    "target_m": [
+      2.52,
+      1.0304,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_fortress.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e769a00bdb416bc8ba3e5c401d5e21910280eb99a621a62528fda7768a89ce57"
+  },
+  {
+    "path": "assets_m8/highland/scouttower.glb",
+    "width": 3.609800057411194,
+    "depth": 3.05919997215271,
+    "height": 5.968467513136566,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.1548000574111938
+      ],
+      [
+        -2.045,
+        1.01419997215271
+      ],
+      [
+        -0.008467513136565685,
+        5.96
+      ]
+    ],
+    "triangles": 1546,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "scouttower",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "trim",
+      "wood"
+    ],
+    "name": "Spähturm",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/highland/scouttower",
+    "target_m": [
+      0.84,
+      1.3889,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "highland_scouttower.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "2fa0c454cbe6c33c6374391ec2129481a70f660e29923dffc96e1137b35c11e4"
+  },
+  {
+    "path": "assets_m8/highland/butcher.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.544848918914795,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.544848918914795
+      ]
+    ],
+    "triangles": 3956,
+    "mesh_groups": 15,
+    "moving_nodes": [],
+    "role": "butcher",
+    "culture": "highland",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "leather",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "stoneDark",
+      "stoneLight",
+      "trim",
+      "wall",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Metzgerei",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/highland/butcher",
+    "target_m": [
+      1.68,
+      0.8517,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_butcher.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "93e7a7b84d48982d93d4e270a5b978ca17a4e1f76c8aa2e202ebb05a11c4b3f0"
+  },
+  {
+    "path": "assets_m8/river/hq.glb",
+    "width": 5.622000000000001,
+    "depth": 4.596,
+    "height": 3.14,
+    "bounds_blender": [
+      [
+        -2.8110000000000004,
+        2.8110000000000004
+      ],
+      [
+        -2.15,
+        2.4459999999999997
+      ],
+      [
+        0,
+        3.14
+      ]
+    ],
+    "triangles": 2764,
+    "mesh_groups": 12,
+    "moving_nodes": [],
+    "role": "hq",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Haupthaus",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/river/hq",
+    "target_m": [
+      1.68,
+      0.9383,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_hq.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "61f2dfc6b939f565b603b61a26ba347c3fcf297f7192db684c3ecb57d5213c2b"
+  },
+  {
+    "path": "assets_m8/river/wood.glb",
+    "width": 4.585,
+    "depth": 4.2897500228881835,
+    "height": 1.9,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.13
+      ],
+      [
+        -2.045,
+        2.2447500228881836
+      ],
+      [
+        0,
+        1.9
+      ]
+    ],
+    "triangles": 1468,
+    "mesh_groups": 12,
+    "moving_nodes": [],
+    "role": "wood",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Holzfäller",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/wood",
+    "target_m": [
+      0.84,
+      0.3481,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_wood.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "a2c89c21c00c4627f0eb962af8bdae36f91493119997de25cc7783aa1cad5143"
+  },
+  {
+    "path": "assets_m8/river/quarry.glb",
+    "width": 4.635,
+    "depth": 4.005500001907349,
+    "height": 2.18,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.18
+      ],
+      [
+        -2.045,
+        1.9605000019073486
+      ],
+      [
+        0,
+        2.18
+      ]
+    ],
+    "triangles": 380,
+    "mesh_groups": 5,
+    "moving_nodes": [],
+    "role": "quarry",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Steinbruch",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/quarry",
+    "target_m": [
+      0.84,
+      0.3951,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_quarry.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "0d3fc9f0f283b61fad5968ef182fca7c5cdf60546f2789a0370cad9b0aacda32"
+  },
+  {
+    "path": "assets_m8/river/clay.glb",
+    "width": 5.218,
+    "depth": 4.225,
+    "height": 1.83,
+    "bounds_blender": [
+      [
+        -2.528,
+        2.69
+      ],
+      [
+        -2.045,
+        2.1799999999999997
+      ],
+      [
+        0,
+        1.83
+      ]
+    ],
+    "triangles": 974,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "clay",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Lehmgrube",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/clay",
+    "target_m": [
+      0.84,
+      0.2946,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_clay.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "74d6a9895cb8edff8d1909399f44da1ec9357ae2454ef3a85cfaadc0ce3fc734"
+  },
+  {
+    "path": "assets_m8/river/fish.glb",
+    "width": 4.655,
+    "depth": 4.234999999999999,
+    "height": 1.97,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.2
+      ],
+      [
+        -2.045,
+        2.19
+      ],
+      [
+        0,
+        1.97
+      ]
+    ],
+    "triangles": 1278,
+    "mesh_groups": 12,
+    "moving_nodes": [],
+    "role": "fish",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Fischer",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/fish",
+    "target_m": [
+      0.84,
+      0.3555,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_fish.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "6c4f732c939f2d07abcc7b639a6c028cd31a424f449c556f6e6c306699880ffa"
+  },
+  {
+    "path": "assets_m8/river/farm.glb",
+    "width": 4.843500000000001,
+    "depth": 4.697,
+    "height": 2.5999999999999996,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.2145
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.5999999999999996
+      ]
+    ],
+    "triangles": 2514,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "farm",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Bauernhof",
+    "size": [
+      2,
+      3
+    ],
+    "id": "building/river/farm",
+    "target_m": [
+      1.68,
+      0.9018,
+      2.46
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        1.23
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.861
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.861
+      ]
+    },
+    "delivery": "river_farm.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3c16acb21522bd6c3ad045f069c0d7be9790384bb4174cfa49f1896bf2a9a16e"
+  },
+  {
+    "path": "assets_m8/river/well.glb",
+    "width": 4.17,
+    "depth": 3.2149134946181883,
+    "height": 2.63,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.7149999999999999
+      ],
+      [
+        -2.045,
+        1.1699134946181884
+      ],
+      [
+        0,
+        2.63
+      ]
+    ],
+    "triangles": 558,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "well",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Brunnen",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/well",
+    "target_m": [
+      0.84,
+      0.5298,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_well.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "0fe64e37181b53dba19fe59a09c52ef47a7bb3718b9489f8a5fb902581d2dd8d"
+  },
+  {
+    "path": "assets_m8/river/bakery.glb",
+    "width": 5.02,
+    "depth": 4.447563912707746,
+    "height": 2.3600000000000003,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.110563912707747,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.3600000000000003
+      ]
+    ],
+    "triangles": 1288,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "bakery",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Bäckerei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/bakery",
+    "target_m": [
+      1.68,
+      0.4351,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_bakery.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "8147000190d8c3f6529d1112360972f259a6f91ef507e76f84666b51a0cb1047"
+  },
+  {
+    "path": "assets_m8/river/dairy.glb",
+    "width": 4.9695,
+    "depth": 4.697,
+    "height": 2.04,
+    "bounds_blender": [
+      [
+        -2.6290000000000004,
+        2.3404999999999996
+      ],
+      [
+        -2.265,
+        2.432
+      ],
+      [
+        0,
+        2.04
+      ]
+    ],
+    "triangles": 1900,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "dairy",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Ziegenhof",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/river/dairy",
+    "target_m": [
+      1.68,
+      0.6896,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_dairy.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "d1a5888cef0a0cb1e461cddbfda6481c9a32d651316be6c633b0e835593f9e06"
+  },
+  {
+    "path": "assets_m8/river/cheese.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.3600000000000003,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.3600000000000003
+      ]
+    ],
+    "triangles": 1386,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "cheese",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Käserei",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/cheese",
+    "target_m": [
+      0.84,
+      0.3949,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_cheese.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "e94ee27d10b6c3963e184b49978f5b493064386ce0fbb142f606ea3edc8b04c0"
+  },
+  {
+    "path": "assets_m8/river/geo.glb",
+    "width": 4.595000000000001,
+    "depth": 3.738301200866699,
+    "height": 1.9630473479628563,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.14
+      ],
+      [
+        -2.045,
+        1.6933012008666992
+      ],
+      [
+        -0.03152366727590561,
+        1.9315236806869507
+      ]
+    ],
+    "triangles": 275,
+    "mesh_groups": 4,
+    "moving_nodes": [],
+    "role": "geo",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "trim",
+      "wood"
+    ],
+    "name": "Geologenzelt",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/geo",
+    "target_m": [
+      0.84,
+      0.3589,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_geo.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "47867a7143e433151fa1a66b289c44a2ddee7ea9dee18ed42d17feedfbfc1ba3"
+  },
+  {
+    "path": "assets_m8/river/coal.glb",
+    "width": 5.025,
+    "depth": 4.53125439942555,
+    "height": 1.8509499999999999,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.0662543994255502
+      ],
+      [
+        0,
+        1.8509499999999999
+      ]
+    ],
+    "triangles": 672,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "coal",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Kohlebergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/coal",
+    "target_m": [
+      0.84,
+      0.3094,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_coal.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "184a310b9b2e632da4f83e823b710a8967bf527d9847c4cd146c8f390c55360a"
+  },
+  {
+    "path": "assets_m8/river/iron.glb",
+    "width": 5.025,
+    "depth": 4.853339199234067,
+    "height": 2.2846,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.388339199234067
+      ],
+      [
+        0,
+        2.2846
+      ]
+    ],
+    "triangles": 672,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "iron",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Eisenbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/iron",
+    "target_m": [
+      0.84,
+      0.3819,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_iron.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "99d3694cead07ae7495c136e25234b025f844bde43b4e5140810e99d4628f2fa"
+  },
+  {
+    "path": "assets_m8/river/gold.glb",
+    "width": 5.025,
+    "depth": 4.692296799329808,
+    "height": 2.067775,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.2272967993298085
+      ],
+      [
+        0,
+        2.067775
+      ]
+    ],
+    "triangles": 862,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "gold",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Goldbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/gold",
+    "target_m": [
+      0.84,
+      0.3457,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_gold.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "669453f3a897e3947938abe9f2c808e271820a4e76276e15730c199f787be578"
+  },
+  {
+    "path": "assets_m8/river/smelter.glb",
+    "width": 5.0809999999999995,
+    "depth": 4.33,
+    "height": 2.87,
+    "bounds_blender": [
+      [
+        -2.661,
+        2.42
+      ],
+      [
+        -2.045,
+        2.2849999999999997
+      ],
+      [
+        0,
+        2.87
+      ]
+    ],
+    "triangles": 1068,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "smelter",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Eisenschmelze",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/river/smelter",
+    "target_m": [
+      1.68,
+      0.9489,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_smelter.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "3c76d733cfcb005ba3d72c586a4ff6543a871b2a2b07baeb07a454610f1ae361"
+  },
+  {
+    "path": "assets_m8/river/smith.glb",
+    "width": 4.69625,
+    "depth": 4.279,
+    "height": 2.48,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.234
+      ],
+      [
+        0,
+        2.48
+      ]
+    ],
+    "triangles": 1222,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "smith",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Werkzeugschmiede",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/smith",
+    "target_m": [
+      1.68,
+      0.4753,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_smith.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "f2bc26e9d096ce4021398602126fad8f104d13d0420d2ceddef1ad9cdd0cb815"
+  },
+  {
+    "path": "assets_m8/river/armory.glb",
+    "width": 4.78925,
+    "depth": 4.465,
+    "height": 2.23,
+    "bounds_blender": [
+      [
+        -2.548,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.42
+      ],
+      [
+        0,
+        2.23
+      ]
+    ],
+    "triangles": 1070,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "armory",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Waffenschmiede",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/armory",
+    "target_m": [
+      1.68,
+      0.4095,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_armory.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "910d04f0c0aa6e9ff5656d561e9d16252bb940de50b3d82f942362ec264d17cd"
+  },
+  {
+    "path": "assets_m8/river/mint.glb",
+    "width": 4.69625,
+    "depth": 4.279,
+    "height": 3.17,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.24125
+      ],
+      [
+        -2.045,
+        2.234
+      ],
+      [
+        0,
+        3.17
+      ]
+    ],
+    "triangles": 1276,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "mint",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "roof",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Münzprägerei",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/mint",
+    "target_m": [
+      0.84,
+      0.567,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_mint.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "1a27a49968a1d71575184095ae77f771b58b0b309bc90981f819eac209bc75ff"
+  },
+  {
+    "path": "assets_m8/river/barracks.glb",
+    "width": 5.07,
+    "depth": 4.4030000000000005,
+    "height": 2.35,
+    "bounds_blender": [
+      [
+        -2.535,
+        2.535
+      ],
+      [
+        -2.065,
+        2.338
+      ],
+      [
+        0,
+        2.35
+      ]
+    ],
+    "triangles": 1216,
+    "mesh_groups": 12,
+    "moving_nodes": [],
+    "role": "barracks",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Kaserne",
+    "size": [
+      2,
+      2
+    ],
+    "id": "building/river/barracks",
+    "target_m": [
+      1.68,
+      0.7787,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_barracks.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "a5ad50641d1ab161ee5326e866a052ecd3912c2f005c01308f3c54a1b0ad235b"
+  },
+  {
+    "path": "assets_m8/river/tower.glb",
+    "width": 4.152200059890747,
+    "depth": 3.533800048828125,
+    "height": 4.66,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.697200059890747
+      ],
+      [
+        -2.045,
+        1.488800048828125
+      ],
+      [
+        0,
+        4.66
+      ]
+    ],
+    "triangles": 526,
+    "mesh_groups": 8,
+    "moving_nodes": [],
+    "role": "tower",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Wachturm",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/tower",
+    "target_m": [
+      0.84,
+      0.9427,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_tower.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "a319cc2aaff0531f115e47b99b6ece3edd8c99f67b9b630a337e9027a37d79d6"
+  },
+  {
+    "path": "assets_m8/river/graniteMine.glb",
+    "width": 5.025,
+    "depth": 4.4454970843887605,
+    "height": 2.3761706352233887,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        1.9804970843887602
+      ],
+      [
+        0,
+        2.3761706352233887
+      ]
+    ],
+    "triangles": 704,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "graniteMine",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Granitbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/graniteMine",
+    "target_m": [
+      0.84,
+      0.3972,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_graniteMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "802c3bac5987e8d5e78cccb45f4d7e9d8cb4232932636b0c0c7d23a70bf67d05"
+  },
+  {
+    "path": "assets_m8/river/saltMine.glb",
+    "width": 5.025,
+    "depth": 4.60027257081309,
+    "height": 1.943875,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.1352725708130893
+      ],
+      [
+        0,
+        1.943875
+      ]
+    ],
+    "triangles": 774,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "saltMine",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Salzbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/saltMine",
+    "target_m": [
+      0.84,
+      0.3249,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_saltMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "8d2a0afa0e348b4cb19c50a7c5294b872b642cfae3843c8685c835510e7ae5d5"
+  },
+  {
+    "path": "assets_m8/river/gemMine.glb",
+    "width": 5.025,
+    "depth": 4.899351313492426,
+    "height": 2.3465499999999997,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.57
+      ],
+      [
+        -2.465,
+        2.434351313492426
+      ],
+      [
+        0,
+        2.3465499999999997
+      ]
+    ],
+    "triangles": 862,
+    "mesh_groups": 7,
+    "moving_nodes": [],
+    "role": "gemMine",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Edelsteinbergwerk",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/gemMine",
+    "target_m": [
+      0.84,
+      0.3923,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_gemMine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "cd13199fbab431c6f7e1aad8c90a8cfcb75130b57eaa6636061f06705d4a6289"
+  },
+  {
+    "path": "assets_m8/river/hunter.glb",
+    "width": 4.800000000000001,
+    "depth": 4.512,
+    "height": 2.1,
+    "bounds_blender": [
+      [
+        -2.5220000000000002,
+        2.278
+      ],
+      [
+        -2.045,
+        2.4669999999999996
+      ],
+      [
+        0,
+        2.1
+      ]
+    ],
+    "triangles": 1054,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "hunter",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "leather",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Jägerhütte",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/hunter",
+    "target_m": [
+      0.84,
+      0.3675,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_hunter.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "5c70ef7360d4c0ea947facd3f63a11f31bb21f9c11cbd7cc6dad7bf83deb6c7e"
+  },
+  {
+    "path": "assets_m8/river/curing.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.17,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.17
+      ]
+    ],
+    "triangles": 1242,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "curing",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Pökelei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/curing",
+    "target_m": [
+      1.68,
+      0.4061,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_curing.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "0bc44d39b7651a086ae8743fa3c4c375778a5e1363eb879e7e2b4947a21af637"
+  },
+  {
+    "path": "assets_m8/river/brickworks.glb",
+    "width": 4.335,
+    "depth": 4.311,
+    "height": 2.14,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.88
+      ],
+      [
+        -2.045,
+        2.266
+      ],
+      [
+        0,
+        2.14
+      ]
+    ],
+    "triangles": 1064,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "brickworks",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Ziegelbrennerei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/brickworks",
+    "target_m": [
+      1.68,
+      0.4071,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_brickworks.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "2a87951669db3a8b5b5a20e177d447b7492fc76793f1887ba84259dd244d55e0"
+  },
+  {
+    "path": "assets_m8/river/tannery.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.17,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.17
+      ]
+    ],
+    "triangles": 1218,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "tannery",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "leather",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Gerberei",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/tannery",
+    "target_m": [
+      1.68,
+      0.4061,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_tannery.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "d7f16a7fb6aaa4ae8d2d941c7b11bacddf04b5561823ee3bfb99ae4e63c0b197"
+  },
+  {
+    "path": "assets_m8/river/bowmaker.glb",
+    "width": 5.02,
+    "depth": 4.382,
+    "height": 2.17,
+    "bounds_blender": [
+      [
+        -2.603,
+        2.417
+      ],
+      [
+        -2.045,
+        2.3369999999999997
+      ],
+      [
+        0,
+        2.17
+      ]
+    ],
+    "triangles": 1118,
+    "mesh_groups": 13,
+    "moving_nodes": [],
+    "role": "bowmaker",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Bogenmacher",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/bowmaker",
+    "target_m": [
+      1.68,
+      0.4061,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_bowmaker.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "2f2b9c05763c89b8612fffc794c9b3c803f9aff9ca9ba59ac4d088bed1d61983"
+  },
+  {
+    "path": "assets_m8/river/irrigation.glb",
+    "width": 4.755,
+    "depth": 3.9814999999999996,
+    "height": 2.65,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.3
+      ],
+      [
+        -2.045,
+        1.9364999999999999
+      ],
+      [
+        -0.019999999999999962,
+        2.63
+      ]
+    ],
+    "triangles": 606,
+    "mesh_groups": 8,
+    "moving_nodes": [
+      "WaterWheel"
+    ],
+    "role": "irrigation",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "stone",
+      "trim",
+      "wood"
+    ],
+    "name": "Bewässerungsstation",
+    "size": [
+      2,
+      1
+    ],
+    "id": "building/river/irrigation",
+    "target_m": [
+      1.68,
+      0.5458,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_irrigation.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "b6742276548f8e5e71c3b52b20840354ad0a84ac5baa616e143e52c1bed2f770"
+  },
+  {
+    "path": "assets_m8/river/guardhut.glb",
+    "width": 4.62,
+    "depth": 4.029999999999999,
+    "height": 2.0,
+    "bounds_blender": [
+      [
+        -2.455,
+        2.165
+      ],
+      [
+        -2.065,
+        1.9649999999999999
+      ],
+      [
+        0,
+        2.0
+      ]
+    ],
+    "triangles": 1188,
+    "mesh_groups": 12,
+    "moving_nodes": [],
+    "role": "guardhut",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "clay",
+      "cloth",
+      "iron",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Wachhütte",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/guardhut",
+    "target_m": [
+      0.84,
+      0.3636,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_guardhut.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "f1ef7632e0e35dd12853a064875d4a0f8e23b3730501e33206df5a222d328166"
+  },
+  {
+    "path": "assets_m8/river/fortress.glb",
+    "width": 5.5600000000000005,
+    "depth": 4.859999999999999,
+    "height": 2.8899999999999997,
+    "bounds_blender": [
+      [
+        -2.7800000000000002,
+        2.7800000000000002
+      ],
+      [
+        -2.38,
+        2.48
+      ],
+      [
+        0,
+        2.8899999999999997
+      ]
+    ],
+    "triangles": 1586,
+    "mesh_groups": 14,
+    "moving_nodes": [],
+    "role": "fortress",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "iron",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "stone",
+      "trim",
+      "wall",
+      "wallDark",
+      "wallLight",
+      "wood",
+      "woodLight"
+    ],
+    "name": "Festung",
+    "size": [
+      3,
+      2
+    ],
+    "id": "building/river/fortress",
+    "target_m": [
+      2.52,
+      0.9752,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_fortress.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "bce0df1d5adf6ecfc78ce6fa51584ac787842b143bb24a33f53754d25211f81c"
+  },
+  {
+    "path": "assets_m8/river/scouttower.glb",
+    "width": 3.609800057411194,
+    "depth": 3.05919997215271,
+    "height": 5.968467513136566,
+    "bounds_blender": [
+      [
+        -2.455,
+        1.1548000574111938
+      ],
+      [
+        -2.045,
+        1.01419997215271
+      ],
+      [
+        -0.008467513136565685,
+        5.96
+      ]
+    ],
+    "triangles": 710,
+    "mesh_groups": 6,
+    "moving_nodes": [],
+    "role": "scouttower",
+    "culture": "river",
+    "source": "procedural original M8",
+    "material_grain_maps": [
+      "cloth",
+      "roof",
+      "roofDark",
+      "roofLight",
+      "trim",
+      "wood"
+    ],
+    "name": "Spähturm",
+    "size": [
+      1,
+      1
+    ],
+    "id": "building/river/scouttower",
+    "target_m": [
+      0.84,
+      1.3889,
+      0.82
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.41
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.287
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.287
+      ]
+    },
+    "delivery": "river_scouttower.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000,
+    "sha256": "c62f61020e5008e608ce9e48f1cc99da6d75205bcd97b6579589cbff193e6f93"
+  },
+  {
+    "path": "assets_m8/alpine/house.glb",
+    "width": 1.409999966621399,
+    "height": 2.0850000381469727,
+    "depth": 1.6200000643730164,
+    "role": "house",
+    "culture": "alpine",
+    "triangles": 672,
+    "mesh_groups": 7,
+    "source": "asset_source/extra.gd",
+    "sha256": "a7506516ac23757c7ed750fd8afac5b171d200b5b6118a0bb6f6d3768ed40282",
+    "id": "building/alpine/house",
+    "name": "Wohnhaus",
+    "size": [
+      1,
+      2
+    ],
+    "target_m": [
+      0.84,
+      1.2421,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_house.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/alpine/port.glb",
+    "width": 2.4200000762939453,
+    "height": 1.7300000190734863,
+    "depth": 1.6200000643730164,
+    "role": "port",
+    "culture": "alpine",
+    "triangles": 984,
+    "mesh_groups": 9,
+    "source": "asset_source/extra.gd",
+    "sha256": "af00a8866b97a16205cd54834242a1c195500cf5378778f3768640c5de4f4763",
+    "id": "building/alpine/port",
+    "name": "Hafen",
+    "size": [
+      3,
+      2
+    ],
+    "target_m": [
+      2.52,
+      1.7514,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_port.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/alpine/shipyard.glb",
+    "width": 2.4200000762939453,
+    "height": 1.7300000190734863,
+    "depth": 1.6200000643730164,
+    "role": "shipyard",
+    "culture": "alpine",
+    "triangles": 1032,
+    "mesh_groups": 8,
+    "source": "asset_source/extra.gd",
+    "sha256": "55be0211a76046f8a7b7e1fc80b0335acce22c12b9c12912bf41a3abe6aa4273",
+    "id": "building/alpine/shipyard",
+    "name": "Schiffswerft",
+    "size": [
+      3,
+      2
+    ],
+    "target_m": [
+      2.52,
+      1.7514,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_shipyard.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/alpine/shrine.glb",
+    "width": 1.409999966621399,
+    "height": 2.5350000858306885,
+    "depth": 1.6200000643730164,
+    "role": "shrine",
+    "culture": "alpine",
+    "triangles": 756,
+    "mesh_groups": 7,
+    "source": "asset_source/extra.gd",
+    "sha256": "8777ba8f5a1135ab19e14d277d08332101b8a2bae819421dd6f25dcf894c3e34",
+    "id": "building/alpine/shrine",
+    "name": "Kulturstätte",
+    "size": [
+      2,
+      2
+    ],
+    "target_m": [
+      1.68,
+      2.5663,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_shrine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/alpine/storage.glb",
+    "width": 1.8899999856948853,
+    "height": 1.8559999465942383,
+    "depth": 1.6200000643730164,
+    "role": "storage",
+    "culture": "alpine",
+    "triangles": 792,
+    "mesh_groups": 8,
+    "source": "asset_source/extra.gd",
+    "sha256": "1db7a0775e965d3858610c311e26626ff0f729fedad1a26ba3e765d89ba6b9db",
+    "id": "building/alpine/storage",
+    "name": "Warenlager",
+    "size": [
+      2,
+      2
+    ],
+    "target_m": [
+      1.68,
+      1.6498,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "alpine_storage.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/highland/house.glb",
+    "width": 1.409999966621399,
+    "height": 2.0850000381469727,
+    "depth": 1.6200000643730164,
+    "role": "house",
+    "culture": "highland",
+    "triangles": 672,
+    "mesh_groups": 7,
+    "source": "asset_source/extra.gd",
+    "sha256": "c16166293bf5187ee2d2eff492db864f42000a9f2a6c4c298a3fabaa1ec8fd80",
+    "id": "building/highland/house",
+    "name": "Wohnhaus",
+    "size": [
+      1,
+      2
+    ],
+    "target_m": [
+      0.84,
+      1.2421,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_house.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/highland/port.glb",
+    "width": 2.4200000762939453,
+    "height": 1.7599999904632568,
+    "depth": 1.6200000643730164,
+    "role": "port",
+    "culture": "highland",
+    "triangles": 984,
+    "mesh_groups": 9,
+    "source": "asset_source/extra.gd",
+    "sha256": "d21e2e2c9808c81118ce7cc27a6c78888d444d7d6eb4069ac24716127f8b2613",
+    "id": "building/highland/port",
+    "name": "Hafen",
+    "size": [
+      3,
+      2
+    ],
+    "target_m": [
+      2.52,
+      1.7817,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_port.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/highland/shipyard.glb",
+    "width": 2.4200000762939453,
+    "height": 1.7599999904632568,
+    "depth": 1.6200000643730164,
+    "role": "shipyard",
+    "culture": "highland",
+    "triangles": 1032,
+    "mesh_groups": 8,
+    "source": "asset_source/extra.gd",
+    "sha256": "db2014fe6f0531f85f3798d615d4a7be4093eae832365ae9a02cea7c73abbc3c",
+    "id": "building/highland/shipyard",
+    "name": "Schiffswerft",
+    "size": [
+      3,
+      2
+    ],
+    "target_m": [
+      2.52,
+      1.7817,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_shipyard.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/highland/shrine.glb",
+    "width": 1.409999966621399,
+    "height": 2.5350000858306885,
+    "depth": 1.6200000643730164,
+    "role": "shrine",
+    "culture": "highland",
+    "triangles": 756,
+    "mesh_groups": 7,
+    "source": "asset_source/extra.gd",
+    "sha256": "80c5c7fec27d0af1572557772d4a3d63ba2cf8a87fc52cb6801e0d2fe3c015a3",
+    "id": "building/highland/shrine",
+    "name": "Kulturstätte",
+    "size": [
+      2,
+      2
+    ],
+    "target_m": [
+      1.68,
+      2.5663,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_shrine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/highland/storage.glb",
+    "width": 1.8899999856948853,
+    "height": 2.0,
+    "depth": 1.6200000643730164,
+    "role": "storage",
+    "culture": "highland",
+    "triangles": 792,
+    "mesh_groups": 8,
+    "source": "asset_source/extra.gd",
+    "sha256": "e5d314a56fae31b43914b58748b52674ae05a6f8a41abb99ac6107ff26ee284c",
+    "id": "building/highland/storage",
+    "name": "Warenlager",
+    "size": [
+      2,
+      2
+    ],
+    "target_m": [
+      1.68,
+      1.7778,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "highland_storage.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/river/house.glb",
+    "width": 1.409999966621399,
+    "height": 2.0850000381469727,
+    "depth": 1.6200000643730164,
+    "role": "house",
+    "culture": "river",
+    "triangles": 576,
+    "mesh_groups": 7,
+    "source": "asset_source/extra.gd",
+    "sha256": "fd227b31dcaff9e34b0db3f5ecaaa24a558ea9222daa4f1673063c33f2e1bdb7",
+    "id": "building/river/house",
+    "name": "Wohnhaus",
+    "size": [
+      1,
+      2
+    ],
+    "target_m": [
+      0.84,
+      1.2421,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.2268,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.2268,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_house.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/river/port.glb",
+    "width": 2.4200000762939453,
+    "height": 1.7300000190734863,
+    "depth": 1.6200000643730164,
+    "role": "port",
+    "culture": "river",
+    "triangles": 888,
+    "mesh_groups": 9,
+    "source": "asset_source/extra.gd",
+    "sha256": "f022c2e0fa45f645cc91a87ed721426690fe46781cea90db60308452aa90680d",
+    "id": "building/river/port",
+    "name": "Hafen",
+    "size": [
+      3,
+      2
+    ],
+    "target_m": [
+      2.52,
+      1.7514,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_port.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/river/shipyard.glb",
+    "width": 2.4200000762939453,
+    "height": 1.7300000190734863,
+    "depth": 1.6200000643730164,
+    "role": "shipyard",
+    "culture": "river",
+    "triangles": 936,
+    "mesh_groups": 8,
+    "source": "asset_source/extra.gd",
+    "sha256": "6cade5f12dd6b606182c3cb366d92db27ab421a891cc192f1e7ac17babc98047",
+    "id": "building/river/shipyard",
+    "name": "Schiffswerft",
+    "size": [
+      3,
+      2
+    ],
+    "target_m": [
+      2.52,
+      1.7514,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.6804,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.6804,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_shipyard.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/river/shrine.glb",
+    "width": 1.409999966621399,
+    "height": 2.5350000858306885,
+    "depth": 1.6200000643730164,
+    "role": "shrine",
+    "culture": "river",
+    "triangles": 660,
+    "mesh_groups": 7,
+    "source": "asset_source/extra.gd",
+    "sha256": "4420c1ad493393cce83c825cb1bf84b0919db35ebb847b22119a5646c5c9de49",
+    "id": "building/river/shrine",
+    "name": "Kulturstätte",
+    "size": [
+      2,
+      2
+    ],
+    "target_m": [
+      1.68,
+      2.5663,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_shrine.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  },
+  {
+    "path": "assets_m8/river/storage.glb",
+    "width": 1.8899999856948853,
+    "height": 1.4239999055862427,
+    "depth": 1.6200000643730164,
+    "role": "storage",
+    "culture": "river",
+    "triangles": 696,
+    "mesh_groups": 8,
+    "source": "asset_source/extra.gd",
+    "sha256": "0ecf55e05f4fe86278082128fad26c3e2ab1fd7a065f92da63319e157f035ac9",
+    "id": "building/river/storage",
+    "name": "Warenlager",
+    "size": [
+      2,
+      2
+    ],
+    "target_m": [
+      1.68,
+      1.2658,
+      1.64
+    ],
+    "points": {
+      "Entrance": [
+        0,
+        0,
+        0.82
+      ],
+      "Work": [
+        -0.4536,
+        0,
+        0.574
+      ],
+      "Storage": [
+        0.4536,
+        0,
+        0.574
+      ]
+    },
+    "delivery": "river_storage.glb",
+    "triangle_limit": 30000,
+    "lod1_target": 10000
+  }
+]

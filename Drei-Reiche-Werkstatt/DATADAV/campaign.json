@@ -1,0 +1,14 @@
+{
+  "id": "first_winter",
+  "title": "Der erste Winter",
+  "culture": "alpine",
+  "size": 64,
+  "seed": 707,
+  "difficulty": "",
+  "chapter": "I · Eine neue Siedlung",
+  "speaker": "Mara, Siedlungsmeisterin",
+  "intro": "Der Wind wird kälter, und unser Lager braucht Bretter. Errichte ein Sägewerk, verbinde seine Flagge mit dem Haupthaus und lass die Träger vier Bretter ins Lager bringen. Ein Vorrat auf dem Papier baut kein Dach.",
+  "hint": "Holz aus dem Startvorrat reicht für den ersten Auftrag. Setze das Sägewerk auf einen gültigen Bauplatz und verbinde das Wegenetz. Die Baustoffe und das Holz werden tatsächlich geliefert.",
+  "outro": "Die Bretter sind angekommen. Unsere ersten Dächer können stehen. Der Winter ist noch fern, aber die Siedlung hat gelernt, sich selbst zu versorgen.",
+  "objective": {"building": "sawmill", "resource": "boards", "delivery_target": 1, "amount": 4}
+}

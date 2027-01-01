@@ -1,0 +1,50 @@
+=== Godot 4.8 Linux Headless ===
+4.8.stable.official.6b1d9928d
+=== native scene ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NATIVE_SCENE_OK 4096 tiles
+NATIVE_SCENE_OK highland 16384 tiles
+NATIVE_SCENE_OK river 16384 tiles
+=== synthetic input ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS magnify 1.25/.8 true zoom direction and cursor ground anchor <.002 world units
+PASS two-finger scroll, separate mouse wheel; duplicate same scroll ignored
+PASS plus/minus, keypad, text-entry protection and two actual UI buttons
+PASS 8–180 zoom bounds, camera reset and building rotation shortcut
+PASS identical M5 save format and project user-data namespace
+M5_1_TRACKPAD_PASS
+==== test_m1.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS 30 shared seeds × 3 cultures 64x64
+PASS 30 shared seeds × 3 cultures 128x128
+GENERATION_180_MAPS_MS 9646
+GENERATION_256_MS 456
+PASS shared corner lattice and equal six-neighbor distances
+PASS 500 deterministic placement cases: { "flag": 100, "small": 100, "medium": 100, "large": 100, "mine": 100 }
+PASS six rotations, unique footprints, valid entrance, class slope, water, ore discovery and bounds
+MESH64_REBUILD_MS 347
+PICK_RESULT 720/720 viewport [P: (0.0, 0.0), S: (1440.0, 900.0)]
+PASS actual camera projected center picking 720/720
+PASS six triangle interiors via ray
+MESH128_SETUP_AND_SCENE_MS 1550
+SIM_1000_TICKS_HQ_ONLY_MS 1
+MESH256_SETUP_AND_SCENE_MS 6823
+M1_HEX_PASS
+RC=0
+==== test_integration.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M2_INTEGRATION_PASS: player input building + road + split; paved mesh; two animated carriers; rain/wind on paved material; weather + economy restored
+RC=0
+==== test_m5.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS no garrison without actual recruit; weapon shield beer consumed and soldier delivered
+PASS player-selectable march, actual path, duel, failed attack, midfight reload 200 identical ticks
+PASS physically supplied coin promotion, successful capture, hostile territory changes to own
+PASS physical armory/brewery -> barracks -> occupied guardhut, zero starting finished goods or troops
+M5_MILITARY_PASS
+RC=0

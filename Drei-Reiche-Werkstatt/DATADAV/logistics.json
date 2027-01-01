@@ -1,0 +1,14 @@
+{
+  "local_cycles": 3,
+  "version": 1,
+  "flag_capacity": 8,
+  "local_ingress_reserve": 1,
+  "route_cache_limit": 4096,
+  "normal_capacity": 1,
+  "cultures": {
+    "alpine": {"dirt_speed": 1.6, "paved_speed": 2.1, "can_pave": true, "pave_units": 16, "animal_units": 28, "animal_capacity": 2, "animal_stock": 2, "animal_speed_factor": 0.94},
+    "highland": {"dirt_speed": 1.4, "paved_speed": 1.4, "can_pave": false, "pave_units": 16, "animal_units": 44, "animal_capacity": 2, "animal_stock": 1, "animal_speed_factor": 0.92},
+    "river": {"dirt_speed": 1.7, "paved_speed": 2.45, "can_pave": true, "pave_units": 16, "animal_units": 24, "animal_capacity": 3, "animal_stock": 2, "animal_speed_factor": 0.96}
+  },
+  "notes": "M2 provisional values. One unit per normal carrier, even paved. Animal capacity is total units on a carrier+animal team. Animals allocated from limited initial reserve at an endpoint after actual deliveries. No animal production before M4. Route cost = travel seconds per unit of capacity; no dynamic congestion cost yet."
+}

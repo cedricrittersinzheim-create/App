@@ -1,0 +1,162 @@
+[
+  {
+    "chapter": "II · Am Strom",
+    "title": "Wasser für die Höfe",
+    "culture": "river",
+    "size": 64,
+    "seed": 708,
+    "difficulty": "",
+    "speaker": "Nila",
+    "intro": "Der Fluss ist trüb. Wir brauchen sechs Krüge frisches Brunnenwasser im Lager.",
+    "hint": "Ein Brunnen auf freiem Land versorgt die Höfe. Verbinde die Fahne mit dem Hauptquartier.",
+    "outro": "Endlich können die Familien ihre Felder bestellen.",
+    "site": "Brunnen",
+    "goods": "Wasser",
+    "objective": {
+      "building": "well",
+      "resource": "water",
+      "amount": 6,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "III · Im Hochland",
+    "title": "Vorräte für den Pass",
+    "culture": "highland",
+    "size": 64,
+    "seed": 709,
+    "difficulty": "",
+    "speaker": "Eran",
+    "intro": "Am Pass warten die Händler. Liefere acht Einheiten Korn an das Hauptquartier.",
+    "hint": "Baue einen Hof mit Straßenanschluss. Halte den Transportweg frei.",
+    "outro": "Unsere Kornspeicher sind gefüllt. Der Weg über den Pass ist frei.",
+    "site": "Bauernhof",
+    "goods": "Korn",
+    "objective": {
+      "building": "farm",
+      "resource": "grain",
+      "amount": 8,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "IV · Die Holzbrücke",
+    "title": "Tragende Balken",
+    "culture": "highland",
+    "size": 64,
+    "seed": 710,
+    "difficulty": "",
+    "speaker": "Eran",
+    "intro": "Der Fluss hat die Brücke mitgerissen. Sechs Stämme reichen für den ersten Steg.",
+    "hint": "Stelle den Holzfäller nahe an einen Wald und halte den Weg ins Lager frei.",
+    "outro": "Die Boten überqueren wieder den Fluss. Sie bringen Kunde von einer neuen Siedlung.",
+    "site": "Holzfäller",
+    "goods": "Holz",
+    "objective": {
+      "building": "wood",
+      "resource": "wood",
+      "amount": 6,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "V · Das Lehmviertel",
+    "title": "Am Ufer",
+    "culture": "river",
+    "size": 64,
+    "seed": 711,
+    "difficulty": "",
+    "speaker": "Nila",
+    "intro": "Der Fluss hat feinen Lehm angeschwemmt. Wir brauchen vier Ladungen für die Mauern.",
+    "hint": "Suche einen Bauplatz am Wasser und schließe ihn an das Wegenetz an.",
+    "outro": "Der Lehm trocknet in den Formen. Die ersten Mauern stehen.",
+    "site": "Lehmgrube",
+    "goods": "Lehm",
+    "objective": {
+      "building": "clay",
+      "resource": "clay",
+      "amount": 4,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "VI · Das Tor",
+    "title": "Ein festes Fundament",
+    "culture": "alpine",
+    "size": 64,
+    "seed": 712,
+    "difficulty": "",
+    "speaker": "Mara",
+    "intro": "Die Dörfer haben sich auf einen Marktplatz geeinigt. Bring sechs Steine für das Tor.",
+    "hint": "Die Felsen müssen für die Arbeiter erreichbar sein. Halte Platz für einen Weg frei.",
+    "outro": "Das Tor steht. Hier treffen die Händler aller drei Reiche zusammen.",
+    "site": "Steinbruch",
+    "goods": "Stein",
+    "objective": {
+      "building": "quarry",
+      "resource": "stone",
+      "amount": 6,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "VII · Das neue Dorf",
+    "title": "Ein Dach für acht",
+    "culture": "alpine",
+    "size": 64,
+    "seed": 707,
+    "difficulty": "",
+    "speaker": "Mira",
+    "intro": "Acht Familien warten auf eine Bleibe. Verbinde das neue Haus und begleite ihren Einzug.",
+    "hint": "Acht Plätze belegen",
+    "outro": "Im Fenster brennt Licht. Das Dorf hat neue Nachbarn.",
+    "site": "Wohnhaus",
+    "goods": "Etappen",
+    "objective": {
+      "building": "house",
+      "resource": "",
+      "amount": 8,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "VIII · Vor dem Schnee",
+    "title": "Vorräte am Pass",
+    "culture": "highland",
+    "size": 64,
+    "seed": 707,
+    "difficulty": "",
+    "speaker": "Toran",
+    "intro": "Vor dem ersten Schneefall brauchen wir ein dezentrales Lager. Schließe es an das Wegenetz an.",
+    "hint": "Vier Stein und vier Bretter einlagern",
+    "outro": "Die Wagen können am Pass überwintern.",
+    "site": "Warenlager",
+    "goods": "Etappen",
+    "objective": {
+      "building": "storage",
+      "resource": "",
+      "amount": 8,
+      "delivery_target": 1
+    }
+  },
+  {
+    "chapter": "IX · Die Wache",
+    "title": "Ein Signal vom Turm",
+    "culture": "river",
+    "size": 64,
+    "seed": 707,
+    "difficulty": "",
+    "speaker": "Nila",
+    "intro": "Der Fluss ist still. Errichte einen Wachturm und lass eine Besatzung einziehen.",
+    "hint": "Eine Besatzung entsenden",
+    "outro": "Vom Ufer antwortet ein Licht. Die Straße ist sicher.",
+    "site": "Wachturm",
+    "goods": "Etappen",
+    "objective": {
+      "building": "tower",
+      "resource": "",
+      "amount": 1,
+      "delivery_target": 1
+    }
+  }
+]

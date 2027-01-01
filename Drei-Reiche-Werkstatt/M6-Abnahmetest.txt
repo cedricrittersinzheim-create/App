@@ -1,0 +1,163 @@
+=== Godot 4.8 Linux Headless ===
+4.8.stable.official.6b1d9928d
+=== native scene ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NATIVE_SCENE_OK 4096 tiles
+NATIVE_SCENE_OK highland 16384 tiles
+NATIVE_SCENE_OK river 16384 tiles
+==== test.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: terrain+mineral identical for all cultures at 128x128
+PASS: manual road delivery, sawmill construction and output { "boards": 60, "stone": 49, "wood": 0, "clay": 0, "brick": 10, "grain": 8, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 5, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 5, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 12, "saw": 4, "spade": 5, "tongs": 5 }
+PASS: farm, woodcutter, geologist { "boards": 84, "stone": 43, "wood": 0, "clay": 0, "brick": 10, "grain": 156, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 4, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 11, "saw": 4, "spade": 5, "tongs": 5 }
+MINE RESULT { "boards": 76, "stone": 35, "wood": 0, "clay": 0, "brick": 10, "grain": 563, "water": 8, "fish": 0, "tools": 15, "soldier": 4, "iron": 13, "coal": 17, "bars": 0, "axe": 4, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 9, "saw": 4, "spade": 5, "tongs": 5 }{ "id": 6, "type": "coal", "p": (18, 23), "rot": 0, "size": (1, 1), "flag": (18, 24), "done": true, "stock": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "requested": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "progress": 0, "occupied": false, "pending": {  }, "phase": 4, "phase_paid": false, "build_spent": { "stone": 4, "boards": 4 }, "builder": 0, &"waiting": { "fish": 1 }, &"graded_cells": 0, &"profession_tool": true, &"bound_tool": "pickaxe" }{ "id": 7, "type": "iron", "p": (20, 23), "rot": 2, "size": (1, 1), "flag": (19, 23), "done": true, "stock": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "requested": { "tools": 0, "stone": 0, "boards": 0, "fish": 0, "pickaxe": 0 }, "progress": 0, "occupied": false, "pending": {  }, "phase": 4, "phase_paid": false, "build_spent": { "stone": 4, "boards": 4 }, "builder": 0, &"waiting": { "fish": 1 }, &"graded_cells": 0, &"profession_tool": true, &"bound_tool": "pickaxe" }
+PASS: discovered ore, mine output and smelting { "boards": 72, "stone": 31, "wood": 0, "clay": 0, "brick": 10, "grain": 966, "water": 8, "fish": 0, "tools": 15, "soldier": 4, "iron": 0, "coal": 10, "bars": 12, "axe": 4, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 9, "saw": 4, "spade": 5, "tongs": 4 }
+PASS: disconnected building never completes
+PASS: river brickworks { "boards": 44, "stone": 49, "wood": 0, "clay": 19, "brick": 40, "grain": 8, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 5, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 5, "horn": 5, "knife": 5, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 4, "pickaxe": 12, "saw": 5, "spade": 5, "tongs": 5 }
+PASS: highland sheep wool { "boards": 38, "stone": 48, "wood": 10, "clay": 0, "brick": 10, "grain": 8, "water": 8, "fish": 12, "tools": 15, "soldier": 4, "iron": 3, "coal": 3, "bars": 0, "axe": 5, "bow": 5, "bucket": 5, "hammer": 5, "hoe": 4, "horn": 5, "knife": 4, "milltool": 5, "needle": 5, "net": 5, "oven_tool": 5, "pickaxe": 12, "saw": 5, "spade": 5, "tongs": 5, "sheep": 120, "wool": 23 }
+PASS: actual alpine mill + bakery + sawmill, pretzels delivered 20
+SIM_1000_TICKS_5_BUILDINGS_MS 386
+NATIVE_SIMULATION_PASS
+RC=0
+==== test_gameplay03.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: alpine traffic=40 paved=true one without animal, team cap=2
+PASS: highland traffic=56 paved=false one without animal, team cap=2
+PASS: river traffic=36 paved=true one without animal, team cap=3
+PASS animal, upgrade and unit identities preserved at split
+PASS downstream split reroutes single units still traveling upstream
+PASS split reverse=false carrier position + exact 2000-tick save/reload
+PASS split reverse=true carrier position + exact 2000-tick save/reload
+PASS physical one-unit soldier garrison and territory
+GAMEPLAY03_M2_PASS
+RC=0
+==== test_integration.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M2_INTEGRATION_PASS: player input building + road + split; paved mesh; two animated carriers; rain/wind on paved material; weather + economy restored
+RC=0
+==== test_m2.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS full flag 8/8; actual reservation and waiting carrier, admission refused; wrong destination rejected
+PASS resume full-flag bottleneck; 14/14 unique final receipts, bidirectional, no overflow
+PASS weighted A* picks longer faster animal route, cache hit, upgrade + split invalidation
+BENCH 1000 sections, 999 real units, route admissions ms=560 200 ticks ms=462 receipts=28 cache hits=11368 searches=999
+PASS actual visual state: last animal, two individual loads, queued flag stacks
+M2_LOGISTICS_PASS
+RC=0
+==== test_m1.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS 30 shared seeds × 3 cultures 64x64
+PASS 30 shared seeds × 3 cultures 128x128
+GENERATION_180_MAPS_MS 10885
+GENERATION_256_MS 547
+PASS shared corner lattice and equal six-neighbor distances
+PASS 500 deterministic placement cases: { "flag": 100, "small": 100, "medium": 100, "large": 100, "mine": 100 }
+PASS six rotations, unique footprints, valid entrance, class slope, water, ore discovery and bounds
+MESH64_REBUILD_MS 394
+PICK_RESULT 720/720 viewport [P: (0.0, 0.0), S: (1440.0, 900.0)]
+PASS actual camera projected center picking 720/720
+PASS six triangle interiors via ray
+MESH128_SETUP_AND_SCENE_MS 1618
+SIM_1000_TICKS_HQ_ONLY_MS 1
+MESH256_SETUP_AND_SCENE_MS 6116
+M1_HEX_PASS
+RC=0
+==== test_nature05.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NATURE DENSITY 1 batches=16 instances=428 triangles=212766
+NATURE DENSITY 0 batches=13 instances=214 triangles=54904
+NATURE DENSITY 2 batches=16 instances=783 triangles=236644
+NATURE05_PASS visual LOD, independent density, seed, wind/rain, unchanged game state
+RC=0
+==== test_detail05.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+DETAIL05_PASS: all four native imported buildings, animated rotor, rebuild phase preservation and effects toggle
+RC=0
+==== test_m3.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS exact budget split 113 catalogue entries
+PASS disconnected / no tools / missing foundation inventory prevent advancement
+PASS real inventory, exact phase consumption and reusable tool return; mid-build reload identical 100 ticks
+PASS finite wood: one tree yields precisely two delivered wood; stops depleted
+PASS finite stone output 4, exhausted rock cleared
+PASS delayed forester sapling maturity and real tree growth
+M3_CONSTRUCTION_PASS
+RC=0
+==== test_m4.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS farm cannot produce without delivered hoe, actual matching tool bound
+PASS food chain farm-mill-bakery, pig-butcher, well-brewery; actual recipe ledger
+PASS sequential geology, four finite ores exactly 4 each, no mining without real food
+PASS metal chain smelter, matching toolmaker, weapons/shields, gold coins
+PASS full final store blocks real carrier; resumes; 500 ticks after reload equal
+M4_INDUSTRY_PASS
+RC=0
+==== test_m5.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS no garrison without actual recruit; weapon shield beer consumed and soldier delivered
+PASS player-selectable march, actual path, duel, failed attack, midfight reload 200 identical ticks
+PASS physically supplied coin promotion, successful capture, hostile territory changes to own
+PASS physical armory/brewery -> barracks -> occupied guardhut, zero starting finished goods or troops
+M5_MILITARY_PASS
+RC=0
+==== test_trackpad.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS magnify 1.25/.8 true zoom direction and cursor ground anchor <.002 world units
+PASS two-finger scroll, separate mouse wheel; duplicate same scroll ignored
+PASS plus/minus, keypad, text-entry protection and two actual UI buttons
+PASS 8–180 zoom bounds, camera reset and building rotation shortcut
+PASS new M6 save format and isolated user-data namespace
+M5_1_TRACKPAD_PASS
+RC=0
+==== test_ai_visual.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M6_BATTLE_VISUAL_PASS cross-owner marching, duel, fog and removal
+M6_VISUAL_PASS visible HQ, actual construction, road, borders, carrier cargo; fog hides all opponent geometry
+RC=0
+==== test_build_overlay.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS overlay legal exact class and all visible witnesses: 204
+PASS road preview genuine next edge and real dirt-carrier speed: Weg: 1 Kanten · 0.6 s Laufzeit (Träger)
+PASS mode/rotation/revision refresh and hidden on inspect
+PASS alpine rotation 2, 246 markers; refresh+verify 54 ms
+PASS highland rotation 2, 246 markers; refresh+verify 50 ms
+PASS river rotation 2, 246 markers; refresh+verify 50 ms
+PASS build_overlay
+RC=0
+==== test_m6_roads.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS arbitrary 8-edge clicked road stays one carrier by default; Shift adds midpoint and 2 carriers
+RC=0
+==== test_m6_conflict.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS two real built towers and two actual supplied soldiers, rank coin, cross-owner march, capture and deterministic mid-march replay
+RC=0
+==== test_m6.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS three difficulty reaction frequencies at 45s [2, 4, 11] with ordinary starting stocks
+AI_PROGRESS 0 buildings=1
+AI_PROGRESS 4000 buildings=11
+AI_PROGRESS 8000 buildings=15
+AI_PROGRESS 12000 buildings=19
+PASS autonomous AI constructed and produced full economy -> actual recruit, buildings=20 receipts=468 shared exhausted/changed cells=23 time_ms=8742
+PASS two-owner save/load 500 deterministic subsequent ticks
+PASS actual main-scene save/load AI visual entrypoint
+M6_AI_PASS
+RC=0

@@ -1,0 +1,102 @@
+{
+  "difficulties": {
+    "easy": {
+      "interval": 18,
+      "max_sites": 1,
+      "max_buildings": 18,
+      "attack_check": 45,
+      "aggression": false
+    },
+    "normal": {
+      "interval": 9,
+      "max_sites": 2,
+      "max_buildings": 25,
+      "attack_check": 25,
+      "aggression": true
+    },
+    "hard": {
+      "interval": 4,
+      "max_sites": 3,
+      "max_buildings": 32,
+      "attack_check": 12,
+      "aggression": true
+    }
+  },
+  "plans": {
+    "alpine": [
+      "wood",
+      "sawmill",
+      "quarry",
+      "forester",
+      "farm",
+      "well",
+      "fish",
+      "mill",
+      "bakery",
+      "brewery",
+      "geo",
+      "iron",
+      "coal",
+      "smelter",
+      "smith",
+      "armory",
+      "barracks",
+      "tower",
+      "gold",
+      "mint",
+      "graniteMine",
+      "fortress"
+    ],
+    "highland": [
+      "wood",
+      "sawmill",
+      "quarry",
+      "forester",
+      "farm",
+      "well",
+      "fish",
+      "mill",
+      "bakery",
+      "distillery",
+      "sheep",
+      "shepherd",
+      "weaver",
+      "geo",
+      "iron",
+      "coal",
+      "smelter",
+      "smith",
+      "armory",
+      "barracks",
+      "tower",
+      "gold",
+      "mint",
+      "graniteMine",
+      "fortress"
+    ],
+    "river": [
+      "wood",
+      "clay",
+      "quarry",
+      "brickworks",
+      "well",
+      "farm",
+      "fish",
+      "bakery",
+      "dairy",
+      "cheese",
+      "geo",
+      "iron",
+      "coal",
+      "smelter",
+      "smith",
+      "armory",
+      "barracks",
+      "tower",
+      "gold",
+      "mint",
+      "graniteMine",
+      "fortress"
+    ]
+  }
+}

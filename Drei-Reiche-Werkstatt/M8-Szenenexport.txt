@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SNAPSHOT_SCENE_PASS alpine buildings=22 roads=21
+WEATHER_WORKERS_PASS alpine states=3 carriers=21
+SNAPSHOT_SCENE_PASS highland buildings=3 roads=2
+WEATHER_WORKERS_PASS highland states=3 carriers=2
+SNAPSHOT_SCENE_PASS river buildings=3 roads=2
+WEATHER_WORKERS_PASS river states=3 carriers=2
+LANDSCAPE_EXPORT_OK

@@ -1,0 +1,100 @@
+{
+  "starter_tools": {
+    "axe": 5,
+    "bow": 5,
+    "bucket": 5,
+    "hammer": 5,
+    "hoe": 5,
+    "horn": 5,
+    "knife": 5,
+    "milltool": 5,
+    "needle": 5,
+    "net": 5,
+    "oven_tool": 5,
+    "pickaxe": 12,
+    "saw": 5,
+    "spade": 5,
+    "tongs": 5
+  },
+  "labor_capacity": 64,
+  "food_preference": [
+    "fish",
+    "bread",
+    "pretzel",
+    "meat",
+    "preserved",
+    "cheese"
+  ],
+  "hq_storage_per_resource": 4096,
+  "building_storage_per_resource": 64,
+  "survey_seconds_per_hex": 0.35,
+  "start": {
+    "boards": 44,
+    "stone": 52,
+    "wood": 10,
+    "clay": 0,
+    "brick": 10,
+    "grain": 8,
+    "water": 8,
+    "fish": 12,
+    "tools": 15,
+    "iron": 3,
+    "coal": 3,
+    "bars": 0
+  },
+  "regional": {
+    "river": {
+      "clay": 44
+    }
+  },
+  "residents_per_home": 8,
+  "growth_ticks": 100,
+  "tool_floor": 2,
+  "timber": {
+    "alpine": "boards",
+    "highland": "boards",
+    "river": "wood"
+  },
+  "ship_timber": 6,
+  "ship_iron": 1,
+  "ship_seconds": 15,
+  "expedition": 6,
+  "freight": 3,
+  "palisade": 2,
+  "blessing_ticks": 1200,
+  "peace_ticks": 1800,
+  "trade_ticks": 600,
+  "depot_target": 4,
+  "storage_goals": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "trade_grain": 3,
+  "trade_stone": 2,
+  "peace_coins": 2,
+  "season_seconds": 600,
+  "autosave_ticks": 3000,
+  "stall_ticks": 300,
+  "ore_deposit": 70,
+  "offerings": {
+    "bless": {
+      "resource": "grain",
+      "amount": 3,
+      "label": "Korn"
+    },
+    "bless_gem": {
+      "resource": "gemstone",
+      "amount": 1,
+      "label": "Edelstein"
+    },
+    "bless_hide": {
+      "resource": "hide",
+      "amount": 3,
+      "label": "Felle",
+      "culture": "alpine"
+    }
+  },
+  "sawmill_walk_seconds": 1.25
+}

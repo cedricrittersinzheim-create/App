@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.save
+__pycache__/
+*.part
+/Drei-Reiche-Werkstatt/lieferung.zip
+/Werkstatt-Vorschau-131/*.dmg
+/Werkstatt-Vorschau-131/*.pkg

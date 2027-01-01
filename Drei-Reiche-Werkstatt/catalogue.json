@@ -1,0 +1,2970 @@
+{
+  "alpine": {
+    "hq": {
+      "name": "Haupthaus",
+      "group": "Basis",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {},
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Ausgangslager und Zentrum des ersten Territoriums.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 4096,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "wood": {
+      "name": "Holzfäller",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 2
+      },
+      "input": {},
+      "output": {
+        "wood": 2
+      },
+      "cycle": 8,
+      "description": "Fällt Bäume im Umkreis und liefert Holz.",
+      "enabled": true,
+      "profession": "Holzfäller",
+      "tool": "axe",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "forester": {
+      "name": "Förster",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 1
+      },
+      "input": {},
+      "output": {},
+      "cycle": 12,
+      "description": "Pflanzt in der Umgebung neue Bäume.",
+      "enabled": true,
+      "profession": "Förster",
+      "tool": "spade",
+      "radius": 3,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "sawmill": {
+      "name": "Sägewerk",
+      "group": "Grundstoffe",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "wood": 1
+      },
+      "output": {
+        "boards": 2
+      },
+      "cycle": 7,
+      "description": "Verarbeitet Holz zu Brettern.",
+      "enabled": true,
+      "profession": "Säger",
+      "tool": "saw",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 120
+    },
+    "quarry": {
+      "name": "Steinbruch",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {},
+      "output": {
+        "stone": 2
+      },
+      "cycle": 10,
+      "description": "Gewinnt Stein aus sichtbaren Felsen.",
+      "enabled": true,
+      "profession": "Steinmetz",
+      "tool": "pickaxe",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 90
+    },
+    "fish": {
+      "name": "Fischer",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 1
+      },
+      "input": {},
+      "output": {
+        "fish": 2
+      },
+      "cycle": 8,
+      "description": "Fängt Fische in nahen Gewässern.",
+      "enabled": true,
+      "profession": "Fischer",
+      "tool": "net",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "farm": {
+      "name": "Bauernhof",
+      "group": "Nahrung",
+      "size": [
+        2,
+        3
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {},
+      "output": {
+        "grain": 4
+      },
+      "cycle": 12,
+      "description": "Erntet Getreide; im Flussreich benötigt er Wasser.",
+      "enabled": true,
+      "profession": "Bauer",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 5,
+      "productivity": 100
+    },
+    "well": {
+      "name": "Brunnen",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 3
+      },
+      "input": {},
+      "output": {
+        "water": 3
+      },
+      "cycle": 8,
+      "description": "Versorgt die Landwirtschaft mit Wasser.",
+      "enabled": true,
+      "profession": "Brunnenmeister",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "mill": {
+      "name": "Mühle",
+      "group": "Nahrung",
+      "size": [
+        1,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 2
+      },
+      "input": {
+        "grain": 2
+      },
+      "output": {
+        "flour": 2
+      },
+      "cycle": 8,
+      "description": "Mahlwerk für Getreide.",
+      "enabled": true,
+      "profession": "Müller",
+      "tool": "milltool",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "bakery": {
+      "name": "Brezelbäckerei",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "flour": 1
+      },
+      "output": {
+        "pretzel": 2
+      },
+      "cycle": 8,
+      "description": "Alpenbund: Brezeln aus Mehl; Hochland: Brot aus Mehl; Flussreich: Brot direkt aus Getreide und Wasser.",
+      "enabled": true,
+      "profession": "Bäcker",
+      "tool": "oven_tool",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "brewery": {
+      "name": "Brauerei",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "grain": 1,
+        "water": 1
+      },
+      "output": {
+        "beer": 2
+      },
+      "cycle": 10,
+      "description": "Bier für die Kasernen.",
+      "enabled": true,
+      "profession": "Brauer",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "pig": {
+      "name": "Schweinehof",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "grain": 2
+      },
+      "output": {
+        "pig_live": 2
+      },
+      "cycle": 12,
+      "description": "Schweinezucht liefert Fleisch für die Versorgung.",
+      "enabled": true,
+      "profession": "Schweinezüchter",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "geo": {
+      "name": "Geologenzelt",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 1
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Erkundet die Bodenschätze im Umkreis von vier Feldern.",
+      "enabled": true,
+      "profession": "Geologe",
+      "tool": "pickaxe",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100,
+      "survey_seconds": 0.35
+    },
+    "coal": {
+      "name": "Kohlebergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "coal": 2
+      },
+      "cycle": 10,
+      "description": "Benötigt ein erkundetes Kohlevorkommen und Proviant.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "iron": {
+      "name": "Eisenbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "iron": 2
+      },
+      "cycle": 10,
+      "description": "Benötigt ein erkundetes Eisenerzvorkommen und Proviant.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "gold": {
+      "name": "Goldbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "gold": 1
+      },
+      "cycle": 12,
+      "description": "Gold für Münzen und Beförderungen.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "smelter": {
+      "name": "Eisenschmelze",
+      "group": "Bergbau",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "iron": 2,
+        "coal": 1
+      },
+      "output": {
+        "bars": 2
+      },
+      "cycle": 10,
+      "description": "Verhüttet Eisenerz mit Kohle.",
+      "enabled": true,
+      "profession": "Schmelzer",
+      "tool": "tongs",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "smith": {
+      "name": "Werkzeugschmiede",
+      "group": "Bergbau",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "bars": 1,
+        "boards": 1
+      },
+      "output": {
+        "tools": 1
+      },
+      "cycle": 10,
+      "description": "Erweitert den Vorrat an Standardwerkzeugen.",
+      "enabled": true,
+      "profession": "Werkzeugmacher",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100,
+      "tool_choices": [
+        "axe",
+        "bow",
+        "bucket",
+        "hammer",
+        "hoe",
+        "horn",
+        "knife",
+        "milltool",
+        "needle",
+        "net",
+        "oven_tool",
+        "pickaxe",
+        "saw",
+        "spade",
+        "tongs"
+      ]
+    },
+    "armory": {
+      "name": "Waffenschmiede",
+      "group": "Militär",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "bars": 1,
+        "boards": 1
+      },
+      "output": {
+        "weapons": 1,
+        "shield": 1
+      },
+      "cycle": 10,
+      "description": "Fiktive Ausrüstung zur Ausbildung von Soldaten.",
+      "enabled": true,
+      "profession": "Waffenschmied",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "mint": {
+      "name": "Münzprägerei",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 4
+      },
+      "input": {
+        "gold": 1,
+        "coal": 1
+      },
+      "output": {
+        "coins": 2
+      },
+      "cycle": 9,
+      "description": "Goldmünzen für die Truppen.",
+      "enabled": true,
+      "profession": "Münzmeister",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "barracks": {
+      "name": "Kaserne",
+      "group": "Militär",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 5,
+        "stone": 5
+      },
+      "input": {
+        "weapons": 1,
+        "beer": 1,
+        "shield": 1
+      },
+      "output": {
+        "soldier": 1
+      },
+      "cycle": 10,
+      "description": "Wehrdienst: Waffen und Kulturwaren erforderlich.",
+      "enabled": true,
+      "profession": "Ausbilder",
+      "tool": "horn",
+      "radius": 0,
+      "storage": 12,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "tower": {
+      "name": "Wachturm",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 5
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Nach Besetzung durch einen Soldaten wächst das Gebiet.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "house": {
+      "name": "Wohnhaus",
+      "group": "Siedlung",
+      "size": [
+        1,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Acht Plätze für neue Fachkräfte bei Straßenanschluss.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shrine": {
+      "name": "Kulturstätte",
+      "group": "Siedlung",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Drei Korn für einen zeitweiligen Produktionssegen.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "graniteMine": {
+      "name": "Granitbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "granite": 2
+      },
+      "cycle": 11,
+      "description": "Gewinnt Granit für feste Bauten.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "saltMine": {
+      "name": "Salzbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "salt": 2
+      },
+      "cycle": 11,
+      "description": "Salz für die Pökelei.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "gemMine": {
+      "name": "Edelsteinbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 5
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "gemstone": 1
+      },
+      "cycle": 14,
+      "description": "Edelsteine für das Kultopfer.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "hunter": {
+      "name": "Jägerhütte",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 2
+      },
+      "input": {},
+      "output": {
+        "meat": 2,
+        "hide": 1
+      },
+      "cycle": 13,
+      "description": "Nutzen Wild in nahen Waldgebieten. Fleisch und Häute.",
+      "enabled": true,
+      "profession": "Jäger",
+      "tool": "bow",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "curing": {
+      "name": "Pökelei",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 3
+      },
+      "input": {
+        "meat": 1,
+        "salt": 1
+      },
+      "output": {
+        "preserved": 2
+      },
+      "cycle": 10,
+      "description": "Salz konserviert Fleisch für Bergarbeiter.",
+      "enabled": true,
+      "profession": "Pökler",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "oxstable": {
+      "name": "Ochsenstall",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "grain": 2,
+        "water": 1
+      },
+      "output": {
+        "ox": 1
+      },
+      "cycle": 16,
+      "description": "Ochsen werden einem viel genutzten Straßenabschnitt zugeteilt; verdoppelte Last.",
+      "enabled": true,
+      "profession": "Viehzüchter",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "crossbow": {
+      "name": "Armbrustmacher",
+      "group": "Militär",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "boards": 2,
+        "bars": 1
+      },
+      "output": {
+        "weapons": 1
+      },
+      "cycle": 11,
+      "description": "Steuert Armbrüste zum allgemeinen Waffenvorrat bei. Unterschiedliche Kampfeinheiten folgen.",
+      "enabled": true,
+      "profession": "Bogenbauer",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "guardhut": {
+      "name": "Wachhütte",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Kleine Besatzung erweitert Besitz und Sicht.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "fortress": {
+      "name": "Festung",
+      "group": "Militär",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "boards": 6,
+        "stone": 10,
+        "granite": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Großer Vorposten mit drei Soldaten, erfordert Granit.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "scouttower": {
+      "name": "Spähturm",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Ein Soldat erweitert die Sicht deutlich, beansprucht selbst kein neues Land.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "storage": {
+      "name": "Warenlager",
+      "group": "Siedlung",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 5,
+        "stone": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Versorgt nahe Baustellen mit Brettern und Stein.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "port": {
+      "name": "Hafen",
+      "group": "Küste",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "boards": 8,
+        "stone": 6
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Schiffe für Erkundung und Warenverkehr entsenden.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shipyard": {
+      "name": "Schiffswerft",
+      "group": "Küste",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "boards": 6,
+        "stone": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Baut ein Segelschiff aus sechs Brettern und einem Eisen.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "butcher": {
+      "name": "Metzgerei",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "pig_live": 1
+      },
+      "output": {
+        "meat": 2
+      },
+      "cycle": 9,
+      "description": "Verarbeitet physisch angelieferte Schweine zu Fleisch.",
+      "enabled": true,
+      "profession": "Metzger",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    }
+  },
+  "highland": {
+    "hq": {
+      "name": "Haupthaus",
+      "group": "Basis",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {},
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Ausgangslager und Zentrum des ersten Territoriums.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 4096,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "wood": {
+      "name": "Holzfäller",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 2
+      },
+      "input": {},
+      "output": {
+        "wood": 2
+      },
+      "cycle": 8,
+      "description": "Fällt Bäume im Umkreis und liefert Holz.",
+      "enabled": true,
+      "profession": "Holzfäller",
+      "tool": "axe",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 95
+    },
+    "forester": {
+      "name": "Förster",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 1
+      },
+      "input": {},
+      "output": {},
+      "cycle": 12,
+      "description": "Pflanzt in der Umgebung neue Bäume.",
+      "enabled": true,
+      "profession": "Förster",
+      "tool": "spade",
+      "radius": 3,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "sawmill": {
+      "name": "Sägewerk",
+      "group": "Grundstoffe",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "wood": 1
+      },
+      "output": {
+        "boards": 2
+      },
+      "cycle": 7,
+      "description": "Verarbeitet Holz zu Brettern.",
+      "enabled": true,
+      "profession": "Säger",
+      "tool": "saw",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 90
+    },
+    "quarry": {
+      "name": "Steinbruch",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {},
+      "output": {
+        "stone": 2
+      },
+      "cycle": 10,
+      "description": "Gewinnt Stein aus sichtbaren Felsen.",
+      "enabled": true,
+      "profession": "Steinmetz",
+      "tool": "pickaxe",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 120
+    },
+    "fish": {
+      "name": "Fischer",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 1
+      },
+      "input": {},
+      "output": {
+        "fish": 2
+      },
+      "cycle": 8,
+      "description": "Fängt Fische in nahen Gewässern.",
+      "enabled": true,
+      "profession": "Fischer",
+      "tool": "net",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "farm": {
+      "name": "Bauernhof",
+      "group": "Nahrung",
+      "size": [
+        2,
+        3
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {},
+      "output": {
+        "grain": 4
+      },
+      "cycle": 12,
+      "description": "Erntet Getreide; im Flussreich benötigt er Wasser.",
+      "enabled": true,
+      "profession": "Bauer",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 5,
+      "productivity": 100
+    },
+    "well": {
+      "name": "Brunnen",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 3
+      },
+      "input": {},
+      "output": {
+        "water": 3
+      },
+      "cycle": 8,
+      "description": "Versorgt die Landwirtschaft mit Wasser.",
+      "enabled": true,
+      "profession": "Brunnenmeister",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "mill": {
+      "name": "Mühle",
+      "group": "Nahrung",
+      "size": [
+        1,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 2
+      },
+      "input": {
+        "grain": 2
+      },
+      "output": {
+        "flour": 2
+      },
+      "cycle": 8,
+      "description": "Mahlwerk für Getreide.",
+      "enabled": true,
+      "profession": "Müller",
+      "tool": "milltool",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "bakery": {
+      "name": "Bäckerei",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "flour": 1
+      },
+      "output": {
+        "bread": 2
+      },
+      "cycle": 8,
+      "description": "Alpenbund: Brezeln aus Mehl; Hochland: Brot aus Mehl; Flussreich: Brot direkt aus Getreide und Wasser.",
+      "enabled": true,
+      "profession": "Bäcker",
+      "tool": "oven_tool",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "pig": {
+      "name": "Schweinehof",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "grain": 2
+      },
+      "output": {
+        "pig_live": 2
+      },
+      "cycle": 12,
+      "description": "Schweinezucht liefert Fleisch für die Versorgung.",
+      "enabled": true,
+      "profession": "Schweinezüchter",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "distillery": {
+      "name": "Brennerei",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 3
+      },
+      "input": {
+        "grain": 1,
+        "water": 1
+      },
+      "output": {
+        "whisky": 2
+      },
+      "cycle": 11,
+      "description": "Whisky für die Garnison.",
+      "enabled": true,
+      "profession": "Brenner",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "sheep": {
+      "name": "Schafzucht",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 2
+      },
+      "input": {},
+      "output": {
+        "sheep": 2
+      },
+      "cycle": 11,
+      "description": "Schafe für den Schäfer und die Wollkette.",
+      "enabled": true,
+      "profession": "Schäfer",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "weaver": {
+      "name": "Weberei",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "wool": 1
+      },
+      "output": {
+        "kilt": 2
+      },
+      "cycle": 8,
+      "description": "Fertigt Kilts zur Rekrutierung.",
+      "enabled": true,
+      "profession": "Weber",
+      "tool": "needle",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "geo": {
+      "name": "Geologenzelt",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 1
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Erkundet die Bodenschätze im Umkreis von vier Feldern.",
+      "enabled": true,
+      "profession": "Geologe",
+      "tool": "pickaxe",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100,
+      "survey_seconds": 0.35
+    },
+    "coal": {
+      "name": "Kohlebergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "coal": 2
+      },
+      "cycle": 10,
+      "description": "Benötigt ein erkundetes Kohlevorkommen und Proviant.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "iron": {
+      "name": "Eisenbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "iron": 2
+      },
+      "cycle": 10,
+      "description": "Benötigt ein erkundetes Eisenerzvorkommen und Proviant.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "gold": {
+      "name": "Goldbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "gold": 1
+      },
+      "cycle": 12,
+      "description": "Gold für Münzen und Beförderungen.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 110
+    },
+    "smelter": {
+      "name": "Eisenschmelze",
+      "group": "Bergbau",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "iron": 2,
+        "coal": 1
+      },
+      "output": {
+        "bars": 2
+      },
+      "cycle": 10,
+      "description": "Verhüttet Eisenerz mit Kohle.",
+      "enabled": true,
+      "profession": "Schmelzer",
+      "tool": "tongs",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "smith": {
+      "name": "Werkzeugschmiede",
+      "group": "Bergbau",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "bars": 1,
+        "boards": 1
+      },
+      "output": {
+        "tools": 1
+      },
+      "cycle": 10,
+      "description": "Erweitert den Vorrat an Standardwerkzeugen.",
+      "enabled": true,
+      "profession": "Werkzeugmacher",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100,
+      "tool_choices": [
+        "axe",
+        "bow",
+        "bucket",
+        "hammer",
+        "hoe",
+        "horn",
+        "knife",
+        "milltool",
+        "needle",
+        "net",
+        "oven_tool",
+        "pickaxe",
+        "saw",
+        "spade",
+        "tongs"
+      ]
+    },
+    "armory": {
+      "name": "Waffenschmiede",
+      "group": "Militär",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {
+        "bars": 1,
+        "boards": 1
+      },
+      "output": {
+        "weapons": 1,
+        "shield": 1
+      },
+      "cycle": 10,
+      "description": "Fiktive Ausrüstung zur Ausbildung von Soldaten.",
+      "enabled": true,
+      "profession": "Waffenschmied",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "mint": {
+      "name": "Münzprägerei",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 4
+      },
+      "input": {
+        "gold": 1,
+        "coal": 1
+      },
+      "output": {
+        "coins": 2
+      },
+      "cycle": 9,
+      "description": "Goldmünzen für die Truppen.",
+      "enabled": true,
+      "profession": "Münzmeister",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "barracks": {
+      "name": "Kaserne",
+      "group": "Militär",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 5,
+        "stone": 5
+      },
+      "input": {
+        "weapons": 1,
+        "whisky": 1,
+        "kilt": 1,
+        "shield": 1
+      },
+      "output": {
+        "soldier": 1
+      },
+      "cycle": 10,
+      "description": "Wehrdienst: Waffen und Kulturwaren erforderlich.",
+      "enabled": true,
+      "profession": "Ausbilder",
+      "tool": "horn",
+      "radius": 0,
+      "storage": 12,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "tower": {
+      "name": "Wachturm",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 5
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Nach Besetzung durch einen Soldaten wächst das Gebiet.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "house": {
+      "name": "Wohnhaus",
+      "group": "Siedlung",
+      "size": [
+        1,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Acht Plätze für neue Fachkräfte bei Straßenanschluss.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shrine": {
+      "name": "Kulturstätte",
+      "group": "Siedlung",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Drei Korn für einen zeitweiligen Produktionssegen.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "graniteMine": {
+      "name": "Granitbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "granite": 2
+      },
+      "cycle": 11,
+      "description": "Gewinnt Granit für feste Bauten.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "saltMine": {
+      "name": "Salzbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "salt": 2
+      },
+      "cycle": 11,
+      "description": "Salz für die Pökelei.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "gemMine": {
+      "name": "Edelsteinbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 5
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "gemstone": 1
+      },
+      "cycle": 14,
+      "description": "Edelsteine für das Kultopfer.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "curing": {
+      "name": "Pökelei",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 3
+      },
+      "input": {
+        "meat": 1,
+        "salt": 1
+      },
+      "output": {
+        "preserved": 2
+      },
+      "cycle": 10,
+      "description": "Salz konserviert Fleisch für Bergarbeiter.",
+      "enabled": true,
+      "profession": "Pökler",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shepherd": {
+      "name": "Schäfer",
+      "group": "Kulturwaren",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 2
+      },
+      "input": {
+        "sheep": 1
+      },
+      "output": {
+        "wool": 3
+      },
+      "cycle": 9,
+      "description": "Verwandelt den Schafbestand in Wollvorräte.",
+      "enabled": true,
+      "profession": "Scherer",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "guardhut": {
+      "name": "Wachhütte",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 2,
+        "stone": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Kleine Besatzung erweitert Besitz und Sicht.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "fortress": {
+      "name": "Festung",
+      "group": "Militär",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "boards": 6,
+        "stone": 10,
+        "granite": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Großer Vorposten mit drei Soldaten, erfordert Granit.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "scouttower": {
+      "name": "Spähturm",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "boards": 4,
+        "stone": 3
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Ein Soldat erweitert die Sicht deutlich, beansprucht selbst kein neues Land.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "storage": {
+      "name": "Warenlager",
+      "group": "Siedlung",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 5,
+        "stone": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Versorgt nahe Baustellen mit Brettern und Stein.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "port": {
+      "name": "Hafen",
+      "group": "Küste",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "boards": 8,
+        "stone": 6
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Schiffe für Erkundung und Warenverkehr entsenden.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shipyard": {
+      "name": "Schiffswerft",
+      "group": "Küste",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "boards": 6,
+        "stone": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Baut ein Segelschiff aus sechs Brettern und einem Eisen.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "butcher": {
+      "name": "Metzgerei",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "boards": 3,
+        "stone": 2
+      },
+      "input": {
+        "pig_live": 1
+      },
+      "output": {
+        "meat": 2
+      },
+      "cycle": 9,
+      "description": "Verarbeitet physisch angelieferte Schweine zu Fleisch.",
+      "enabled": true,
+      "profession": "Metzger",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    }
+  },
+  "river": {
+    "hq": {
+      "name": "Haupthaus",
+      "group": "Basis",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {},
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Ausgangslager und Zentrum des ersten Territoriums.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 4096,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "wood": {
+      "name": "Holzfäller",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 2
+      },
+      "input": {},
+      "output": {
+        "wood": 2
+      },
+      "cycle": 8,
+      "description": "Fällt Bäume im Umkreis und liefert Holz.",
+      "enabled": true,
+      "profession": "Holzfäller",
+      "tool": "axe",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 95
+    },
+    "quarry": {
+      "name": "Steinbruch",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 3
+      },
+      "input": {},
+      "output": {
+        "stone": 2
+      },
+      "cycle": 10,
+      "description": "Gewinnt Stein aus sichtbaren Felsen.",
+      "enabled": true,
+      "profession": "Steinmetz",
+      "tool": "pickaxe",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 90
+    },
+    "clay": {
+      "name": "Lehmgrube",
+      "group": "Grundstoffe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 1
+      },
+      "input": {},
+      "output": {
+        "clay": 2
+      },
+      "cycle": 8,
+      "description": "Fördert Lehm aus dem Flussboden.",
+      "enabled": true,
+      "profession": "Lehmstecher",
+      "tool": "spade",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 120
+    },
+    "fish": {
+      "name": "Fischer",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 1,
+        "clay": 2
+      },
+      "input": {},
+      "output": {
+        "fish": 2
+      },
+      "cycle": 8,
+      "description": "Fängt Fische in nahen Gewässern.",
+      "enabled": true,
+      "profession": "Fischer",
+      "tool": "net",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "farm": {
+      "name": "Bauernhof",
+      "group": "Nahrung",
+      "size": [
+        2,
+        3
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 4
+      },
+      "input": {
+        "water": 1
+      },
+      "output": {
+        "grain": 4
+      },
+      "cycle": 12,
+      "description": "Erntet Getreide; im Flussreich benötigt er Wasser.",
+      "enabled": true,
+      "profession": "Bauer",
+      "tool": "hoe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 5,
+      "productivity": 100
+    },
+    "well": {
+      "name": "Brunnen",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 2
+      },
+      "input": {},
+      "output": {
+        "water": 3
+      },
+      "cycle": 8,
+      "description": "Versorgt die Landwirtschaft mit Wasser.",
+      "enabled": true,
+      "profession": "Brunnenmeister",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 120
+    },
+    "bakery": {
+      "name": "Bäckerei",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 3
+      },
+      "input": {
+        "grain": 2,
+        "water": 1
+      },
+      "output": {
+        "bread": 2
+      },
+      "cycle": 8,
+      "description": "Alpenbund: Brezeln aus Mehl; Hochland: Brot aus Mehl; Flussreich: Brot direkt aus Getreide und Wasser.",
+      "enabled": true,
+      "profession": "Bäcker",
+      "tool": "oven_tool",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "dairy": {
+      "name": "Ziegenhof",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 3
+      },
+      "input": {
+        "grain": 1
+      },
+      "output": {
+        "milk": 3
+      },
+      "cycle": 10,
+      "description": "Getreide füttert Ziegen für Milch und Käse.",
+      "enabled": true,
+      "profession": "Melker",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "cheese": {
+      "name": "Käserei",
+      "group": "Kulturwaren",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 3
+      },
+      "input": {
+        "milk": 1
+      },
+      "output": {
+        "cheese": 2
+      },
+      "cycle": 8,
+      "description": "Verarbeitet Milch zu Käse.",
+      "enabled": true,
+      "profession": "Käser",
+      "tool": "bucket",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "geo": {
+      "name": "Geologenzelt",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 1,
+        "clay": 2
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Erkundet die Bodenschätze im Umkreis von vier Feldern.",
+      "enabled": true,
+      "profession": "Geologe",
+      "tool": "pickaxe",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100,
+      "survey_seconds": 0.35
+    },
+    "coal": {
+      "name": "Kohlebergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "coal": 2
+      },
+      "cycle": 10,
+      "description": "Benötigt ein erkundetes Kohlevorkommen und Proviant.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "iron": {
+      "name": "Eisenbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "iron": 2
+      },
+      "cycle": 10,
+      "description": "Benötigt ein erkundetes Eisenerzvorkommen und Proviant.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "gold": {
+      "name": "Goldbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "gold": 1
+      },
+      "cycle": 12,
+      "description": "Gold für Münzen und Beförderungen.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "smelter": {
+      "name": "Eisenschmelze",
+      "group": "Bergbau",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 3,
+        "brick": 1
+      },
+      "input": {
+        "iron": 2,
+        "coal": 1
+      },
+      "output": {
+        "bars": 2
+      },
+      "cycle": 10,
+      "description": "Verhüttet Eisenerz mit Kohle.",
+      "enabled": true,
+      "profession": "Schmelzer",
+      "tool": "tongs",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "smith": {
+      "name": "Werkzeugschmiede",
+      "group": "Bergbau",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 4
+      },
+      "input": {
+        "bars": 1,
+        "wood": 1
+      },
+      "output": {
+        "tools": 1
+      },
+      "cycle": 10,
+      "description": "Erweitert den Vorrat an Standardwerkzeugen.",
+      "enabled": true,
+      "profession": "Werkzeugmacher",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100,
+      "tool_choices": [
+        "axe",
+        "bow",
+        "bucket",
+        "hammer",
+        "hoe",
+        "horn",
+        "knife",
+        "milltool",
+        "needle",
+        "net",
+        "oven_tool",
+        "pickaxe",
+        "saw",
+        "spade",
+        "tongs"
+      ]
+    },
+    "armory": {
+      "name": "Waffenschmiede",
+      "group": "Militär",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 3,
+        "brick": 1
+      },
+      "input": {
+        "bars": 1,
+        "wood": 1
+      },
+      "output": {
+        "weapons": 1,
+        "shield": 1
+      },
+      "cycle": 10,
+      "description": "Fiktive Ausrüstung zur Ausbildung von Soldaten.",
+      "enabled": true,
+      "profession": "Waffenschmied",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "mint": {
+      "name": "Münzprägerei",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 2,
+        "brick": 1
+      },
+      "input": {
+        "gold": 1,
+        "coal": 1
+      },
+      "output": {
+        "coins": 2
+      },
+      "cycle": 9,
+      "description": "Goldmünzen für die Truppen.",
+      "enabled": true,
+      "profession": "Münzmeister",
+      "tool": "hammer",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "barracks": {
+      "name": "Kaserne",
+      "group": "Militär",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "stone": 5,
+        "clay": 4,
+        "brick": 1
+      },
+      "input": {
+        "weapons": 1,
+        "milk": 1,
+        "shield": 1
+      },
+      "output": {
+        "soldier": 1
+      },
+      "cycle": 10,
+      "description": "Wehrdienst: Waffen und Kulturwaren erforderlich.",
+      "enabled": true,
+      "profession": "Ausbilder",
+      "tool": "horn",
+      "radius": 0,
+      "storage": 12,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "tower": {
+      "name": "Wachturm",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 5,
+        "clay": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Nach Besetzung durch einen Soldaten wächst das Gebiet.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "house": {
+      "name": "Wohnhaus",
+      "group": "Siedlung",
+      "size": [
+        1,
+        2
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Acht Plätze für neue Fachkräfte bei Straßenanschluss.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shrine": {
+      "name": "Kulturstätte",
+      "group": "Siedlung",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 3,
+        "brick": 1
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Drei Korn für einen zeitweiligen Produktionssegen.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "graniteMine": {
+      "name": "Granitbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "granite": 2
+      },
+      "cycle": 11,
+      "description": "Gewinnt Granit für feste Bauten.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "saltMine": {
+      "name": "Salzbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "salt": 2
+      },
+      "cycle": 11,
+      "description": "Salz für die Pökelei.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "gemMine": {
+      "name": "Edelsteinbergwerk",
+      "group": "Bergbau",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 5,
+        "clay": 4
+      },
+      "input": {
+        "food": 1
+      },
+      "output": {
+        "gemstone": 1
+      },
+      "cycle": 14,
+      "description": "Edelsteine für das Kultopfer.",
+      "enabled": true,
+      "profession": "Bergmann",
+      "tool": "pickaxe",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "hunter": {
+      "name": "Jägerhütte",
+      "group": "Nahrung",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 2
+      },
+      "input": {},
+      "output": {
+        "meat": 2,
+        "hide": 1
+      },
+      "cycle": 13,
+      "description": "Nutzen Wild in nahen Waldgebieten. Fleisch und Häute.",
+      "enabled": true,
+      "profession": "Jäger",
+      "tool": "bow",
+      "radius": 4,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "curing": {
+      "name": "Pökelei",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 3
+      },
+      "input": {
+        "meat": 1,
+        "salt": 1
+      },
+      "output": {
+        "preserved": 2
+      },
+      "cycle": 10,
+      "description": "Salz konserviert Fleisch für Bergarbeiter.",
+      "enabled": true,
+      "profession": "Pökler",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "brickworks": {
+      "name": "Ziegelbrennerei",
+      "group": "Grundstoffe",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 3
+      },
+      "input": {
+        "clay": 2,
+        "wood": 1
+      },
+      "output": {
+        "brick": 3
+      },
+      "cycle": 10,
+      "description": "Brennt Lehm zu Ziegeln für größere Bauten.",
+      "enabled": true,
+      "profession": "Ziegler",
+      "tool": "oven_tool",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 115
+    },
+    "tannery": {
+      "name": "Gerberei",
+      "group": "Kulturwaren",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 3
+      },
+      "input": {
+        "hide": 1,
+        "water": 1
+      },
+      "output": {
+        "leather": 2
+      },
+      "cycle": 10,
+      "description": "Häute und Wasser ergeben Leder.",
+      "enabled": true,
+      "profession": "Gerber",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "bowmaker": {
+      "name": "Bogenmacher",
+      "group": "Militär",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 3
+      },
+      "input": {
+        "wood": 2,
+        "leather": 1
+      },
+      "output": {
+        "weapons": 1
+      },
+      "cycle": 11,
+      "description": "Bögen werden als Waffen zur Rekrutierung geliefert. Fernkämpfer folgen.",
+      "enabled": true,
+      "profession": "Bogenbauer",
+      "tool": "knife",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "irrigation": {
+      "name": "Bewässerungsstation",
+      "group": "Nahrung",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "stone": 2,
+        "clay": 3
+      },
+      "input": {},
+      "output": {
+        "water": 5
+      },
+      "cycle": 9,
+      "description": "Liefert Wasser aus nahen Gewässern an die Felder.",
+      "enabled": true,
+      "profession": "Wasserbauer",
+      "tool": "spade",
+      "radius": 5,
+      "storage": 64,
+      "output_storage": 6,
+      "productivity": 120
+    },
+    "guardhut": {
+      "name": "Wachhütte",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 2
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Kleine Besatzung erweitert Besitz und Sicht.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "fortress": {
+      "name": "Festung",
+      "group": "Militär",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "stone": 10,
+        "granite": 3,
+        "clay": 4,
+        "brick": 2
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Großer Vorposten mit drei Soldaten, erfordert Granit.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "scouttower": {
+      "name": "Spähturm",
+      "group": "Militär",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 3,
+        "clay": 4
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Ein Soldat erweitert die Sicht deutlich, beansprucht selbst kein neues Land.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "storage": {
+      "name": "Warenlager",
+      "group": "Siedlung",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 5
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Versorgt nahe Baustellen mit Brettern und Stein.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "port": {
+      "name": "Hafen",
+      "group": "Küste",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "stone": 6,
+        "clay": 8
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Schiffe für Erkundung und Warenverkehr entsenden.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    },
+    "shipyard": {
+      "name": "Schiffswerft",
+      "group": "Küste",
+      "size": [
+        3,
+        2
+      ],
+      "cost": {
+        "stone": 4,
+        "clay": 6
+      },
+      "input": {},
+      "output": {},
+      "cycle": 0,
+      "description": "Baut ein Segelschiff aus sechs Brettern und einem Eisen.",
+      "enabled": true,
+      "profession": "",
+      "tool": "",
+      "radius": 0,
+      "storage": 64,
+      "output_storage": 4,
+      "productivity": 100
+    }
+  }
+}

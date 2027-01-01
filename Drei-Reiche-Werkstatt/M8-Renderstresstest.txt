@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M8_STRESS_SCENE: 1000 actor setup 522 ms, 200 models 13 ms. Synthetic; no gameplay/save mutation.

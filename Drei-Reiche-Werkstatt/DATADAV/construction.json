@@ -1,0 +1,54 @@
+{
+  "salvage_fraction": 0.5,
+  "builder_tool": "hammer",
+  "tool_count": 1,
+  "phases": [
+    {
+      "name": "Planieren",
+      "seconds": 1.5,
+      "materials": {}
+    },
+    {
+      "name": "Fundament",
+      "seconds": 2.5,
+      "materials": {
+        "stone": 0.65,
+        "clay": 0.5,
+        "brick": 0.5
+      }
+    },
+    {
+      "name": "Gerüst",
+      "seconds": 2.0,
+      "materials": {
+        "boards": 0.5,
+        "wood": 0.5
+      }
+    },
+    {
+      "name": "Rohbau",
+      "seconds": 3.0,
+      "materials": "remainder"
+    }
+  ],
+  "forestry": {
+    "radius": 4,
+    "plant_radius": 3,
+    "growth_seconds": 30.0,
+    "wood_per_tree": 2,
+    "self_replant": [
+      "river"
+    ]
+  },
+  "quarry": {
+    "radius": 4,
+    "capacity": 48
+  },
+  "professions": {
+    "wood": "Holzfäller",
+    "forester": "Förster",
+    "sawmill": "Säger",
+    "quarry": "Steinmetz"
+  },
+  "confirm_ms": 3500
+}
