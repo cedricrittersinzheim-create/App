@@ -228,7 +228,8 @@ func _process(dt):
 		r.message=""
 	if s.simulation_ticks-saved_tick>=int(s.industry.autosave_ticks):
 		saved_tick=s.simulation_ticks
-		if not save_safe("user://slot0.save"):g.status.text="Automatisches Speichern fehlgeschlagen"
+		if save_safe("user://slot0.save"):g.status.text="Automatisch gespeichert"
+		else:g.status.text="Automatisches Speichern fehlgeschlagen"
 	if r.result!="" and not r.get("ack",false):
 		g.current_speed=0.
 		show_page(2)

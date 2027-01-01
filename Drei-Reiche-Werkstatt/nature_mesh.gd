@@ -20,18 +20,23 @@ func tri(a:Vector3,b:Vector3,c:Vector3,color:Color):
 		st.add_vertex(v)
 
 func tube(a:Vector3,b:Vector3,ra:float,rb:float,sides:int,color:Color):
+	var s_count:=maxi(sides,8) if sides>=6 else sides
 	var d:Vector3=(b-a).normalized()
 	var ref:=Vector3.UP if absf(d.dot(Vector3.UP))<.95 else Vector3.RIGHT
 	var u:=d.cross(ref).normalized()
 	var v:=d.cross(u).normalized()
-	for i in range(sides):
-		var angle:=TAU*i/sides
-		var next:=TAU*(i+1)/sides
+	var slope:float=(ra-rb)/maxf(a.distance_to(b),.001)
+	for i in range(s_count):
+		var angle:=TAU*i/s_count
+		var next:=TAU*(i+1)/s_count
 		var q:Vector3=u*cos(angle)+v*sin(angle)
 		var r:Vector3=u*cos(next)+v*sin(next)
-		var col:Color=color.lightened(shade_rng.randf_range(-.10,.10))
-		tri(a+q*ra,b+q*rb,b+r*rb,col)
-		tri(a+q*ra,b+r*rb,a+r*ra,col)
+		var nq:Vector3=(q+d*slope).normalized()
+		var nr:Vector3=(r+d*slope).normalized()
+		var col:Color=color.lightened(shade_rng.randf_range(-.06,.06))
+		var p0:=a+q*ra;var p1:=b+q*rb;var p2:=b+r*rb;var p3:=a+r*ra
+		for item in [[p0,nq],[p1,nq],[p2,nr],[p0,nq],[p2,nr],[p3,nr]]:
+			st.set_normal(item[1]);st.set_color(col);st.add_vertex(item[0])
 
 # Flattened, irregular needles on an outward/upturned branch. Two lobes on each side.
 func bough(a:Vector3,b:Vector3,w:float,depth:float,col:Color):
@@ -135,9 +140,9 @@ func deciduous(variant:int,leaves:bool)->ArrayMesh:
 		# Both leaf and trunk passes consume exactly the same shape randoms.
 		var crown:=Vector3(rng.randf_range(.19,.28),rng.randf_range(.20,.32),rng.randf_range(.19,.28))
 		if not leaves:tube(origin,tip,.035,.01,5,Color("#7c654b"))
-		else:cluster(tip,crown,Color("#c6dac0").lerp(Color("#e1d5a5"),.20 if form==1 else .0),5 if simple else 9,3 if simple else 6)
+		else:cluster(tip,crown,Color("#c6dac0").lerp(Color("#e1d5a5"),.20 if form==1 else .0),7 if simple else 12,5 if simple else 8)
 		if leaves and not simple:crown_sprays(tip,crown)
-	if leaves:cluster(Vector3.UP*h+lean,Vector3(.28,.28,.26),Color("#e0eccc"),5 if simple else 9,3 if simple else 6)
+	if leaves:cluster(Vector3.UP*h+lean,Vector3(.28,.28,.26),Color("#e0eccc"),7 if simple else 12,5 if simple else 8)
 	return st.commit()
 
 func shrub(variant:int)->ArrayMesh:
@@ -145,7 +150,7 @@ func shrub(variant:int)->ArrayMesh:
 	for i in range(6):
 		var dir:=Vector3(cos(i*2.4),0,sin(i*2.4))
 		var center:=dir*rng.randf_range(.05,.17)+Vector3.UP*rng.randf_range(.10,.18)
-		cluster(center,Vector3(.12,.12,.12),Color("#c4d6aa"),5,3)
+		cluster(center,Vector3(.12,.12,.12),Color("#c4d6aa"),8,5)
 	return st.commit()
 
 func grass(variant:int)->ArrayMesh:

@@ -29,16 +29,16 @@ func shared_shape(kind:String)->Mesh:
 	if kind=="box":
 		mesh=BoxMesh.new()
 	elif kind=="cylinder":
-		var cyl:=CylinderMesh.new();cyl.top_radius=.5;cyl.bottom_radius=.5;cyl.height=1.;cyl.radial_segments=10;mesh=cyl
+		var cyl:=CylinderMesh.new();cyl.top_radius=.5;cyl.bottom_radius=.5;cyl.height=1.;cyl.radial_segments=16;cyl.rings=2;mesh=cyl
 	else:
-		var sphere:=SphereMesh.new();sphere.radius=.5;sphere.height=1.;sphere.radial_segments=12;sphere.rings=6;mesh=sphere
+		var sphere:=SphereMesh.new();sphere.radius=.5;sphere.height=1.;sphere.radial_segments=18;sphere.rings=10;mesh=sphere
 	shared_meshes[kind]=mesh
 	return mesh
 
 func material(color:Color)->StandardMaterial3D:
 	var key:=color.to_html(true)
 	if shared_materials.has(key):return shared_materials[key]
-	var m:=StandardMaterial3D.new();m.albedo_color=color.darkened(.12);m.roughness=.9
+	var m:=StandardMaterial3D.new();m.albedo_color=color.darkened(.08);m.roughness=.78;m.metallic_specular=.36;m.diffuse_mode=BaseMaterial3D.DIFFUSE_BURLEY;m.rim_enabled=true;m.rim=.16;m.rim_tint=.35
 	shared_materials[key]=m
 	return m
 

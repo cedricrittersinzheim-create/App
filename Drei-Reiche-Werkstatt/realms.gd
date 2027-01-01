@@ -41,6 +41,7 @@ static func tick(s):
 			r.ships+=1
 			r.message="Ein Segler ist bereit."
 	if not r.voyage.is_empty():sail(s,r)
+	preload("res://endless.gd").tick(s)
 static func supply(s,b,res:String,n:int)->int:
 	if b.type=="storage" or res not in ["boards","stone"]:return 0
 	var sent:=0

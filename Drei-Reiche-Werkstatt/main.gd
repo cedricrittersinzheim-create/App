@@ -114,11 +114,13 @@ func _ready():
 	var env := Environment.new()
 	env.background_mode = Environment.BG_COLOR
 	env.background_color = Color("#bfcac3")
-	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	env.ambient_light_color = Color("#c5d6e4")
-	env.ambient_light_energy = 0.68
-	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
-	env.tonemap_exposure=1.0
+	env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
+	env.ambient_light_color = Color("#d8e3dc")
+	env.ambient_light_sky_contribution = 0.65
+	env.ambient_light_energy = 0.72
+	env.tonemap_mode = Environment.TONE_MAPPER_AGX
+	env.tonemap_exposure = 1.06
+	env.tonemap_white = 6.0
 	var we := WorldEnvironment.new()
 	we.environment=env
 	add_child(we)
@@ -127,9 +129,15 @@ func _ready():
 	sun.light_energy=1.65
 	sun.light_color=Color("#ffe3b5")
 	sun.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
-	sun.shadow_blur=1.8
+	sun.directional_shadow_blend_splits=true
+	sun.directional_shadow_split_1=0.12
+	sun.directional_shadow_split_2=0.28
+	sun.directional_shadow_split_3=0.55
+	sun.shadow_bias=0.03
+	sun.shadow_normal_bias=1.25
+	sun.shadow_blur=1.65
 	sun.shadow_enabled=true
-	sun.directional_shadow_max_distance=60
+	sun.directional_shadow_max_distance=95
 	add_child(sun)
 	add_child(weather)
 	weather.setup(env,sun)
@@ -508,7 +516,14 @@ func reset_world(c:String,s:int,n:int,initialize:bool=true,ai_level:String="",or
 func save_current_world(path:String="user://drei_reiche_m8_visual.save")->bool:
 	return sim.save_game(path,{"weather_mode":weather.mode,"hour":weather.hour,"elapsed":weather.elapsed,"strength":weather.strength,"rain":weather.rain,"wetness":weather.wetness,"cloud":weather.cloud,"effects":weather.effects,"camera_focus":focus,"yaw":yaw,"zoom":zoom,"opponent":rival_controller.state(),"menu_m7":menu_m7.state() if is_instance_valid(menu_m7) else {}})
 
-func load_saved_world(path:String="user://drei_reiche_m8_visual.save"):
+func load_saved_world(path:String=""):
+	if path=="":
+		var primary:="user://drei_reiche_m8_visual.save"
+		var auto:="user://slot0.save"
+		var has_p:=FileAccess.file_exists(primary)
+		var has_a:=FileAccess.file_exists(auto)
+		if has_a and (not has_p or FileAccess.get_modified_time(auto)>FileAccess.get_modified_time(primary)):path=auto
+		else:path=primary
 	var loaded=Sim.new()
 	if not loaded.load_game(path):
 		status.text="Kein gültiger Spielstand gefunden"
@@ -1497,6 +1512,7 @@ func _process(dt:float):
 			if r.state.begins_with("waiting"):waiting+=1
 		stock_label.text+="\nFlaggenwaren %d · Rückstau %d · freie Lasttiere %d"%[queued,waiting,sim.animals_available]
 		if rival_controller.active:stock_label.text+="\n"+("LAN · Gegenreich" if rival_controller.guest_controlled else "KI aktiv · "+str(rival_controller.difficulty))+" · Erkunden für Feinddaten"
+		if preload("res://endless.gd").is_enabled(sim):stock_label.text+="\nEndlosspiel · Stufe %d"%int(preload("res://realms.gd").state(sim).get("endless_tier",0))
 		stock_label.text+="\nAngriffe %d · Eroberungen %d"%( [sim.battles.size(),sim.battle_history.filter(func(b):return b.result=="capture").size()] )
 		stock_label.text+="\nBauarbeiter %d/%d · Hämmer frei %d"%[sim.crew.size(),sim.builder_capacity(),sim.stock.get("hammer",0)]
 	if not menu_open and not (is_instance_valid(hud_m8) and is_instance_valid(hud_m8.gallery)):

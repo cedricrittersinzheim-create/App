@@ -21,4 +21,6 @@ void fragment(){float detail=sin(leaf.x*58.+sin(leaf.y*83.)+leaf.z*14.)*sin(leaf
  float light=mix(.54,.91,smoothstep(.18,1.8,leaf.y));
  ALBEDO=tint.rgb*(1.-rain*.13-cloudiness*.09)*(layer>.5?light:.8)*vec3(.89,.82,.67)*(1.+detail*.19);
  if(winter){float cap=smoothstep(.09,.69,dot(NORMAL,VIEW_MATRIX[1].xyz)+detail*.22);ALBEDO=mix(ALBEDO,vec3(.50,.55,.63),cap*.84);}
- ROUGHNESS=mix(.85,.62,rain);}
+ ROUGHNESS=mix(.78,.52,rain);
+ SPECULAR=0.35;
+ BACKLIGHT=vec3(0.28,0.34,0.14)*(1.-cloudiness*.55);}
