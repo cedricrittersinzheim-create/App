@@ -2,8 +2,8 @@ extends Node3D
 const Hex = preload("res://hex_grid.gd")
 const Worker = preload("res://worker.gd")
 
-const WALK_SPEED := 2.8
-const RUN_SPEED := 5.2
+const WALK_SPEED := 1.45
+const RUN_SPEED := 2.85
 const INTERACT_RANGE := 1.85
 const BUILD_RANGE := 2.25
 const INTERACT_COOLDOWN := 0.55
@@ -38,7 +38,7 @@ var world_pos := Vector3.ZERO
 var facing_dir := Vector3(0.0, 0.0, 1.0)
 var cam_yaw := deg_to_rad(38.0)
 var cam_pitch := 0.46
-var cam_distance := 5.2
+var cam_distance := 1.85
 var cam_pivot := Vector3.ZERO
 
 var saved_yaw := deg_to_rad(38.0)
@@ -127,20 +127,11 @@ func build_visual():
 	var worker = Worker.new()
 	if worker != null and worker.has_method("setup"):
 		add_child(worker)
+		worker.set_appearance(0)
 		worker.setup(sim.culture, tunic)
+		worker.set_profession("player")
 		worker.lod_override = 1
-		# Add a golden heraldic shoulder mantle so the player stands out clearly.
-		if worker.torso != null:
-			var cloak := MeshInstance3D.new()
-			var box := BoxMesh.new()
-			box.size = Vector3(0.31, 0.08, 0.24)
-			cloak.mesh = box
-			var mat := StandardMaterial3D.new()
-			mat.albedo_color = Color("#e3bc5a")
-			mat.roughness = 0.55
-			cloak.material_override = mat
-			cloak.position = Vector3(0.0, 0.27, -0.02)
-			worker.torso.add_child(cloak)
+		worker.update_lod()
 		actor = worker
 		return
 	# Fallback primitive if Worker could not be constructed.
@@ -183,8 +174,8 @@ func enter(spawn_cell: Vector2i = Vector2i(-1, -1)) -> bool:
 		if "camera" in game:
 			camera = game.camera
 	cam_pitch = 0.46
-	cam_distance = 5.2
-	cam_pivot = world_pos + Vector3(0.0, 0.85, 0.0)
+	cam_distance = 1.85
+	cam_pivot = world_pos + Vector3(0.0, 0.30, 0.0)
 	build_visual()
 	if is_instance_valid(actor):
 		actor.position = world_pos
@@ -232,6 +223,8 @@ func step_movement(move_input: Vector2, running: bool, dt: float) -> Vector3:
 		var wish_dir := (right * inp.x + forward * inp.y).normalized()
 		var speed := RUN_SPEED if running else WALK_SPEED
 		var delta := wish_dir * speed * dt
+		if is_instance_valid(actor):
+			actor.running = running
 		var from_cell := current_cell()
 		var candidate := Vector3(world_pos.x + delta.x, 0.0, world_pos.z + delta.z)
 		if can_stand_at(candidate, from_cell):
@@ -269,7 +262,7 @@ func update_visual_pose(dt: float, speed: float):
 func update_camera(dt: float):
 	if camera == null:
 		return
-	var target_pivot := world_pos + Vector3(0.0, 0.85, 0.0)
+	var target_pivot := world_pos + Vector3(0.0, 0.30, 0.0)
 	var blend := 1.0 if dt >= 0.99 else 1.0 - exp(-dt * 10.0)
 	cam_pivot = cam_pivot.lerp(target_pivot, blend)
 	var offset := Vector3(

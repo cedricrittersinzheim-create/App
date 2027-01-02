@@ -960,6 +960,7 @@ def main():
             center_and_ground(b)
             out_p = os.path.join(out_root, entry["culture"], f"{entry['role']}.glb")
             export_glb(b, out_p)
+            apply_human_door_scale(out_p, entry)
             tris = sum(len(p.vertices) - 2 for o in bpy.context.scene.objects if o.type == "MESH" for p in o.data.polygons)
             print(f"SAMPLE_BUILT {entry['culture']}/{entry['role']} tris={tris} -> {out_p}")
         return
@@ -990,6 +991,12 @@ def main():
                     c_leg += 1
         print(f"PHOTOREAL_LEGACY_DONE count={c_leg}")
 
+def apply_human_door_scale(path, entry):
+    sys.path.insert(0, os.path.join(PROJ_DIR, "tools"))
+    import building_door_scale
+    return building_door_scale.adjust(path, entry)
+
+
 if __name__ == "__main__":
     main()
     if "--all" in sys.argv:
@@ -1001,11 +1008,18 @@ if __name__ == "__main__":
         for building in shared_building_textures.building_files(PROJ_DIR):
             shared_building_textures.convert(building)
             shared_building_textures.finalize(building)
+        import building_door_scale
+        with open(manifest_path, encoding="utf-8") as f:
+            scale_entries = json.load(f)
+        for e in scale_entries:
+            for building in (os.path.join(PROJ_DIR, e["path"]),
+                             os.path.join(PROJ_DIR, "assets", e["culture"], e["role"] + ".glb")):
+                if os.path.exists(building):
+                    building_door_scale.adjust(building, e)
         with open(manifest_path, encoding="utf-8") as f:
             entries = json.load(f)
         for entry in entries:
-            with open(os.path.join(PROJ_DIR, entry["path"]), "rb") as f:
-                entry["sha256"] = hashlib.sha256(f.read()).hexdigest()
+            building_door_scale.update_entry(os.path.join(PROJ_DIR, entry["path"]), entry)
         with open(manifest_path, "w", encoding="utf-8") as f:
             json.dump(entries, f, indent=2, ensure_ascii=False)
             f.write(chr(10))

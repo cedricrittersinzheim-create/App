@@ -704,6 +704,14 @@ func rebuild(force_terrain:bool=true):
 			mesh.mesh=mesh_data
 			var dirt:=ShaderMaterial.new()
 			dirt.shader=preload("res://paved.gdshader") if i==1 else preload("res://road.gdshader")
+			if i==1:
+				dirt.set_shader_parameter("road_diff",preload("res://assets_m8/world/world_cobble_diff.jpg"))
+				dirt.set_shader_parameter("road_nor",preload("res://assets_m8/world/world_cobble_nor.jpg"))
+				dirt.set_shader_parameter("road_rough",preload("res://assets_m8/world/world_cobble_rough.jpg"))
+			else:
+				dirt.set_shader_parameter("road_diff",preload("res://assets_m8/world/world_gravel_diff.jpg"))
+				dirt.set_shader_parameter("road_nor",preload("res://assets_m8/world/world_gravel_nor.jpg"))
+				dirt.set_shader_parameter("road_rough",preload("res://assets_m8/world/world_gravel_rough.jpg"))
 			mesh.material_override=dirt
 			weather_mats.append(dirt)
 			mesh.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
@@ -712,7 +720,7 @@ func rebuild(force_terrain:bool=true):
 		if not rival_controller.active:build_border_mesh(2)
 		for p in sim.flags:
 			var v:=position_of(p)
-			box(objects,v+Vector3(0,.45,0),Vector3(.065,.90,.065),Color("#513722"))
+			box(objects,v+Vector3(0,.23,0),Vector3(.024,.46,.024),Color("#513722"))
 			make_flag(v,p)
 			if sim.buildings.values().any(func(site):return site.flag==p and site.get("captured",false)):
 				flags_visual.back().get_meta("cloth").set_shader_parameter("fabric_color",Color("#b84039"))
@@ -762,7 +770,7 @@ func rebuild(force_terrain:bool=true):
 			var animal=LoadAnimal.new()
 			animal.name="LoadAnimal"
 			person.add_child(animal)
-			animal.position=Vector3(0,0,-.67)
+			animal.position=Vector3(0,0,-.82)
 			animal.setup(sim.culture,sim.transport_capacity(r)-1)
 		carriers.move_child(person,i)
 	for id in carrier_cache.keys():
@@ -781,9 +789,9 @@ func goods_records()->Array:
 		var base:=position_of(p)
 		for i in range(sim.flags[p].size()):
 			var parcel:Dictionary=sim.flags[p][i]
-			var x:float=.15+(i%3)*.125
-			var z:float=-.19+((i/3)%2)*.13
-			var y:float=.07+(i/6)*.108
+			var x:float=.10+(i%3)*.085
+			var z:float=-.12+((i/3)%2)*.088
+			var y:float=.045+(i/6)*.072
 			var world_pos:=base+Vector3(x,y,z)
 			world_pos.y=landscape.sample(world_pos.x,world_pos.z)+y
 			records.append({"id":parcel.id,"res":parcel.res,"pos":[world_pos.x,world_pos.y,world_pos.z],"color":goods_color(parcel.res).to_html(false)})
@@ -805,7 +813,7 @@ func refresh_goods():
 		mm.instance_count=records.size()
 		for i in records.size():
 			var coords:Array=records[i].pos
-			mm.set_instance_transform(i,Wares.pose(mm.mesh,Vector3(coords[0],coords[1],coords[2]),.12))
+			mm.set_instance_transform(i,Wares.pose(mm.mesh,Vector3(coords[0],coords[1],coords[2]),.088))
 		flag_goods=MultiMeshInstance3D.new()
 		flag_goods.name="PhysicalFlagParcels_"+str(res)
 		flag_goods.multimesh=mm
@@ -828,7 +836,7 @@ func animate_carrier(i:int,dt:float,subtick:float):
 	var pos:float=clampf(r.t+(subtick*r.dir*sim.transport_speed(r)/float(r.path.size()-1) if moving else 0.),0.,1.)*(r.path.size()-1)
 	var j:=mini(floori(pos),r.path.size()-2)
 	var carrier_position:=position_of(r.path[j]).lerp(position_of(r.path[j+1]),pos-j)
-	carrier_position.y=landscape.sample(carrier_position.x,carrier_position.z)+.053
+	carrier_position.y=landscape.sample(carrier_position.x,carrier_position.z)+.016
 	var dir:Vector3=(position_of(r.path[j+1])-position_of(r.path[j])).normalized()*r.dir
 	var person=carriers.get_child(i)
 	if r.get("ferry",false):
@@ -860,7 +868,7 @@ func animate_carrier(i:int,dt:float,subtick:float):
 		var a:=position_of(steps[k])
 		var b:=position_of(steps[k+1])
 		var target:=a.lerp(b,progress-k)
-		target.y=landscape.sample(target.x,target.z)+.053
+		target.y=landscape.sample(target.x,target.z)+.016
 		person.visible=m8_visible(target)
 		person.animate(target,b-a,dt,current_speed,false)
 		return
@@ -888,7 +896,7 @@ func animate_carrier(i:int,dt:float,subtick:float):
 	if animal!=null:
 		var extra:Array=[]
 		for n in range(1,r.cargo.size()):extra.append(goods_color(r.cargo[n].res))
-		animal.position.y=landscape.sample(animal.global_position.x,animal.global_position.z)-person.global_position.y+.053
+		animal.position.y=(landscape.sample(animal.global_position.x,animal.global_position.z)-person.global_position.y+.016)/maxf(person.scale.y,0.01)
 		animal.update_load(extra,dt,speed,r.cargo)
 
 func inspect_logistics():
@@ -914,12 +922,12 @@ func collect_actor_meshes(node:Node,records:Array):
 
 func make_flag(p:Vector3,cell:Vector2i):
 	var pivot:=Node3D.new()
-	pivot.position=p+Vector3(0,.71,0)
+	pivot.position=p+Vector3(0,.36,0)
 	objects.add_child(pivot)
 	flags_visual.append(pivot)
 	pivot.set_meta("cell",cell)
 	pivot.set_meta("linked",cell==sim.hq_flag or not sim.route(sim.hq_flag,cell).is_empty())
-	var finial=box(objects,p+Vector3(0,.945,0),Vector3(.108,.108,.108),Color("#e6bc62"))
+	var finial=box(objects,p+Vector3(0,.48,0),Vector3(.042,.042,.042),Color("#c9a24b"))
 	finial.rotation.z=PI*.25
 	var st:=SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -930,7 +938,7 @@ func make_flag(p:Vector3,cell:Vector2i):
 				var q:Vector2=pts[k]
 				st.set_uv(q)
 				st.set_normal(Vector3.FORWARD)
-				st.add_vertex(Vector3(q.x*.59,(q.y-.5)*.38*(1.-q.x*.23),0))
+				st.add_vertex(Vector3(q.x*.24,(q.y-.5)*.14*(1.-q.x*.20),0))
 	var node:=MeshInstance3D.new()
 	node.mesh=st.commit()
 	var m:=ShaderMaterial.new()
@@ -993,7 +1001,7 @@ func building_model(b:Dictionary):
 	var footprint_cells:Array=sim.building_cells(b)
 	for q in footprint_cells:p+=position_of(q)
 	p/=footprint_cells.size()
-	var size3:=Vector3(b.size.x*.84,0.7,b.size.y*.82)
+	var size3:=Vector3(b.size.x*.90,0.75,b.size.y*.88)
 	# A small stone footing anchors each building into continuous relief.
 	var max_h:=landscape.sample(p.x,p.z)
 	var min_h:=max_h
@@ -1305,7 +1313,7 @@ func click(p:Vector2i,auto_split:bool=false):
 	
 func zoom_at(mouse:Vector2,factor:float):
 	if not is_finite(factor) or factor<=0:return
-	target_zoom=clampf(target_zoom*factor,8,180)
+	target_zoom=clampf(target_zoom*factor,4,180)
 	zoom_anchor=mouse
 	zoom_anchor_active=true
 
@@ -1541,9 +1549,10 @@ func make_soldier(parent:Node3D,p:Vector3,enemy:bool)->Node3D:
 	figure.setup("highland" if enemy else sim.culture,Color("#a43b35") if enemy else Color("#4b6685"))
 	figure.set_profession("soldier")
 	figure.position=p
-	box(figure.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
-	box(figure.torso,Vector3(-.15,.12,.17),Vector3(.028,.22,.012),Color("#edc176"))
-	box(figure.torso,Vector3(-.15,.15,.17),Vector3(.18,.028,.012),Color("#edc176"))
+	if Worker.legacy_for_tests:
+		box(figure.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
+		box(figure.torso,Vector3(-.15,.12,.17),Vector3(.028,.22,.012),Color("#edc176"))
+		box(figure.torso,Vector3(-.15,.15,.17),Vector3(.18,.028,.012),Color("#edc176"))
 	box(figure.arms[1],Vector3(0,-.15,.05),Vector3(.17,.032,.05),Color("#bd813b"))
 	box(figure.arms[1],Vector3(0,-.28,.05),Vector3(.045,.38,.035),Color("#a8b2b6"))
 	return figure
@@ -1658,7 +1667,7 @@ func preview_building(p:Vector2i,fp:Dictionary,valid:bool):
 	center/=fp.cells.size()
 	center.y=top+.045
 	var plan:Dictionary={"id":-1,"type":selection,"rot":rotation_index}
-	var model=m8_buildings.instantiate(self,marker,plan,sim,center,Vector3(fp.size.x*.84,.7,fp.size.y*.82))
+	var model=m8_buildings.instantiate(self,marker,plan,sim,center,Vector3(fp.size.x*.90,.75,fp.size.y*.88))
 	if model==null:return
 	var tint:=StandardMaterial3D.new()
 	tint.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA

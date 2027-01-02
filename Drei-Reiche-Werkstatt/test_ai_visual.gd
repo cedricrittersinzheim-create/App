@@ -37,7 +37,10 @@ func run():
 	assert(view.goods.get_child_count()==1)
 	for i in range(5):s.tick(.1)
 	view.animate(.05)
-	assert(view.carrier_visuals[s.roads[0].carrier_id].cargo.visible)
+	var carrier=view.carrier_visuals[s.roads[0].carrier_id]
+	var carried=carrier.get_node_or_null("Traglast")
+	assert(carrier.cargo.visible or (carried!=null and carried.visible and not carried.is_queued_for_deletion()))
+	assert(carrier.human!=null and carrier.human.current in ["carry","carry_idle"])
 	controller.battles=[{"id":1,"side":2,"path":path,"distance":1.5,"duel":0.0,"units":[{"id":42,"rank":1}],"state":"march","source":path.front(),"target":1}]
 	view.animate(.05)
 	assert(view.swords.size()==2)

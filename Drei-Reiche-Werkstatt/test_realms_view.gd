@@ -33,7 +33,7 @@ func run():
 			var loc=g.position_of(s.hq_flag)+Vector3(-1.25+i*.85,0,.47)
 			loc.y=g.landscape.sample(loc.x,loc.z)+.03
 			person.animate(loc,Vector3.BACK,.1,0.,false)
-			assert(person.costume and person.player and person.player.current_animation==("Arbeit" if i==2 else "Stehen"))
+			assert(person.human and person.player and person.player.current_animation==["idle","soldier_idle","chop"][i])
 		await shot({"alpine":"Alpenbund","highland":"Hochlandclans","river":"Flussreich"}[c])
 		for k in s.catalogue:
 			if k=="hq":continue
@@ -43,6 +43,6 @@ func run():
 			g.hud_m8.site_card(s,mock,s.catalogue[k],false)
 			checked+=1
 		print("RENDER_PASS ",c)
-	assert(checked==110)
-	print("VIEWS_PASS 110 cards, 3 headquarters, 9 characters")
+	assert(checked==112)
+	print("VIEWS_PASS 112 cards, 3 headquarters, 9 characters")
 	g.menu_m7.front.shutdown_game()
