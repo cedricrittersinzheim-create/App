@@ -361,7 +361,7 @@ class Human:
     out[j,BI['thigh_r']]=leg*(1-side)
   return out
 
- def derived(self,fn,offset,color,fabric=1,planes=(),smoothing=3,group='Body',mat='Cloth'):
+ def derived(self,fn,offset,color,fabric=1,planes=(),smoothing=3,group='Body',mat='Cloth',arm_planes=()):
   p=subset(self.body,fn,mat,color,fabric)
   smooth(p,smoothing,.45)
   n=normals(p.v,p.f)
@@ -372,6 +372,16 @@ class Human:
   # The smoothing above should relax the offset garment too.
   smooth(p,2,.25)
   p=clip(p,list(planes))
+  if arm_planes:
+   for sign,plane in arm_planes:
+    arm_faces=[];body_faces=[]
+    for f in p.f:
+     center=p.v[f['v']].mean(0)
+     weight=p.w[f['v']].mean(0)[M_ARM].sum()
+     (arm_faces if center[0]*sign>0 and weight>.20 else body_faces).append(f)
+    arms=Part(p.v,p.w,arm_faces,p.group)
+    cut=clip(arms,[plane])
+    p=Part(cut.v,cut.w,body_faces+cut.f,p.group)
   p.group=group
   # Project clothing UVs cyclically by dominant region; assign per face to avoid seams.
   for f in p.f:

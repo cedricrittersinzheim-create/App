@@ -29,10 +29,13 @@ def dress(h):
  upper=subset(h.body,lambda f:fw(hd,f)>.12 or np.mean(h.v[f['v'],2])>neck-.04*s)
  upper=clip(upper,[zplane(neck-.025*s)])
  h.add(upper)
- # Extend the neck and upper chest underneath clothing to close collar gaps.
- concealed=subset(h.body,lambda f:fw(arm,f)<.25 and np.mean(h.v[f['v'],2])>shoulder-.12*s)
- concealed.v=concealed.v-h.bn*.004*s
- concealed=clip(concealed,[zplane(shoulder-.10*s),zplane(neck-.015*s,-1)])
+ # Keep the complete upper body underneath the garments. Any opening around
+ # the neckline then shows continuous skin instead of the hollow inside.
+ concealed=subset(h.body,lambda f:fw(arm,f)<.8 and fw(hand,f)<.1 and
+                  np.mean(h.v[f['v'],2])>shoulder-.18*s)
+ inset=np.clip((neck-.005*s-concealed.v[:,2])/(.045*s),0,1)
+ concealed.v=concealed.v-h.bn*(.004*s*inset[:,None])
+ concealed=clip(concealed,[zplane(shoulder-.15*s),zplane(neck-.005*s,-1)])
  h.add(concealed)
  for side in ['l','r']:
   elbow=H['lowerarm_'+side];wrist=H['hand_'+side];axis=norm(wrist-elbow)
@@ -71,15 +74,6 @@ def dress(h):
    br=h.derived(lambda f,signs=signs:signs(f) and fw(arm,f)>.5 and fw(hand,f)<.5,
       .021,leather,2,planes=[(a,d),(b,-d)],smoothing=3)
 
- # Tunic shoulder caps with clean sleeve openings.
- for side in ['l','r']:
-  a=H['upperarm_'+side];b=H['lowerarm_'+side];d=norm(b-a)
-  end=a+d*.105*s
-  def cap(f,side=side,a=a,d=d):
-   center=h.v[f['v']].mean(0)
-   return ((center[0]>0)==(side=='l')) and center[2]>shoulder-.25*s and fw(arm,f)>.12 and fw(hand,f)<.1
-  h.derived(cap,.021,tunic,1 if cu!='river' else 0,planes=[(end,-d)],smoothing=5)
-
  # Trousers.
  trousers=h.derived(lambda f:fw(arm,f)<.3 and np.mean(h.v[f['v'],2])<waist+.06*s,
    .009,pants,1,planes=[zplane(.19*s),zplane(waist+.035*s,-1)],smoothing=3)
@@ -110,13 +104,18 @@ def dress(h):
     .025,hexrgb('#765338'),2,planes=[zplane(top-.035*s),zplane(top+.003*s,-1)],smoothing=4)
 
  # Upper tunic extracted from the body, smoothed into a looser garment.
- torso_fn=lambda f:fw(arm,f)<.62 and fw(hd,f)<.75 and np.mean(h.v[f['v'],2])>pelvis-.13*s
+ # Torso and shoulders share one continuous surface, avoiding jagged seams.
+ head_only=h.w[:,BI['head']]
+ torso_fn=lambda f:fw(hand,f)<.1 and fw(head_only,f)<.65 and np.mean(h.v[f['v'],2])>pelvis-.13*s
  fabric=1 if cu!='river' else 0
+ sleeve_planes=[]
+ for side in ['l','r']:
+  aa=H['upperarm_'+side];bb=H['lowerarm_'+side];dd=norm(bb-aa)
+  sleeve_planes.append((aa+dd*.105*s,-dd))
  top=h.derived(torso_fn,.016,tunic,fabric,
-   planes=[zplane(waist-.025*s),zplane(neck+.005*s,-1)],smoothing=8)
+   planes=[zplane(waist-.025*s),zplane(neck+.003*s,-1)],smoothing=8,
+   arm_planes=list(zip([1,-1],sleeve_planes)))
 
- # Neck: create a slightly lowered opening at the front by clipping with angled plane.
- # Remove and replace the last torso is unnecessary; cover edge with linen collar.
 
  # Lower tunic / dress / kilt.
  hem=(knee+.015*s) if not female else (knee-.25*s)
@@ -136,12 +135,17 @@ def dress(h):
   return r['rx']+extra*s+flare, r['ry']+extra*s+flare*.72, r['cy']
 
  def skirt_point(z,t,extra=.026,flaremax=None):
-  if flaremax is None:flaremax=(.085 if female else .065)*s
+  if flaremax is None:flaremax=(.065 if female else .047)*s
   f=np.clip((waist-z)/max(.1,waist-hem),0,1)
   rx,ry,cy=torso_ring(z,extra,flaremax*f**1.15)
   # Keep skirt outside thighs and hips.
-  fold=(.0065 if cu!='highland' else .009)*s*math.sin(t*(16 if cu=='highland' else 11)+i)*(.25+.75*f)
-  return np.array([(rx+fold)*math.sin(t),cy-(ry+fold)*math.cos(t),z])
+  f=float(f)
+  wave=math.sin(t*(16 if cu=='highland' else 11)+i+.65*math.sin(t*3+f*2))
+  secondary=.35*math.sin(t*7-i*.8+f*3)
+  fold=(.010 if cu!='highland' else .012)*s*(wave+secondary)/1.2*(.20+.80*f**.8)
+  # Softer hem and slightly uneven hanging length.
+  hem_drop=f**3*.012*s*(.5+.5*math.sin(t*5+i))
+  return np.array([(rx+fold)*math.sin(t),cy-(ry+fold)*math.cos(t),z-hem_drop])
 
  nc=40
  zs=np.linspace(hem,waist+.015*s,13)
@@ -185,9 +189,90 @@ def dress(h):
   nrx=min(.085*s,max(.052*s,np.max(np.abs(neck_pts[:,0]))+.009*s))
   nry=min(.085*s,max(.048*s,(neck_pts[:,1].max()-neck_pts[:,1].min())/2+.010*s))
  else:ncy=H['neck_01'][1];nrx=.065*s;nry=.06*s
- for dz,mult in [(-.025,1.12),(-.008,1.02),(.005,.94),(.010,.90)]:
-  nr.append([np.array([nrx*mult*math.sin(t),ncy-nry*mult*math.cos(t),neck+dz*s-.012*s*max(0,math.cos(t))]) for t in np.linspace(0,2*math.pi,32,endpoint=False)])
- h.grid(nr,linen,0,weights=rigid(128,{'neck_01':.45,'spine_03':.55}))
+ # Close the actual neckline of the unified tunic toward the base of the neck.
+ from collections import Counter, defaultdict
+ directed=[]
+ edges=Counter()
+ for f in top.f:
+  ids=f['v']
+  for x,y in zip(ids,ids[1:]+ids[:1]):
+   edges[tuple(sorted((x,y)))]+=1
+ neighbors=defaultdict(list)
+ for f in top.f:
+  ids=f['v']
+  for x,y in zip(ids,ids[1:]+ids[:1]):
+   if edges[tuple(sorted((x,y)))]==1:
+    directed.append((x,y))
+    neighbors[x].append(y);neighbors[y].append(x)
+ loops=[];seen=set()
+ for start in neighbors:
+  if start in seen:continue
+  stack=[start];loop=[];seen.add(start)
+  while stack:
+   x=stack.pop();loop.append(x)
+   for y in neighbors[x]:
+    if y not in seen:
+     seen.add(y);stack.append(y)
+  loops.append(loop)
+ neckloop=max(loops,key=lambda loop:float(np.mean(top.v[loop,2])))
+ neckset=set(neckloop)
+
+ # Fit the neckline to the skin and blend outward into the existing tunic.
+ # Measure the neck at the height of the collar.
+ section=h.v[(hd>.5)&(np.abs(h.v[:,2]-(neck-.005*s))<.018*s)]
+ if len(section)>=8:
+  ncy=float((section[:,1].min()+section[:,1].max())/2)
+  nrx=min(.085*s,max(.045*s,float(np.max(np.abs(section[:,0])))+.003*s))
+  nry=min(.085*s,max(.043*s,float(section[:,1].max()-section[:,1].min())/2+.003*s))
+
+ def collar_point(x,y,dz,extra):
+  dx=(x)/nrx;dy=-(y-ncy)/nry
+  t=math.atan2(dx,dy)
+  st,ct=math.sin(t),math.cos(t)
+  return np.array([(nrx+extra)*st,ncy-(nry+extra)*ct,
+                   neck+dz*s-.010*s*max(0,ct)])
+
+ # Smooth irregular neckline before attaching the collar strip.
+ for _ in range(8):
+  avg={}
+  for x in neckloop:
+   ns=neighbors[x]
+   if ns:avg[x]=.5*top.v[x]+.5*np.mean(top.v[ns],axis=0)
+  for x,v in avg.items():top.v[x]=v
+
+ collar_weight=rigid(1,{'neck_01':.45,'spine_03':.55})[0]
+ vertices=[v.copy() for v in top.v]
+ weights=[w.copy() for w in top.w]
+ previous={x:x for x in neckloop}
+ strip_faces=[]
+ for radius_extra,dz,blend in [(.009,-.022,.35),(.001,-.006,.75),(-.003,.003,1.)]:
+  current={}
+  for x in neckloop:
+   src=top.v[x]
+   target=collar_point(src[0],src[1],dz,radius_extra*s)
+   # Keep the first strip just outside the shoulders.
+   current[x]=len(vertices)
+   vertices.append(target)
+   weights.append(top.w[x]*(1-blend)+collar_weight*blend)
+  for x,y in directed:
+   if x in neckset and y in neckset:
+    ids=[previous[y],previous[x],current[x],current[y]]
+    strip_faces.append(dict(v=ids,uv=[[float(vertices[j][0]*4),float(vertices[j][2]*4)] for j in ids],
+                            m='Cloth',c=tunic,k=fabric))
+  previous=current
+ top.v=np.array(vertices)
+ top.w=np.array(weights,np.float32)
+ top.f.extend(strip_faces)
+
+ nr=[]
+ for dz,mult in [(-.012,.0),(.000,.003),(.012,.002),(.016,-.003)]:
+  row=[]
+  for t in np.linspace(0,2*math.pi,40,endpoint=False):
+   x=nrx*math.sin(t);y=ncy-nry*math.cos(t)
+   extra=(.007 if dz<0 else (.006 if dz==0 else (.004 if dz<.015 else -.002)))*s
+   row.append(collar_point(x,y,dz,extra))
+  nr.append(row)
+ h.grid(nr,linen,0,weights=rigid(160,{'neck_01':.45,'spine_03':.55}))
 
  def front(z,x=0,pad=.025):
   # Find front surface using nearby upper-body vertices.
@@ -441,6 +526,16 @@ def dress(h):
    continue
   clear.append(f)
  hair.f=clear
+ # Give longer hair a softer, gently waved fall and let its ends follow the chest.
+ if c['hair'] in ['long01','braid01','ponytail01','bob02']:
+  for j,v in enumerate(hair.v):
+   if v[2]<eye[2]-.055*s:
+    u=float(np.clip((eye[2]-.055*s-v[2])/(.16*s),0,1))
+    hair.v[j,0]+=.006*s*u*math.sin((eye[2]-v[2])/s*32+i*1.3)
+    hair.v[j,1]+=.004*s*u*math.sin((eye[2]-v[2])/s*27+v[0]/s*18)
+    if c['hair']!='bob02' and v[2]<neck-.015*s:
+     t=float(np.clip((neck-.015*s-v[2])/(.16*s),0,1))
+     hair.w[j]=rigid(1,{'head':1-.85*t,'spine_03':.85*t})[0]
  h.add(hair)
 
  # Builder apron.
@@ -530,8 +625,9 @@ def dress(h):
     back=max(h.section(float(k))['cy']+h.section(float(k))['ry'] for k in np.linspace(.95*s,1.40*s,10))
     x=(maxrx+.025*s+(1-u)*.12*s)*math.sin(t)
     y=back*.80-.03*s + (-math.cos(t))*(.075*s+.10*s*(1-u))
-    fold=.013*s*math.sin(q*math.pi*10)*(1-u)
-    p=np.array([x,y+fold,z])
+    fold=(.018*math.sin(q*math.pi*10+.8*u)+.006*math.sin(q*math.pi*17-1.2*u))*s*(1-u)**.8
+    sway=.012*s*math.sin(q*math.pi*6+i)*(1-u)**2
+    p=np.array([x+.012*s*math.sin(q*math.pi*4)*(1-u),y+fold,z+sway])
    row.append(p)
   rows.append(row)
  # Smooth cape vertically to remove abrupt transitions.

@@ -150,7 +150,7 @@ def build_mesh(h,arm,group,lod):
  bpy.context.view_layer.objects.active=obj
  for o in bpy.context.selected_objects:o.select_set(False)
  obj.select_set(True)
- ratio=[.43,.17,.045][lod]
+ ratio=[.39,.155,.041][lod]
  if group!='Body':ratio=[.55,.23,.08][lod]
  mod=obj.modifiers.new('Reduce','DECIMATE')
  mod.ratio=ratio
