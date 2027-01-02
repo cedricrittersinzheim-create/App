@@ -1,0 +1,206 @@
+[
+  {
+    "key": "alpine_0",
+    "culture": "alpine",
+    "index": 0,
+    "sex": "male",
+    "age": "young",
+    "eth": "caucasian",
+    "hair": "short02",
+    "hair_color": [
+      69,
+      48,
+      32
+    ],
+    "height": 1.84,
+    "eye": "blue",
+    "brow": "eyebrow001"
+  },
+  {
+    "key": "alpine_1",
+    "culture": "alpine",
+    "index": 1,
+    "sex": "female",
+    "age": "young",
+    "eth": "asian",
+    "hair": "braid01",
+    "hair_color": [
+      40,
+      30,
+      25
+    ],
+    "height": 1.75,
+    "eye": "brown",
+    "brow": "eyebrow003"
+  },
+  {
+    "key": "alpine_2",
+    "culture": "alpine",
+    "index": 2,
+    "sex": "male",
+    "age": "old",
+    "eth": "caucasian",
+    "hair": "short04",
+    "hair_color": [
+      145,
+      139,
+      130
+    ],
+    "height": 1.79,
+    "eye": "grey",
+    "brow": "eyebrow001"
+  },
+  {
+    "key": "alpine_3",
+    "culture": "alpine",
+    "index": 3,
+    "sex": "female",
+    "age": "middleage",
+    "eth": "african",
+    "hair": "afro01",
+    "hair_color": [
+      29,
+      23,
+      21
+    ],
+    "height": 1.77,
+    "eye": "brown",
+    "brow": "eyebrow003"
+  },
+  {
+    "key": "highland_0",
+    "culture": "highland",
+    "index": 0,
+    "sex": "male",
+    "age": "middleage",
+    "eth": "caucasian",
+    "hair": "short01",
+    "hair_color": [
+      112,
+      58,
+      32
+    ],
+    "height": 1.88,
+    "eye": "green",
+    "brow": "eyebrow001"
+  },
+  {
+    "key": "highland_1",
+    "culture": "highland",
+    "index": 1,
+    "sex": "female",
+    "age": "young",
+    "eth": "caucasian",
+    "hair": "long01",
+    "hair_color": [
+      126,
+      65,
+      35
+    ],
+    "height": 1.76,
+    "eye": "blue",
+    "brow": "eyebrow003"
+  },
+  {
+    "key": "highland_2",
+    "culture": "highland",
+    "index": 2,
+    "sex": "male",
+    "age": "old",
+    "eth": "asian",
+    "hair": "short03",
+    "hair_color": [
+      132,
+      126,
+      116
+    ],
+    "height": 1.8,
+    "eye": "brown",
+    "brow": "eyebrow001"
+  },
+  {
+    "key": "highland_3",
+    "culture": "highland",
+    "index": 3,
+    "sex": "female",
+    "age": "old",
+    "eth": "caucasian",
+    "hair": "bob02",
+    "hair_color": [
+      156,
+      151,
+      143
+    ],
+    "height": 1.75,
+    "eye": "grey",
+    "brow": "eyebrow003"
+  },
+  {
+    "key": "river_0",
+    "culture": "river",
+    "index": 0,
+    "sex": "male",
+    "age": "young",
+    "eth": "african",
+    "hair": "afro01",
+    "hair_color": [
+      27,
+      22,
+      19
+    ],
+    "height": 1.86,
+    "eye": "brown",
+    "brow": "eyebrow001"
+  },
+  {
+    "key": "river_1",
+    "culture": "river",
+    "index": 1,
+    "sex": "female",
+    "age": "middleage",
+    "eth": "caucasian",
+    "hair": "ponytail01",
+    "hair_color": [
+      65,
+      42,
+      28
+    ],
+    "height": 1.78,
+    "eye": "green",
+    "brow": "eyebrow003"
+  },
+  {
+    "key": "river_2",
+    "culture": "river",
+    "index": 2,
+    "sex": "male",
+    "age": "old",
+    "eth": "african",
+    "hair": "short04",
+    "hair_color": [
+      151,
+      145,
+      136
+    ],
+    "height": 1.81,
+    "eye": "brown",
+    "brow": "eyebrow001"
+  },
+  {
+    "key": "river_3",
+    "culture": "river",
+    "index": 3,
+    "sex": "female",
+    "age": "young",
+    "eth": "asian",
+    "hair": "long01",
+    "hair_color": [
+      31,
+      26,
+      25
+    ],
+    "height": 1.75,
+    "eye": "brown",
+    "brow": "eyebrow003"
+  }
+]

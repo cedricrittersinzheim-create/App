@@ -225,9 +225,13 @@ static func carry(person:Node3D,key:String):
 		person.remove_child(old)
 		old.queue_free()
 	if key!="":
-		var piece:=show_item(person,key,Vector3(0,.52,.22),.28)
+		var width:=.22 if "human" in person and person.human!=null else .28
+		var piece:=show_item(person,key,Vector3(0,.52,.22),width)
 		if piece:piece.name="Traglast"
 		if "cargo" in person and person.cargo!=null:person.cargo.visible=false
+		if "human" in person and person.human!=null:
+			person.last_loaded=true
+			person.update_carried_position()
 
 static func sign(game,parent:Node3D,base:Vector3,key:String):
 	var post:=Node3D.new()

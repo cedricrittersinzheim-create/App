@@ -134,7 +134,8 @@ func make_opponent_soldier(parent:Node3D,p:Vector3)->Node3D:
 	var figure=Worker.new();parent.add_child(figure);figure.setup(opponent.culture,RED.darkened(.1));figure.position=p
 	figure.custom_rig=true
 	figure.set_profession("soldier")
-	game.box(figure.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
+	if figure.get_script().legacy_for_tests:
+		game.box(figure.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
 	game.box(figure.arms[1],Vector3(0,-.28,.05),Vector3(.045,.38,.035),Color("#a8b2b6"))
 	return figure
 
@@ -278,7 +279,8 @@ func animate_battles(dt:float):
 				battle_movers.add_child(actor)
 				actor.setup(culture,color)
 				actor.set_profession("soldier")
-				game.box(actor.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
+				if actor.get_script().legacy_for_tests:
+					game.box(actor.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
 				game.box(actor.arms[1],Vector3(0,-.28,.05),Vector3(.045,.38,.035),Color("#a8b2b6"))
 				swords[key]=actor
 			var actor=swords[key]

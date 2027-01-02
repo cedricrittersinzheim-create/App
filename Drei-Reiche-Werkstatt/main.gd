@@ -1549,9 +1549,10 @@ func make_soldier(parent:Node3D,p:Vector3,enemy:bool)->Node3D:
 	figure.setup("highland" if enemy else sim.culture,Color("#a43b35") if enemy else Color("#4b6685"))
 	figure.set_profession("soldier")
 	figure.position=p
-	box(figure.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
-	box(figure.torso,Vector3(-.15,.12,.17),Vector3(.028,.22,.012),Color("#edc176"))
-	box(figure.torso,Vector3(-.15,.15,.17),Vector3(.18,.028,.012),Color("#edc176"))
+	if Worker.legacy_for_tests:
+		box(figure.torso,Vector3(-.15,.12,.13),Vector3(.20,.25,.07),Color("#8b7957"))
+		box(figure.torso,Vector3(-.15,.12,.17),Vector3(.028,.22,.012),Color("#edc176"))
+		box(figure.torso,Vector3(-.15,.15,.17),Vector3(.18,.028,.012),Color("#edc176"))
 	box(figure.arms[1],Vector3(0,-.15,.05),Vector3(.17,.032,.05),Color("#bd813b"))
 	box(figure.arms[1],Vector3(0,-.28,.05),Vector3(.045,.38,.035),Color("#a8b2b6"))
 	return figure
