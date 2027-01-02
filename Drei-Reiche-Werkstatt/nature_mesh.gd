@@ -70,29 +70,30 @@ func conifer(variant:int,leaves:bool)->ArrayMesh:
 			var r0:=.082*(1.-t*.90)+.012
 			var r1:=.082*(1.-u*.90)+.012
 			tube(Vector3.UP*h*t+lean*t*t,Vector3.UP*h*u+lean*u*u,r0,r1,6,Color("#8a735c"),t*4.,u*4.)
-	else:
-		var levels:=6 if simple else 9
-		for level in range(levels):
-			var f:=.18+float(level)/float(levels)*0.76
-			var center:=Vector3.UP*h*f+lean*f*f
-			var radius:float=(0.68*pow(1.0-f*0.88,[1.20,.88,1.04][form])+0.10)*[.94,1.16,1.0][form]*rng.randf_range(.88,1.12)
-			var count:=4 if simple else (6 if level<5 else 5)
-			for i in range(count):
-				var angle:=ph+i*TAU/count+level*1.37+rng.randf_range(-.26,.26)
-				var dir:=Vector3(cos(angle),0,sin(angle))
-				var side:=Vector3(-dir.z,0,dir.x)
-				var length:=radius*rng.randf_range(.82,1.18)
-				var droop:=-(1.0-f)*0.16+rng.randf_range(-.04,.06)
-				var tip:=center+dir*length+Vector3.UP*droop
-				var hw:=length*0.44
-				var tilt:=Vector3.UP*0.09
-				var col:=Color("#c4d8b4").lightened(f*0.14+shade_rng.randf_range(-.08,.08))
-				var nrm:=(dir*0.45+Vector3.UP*0.88).normalized()
-				# Horizontal/drooping needle bough card + crossed vertical ridge card for 3D fullness
-				card(center-side*hw*0.55,center+side*hw*0.55,tip+side*hw*0.85,tip-side*hw*0.85,col,nrm)
-				if not simple:
-					var mid:=center.lerp(tip,0.45)
-					card(center-tilt*0.5,center+tilt*1.4,tip+tilt*0.9,tip-tilt*0.4,col.darkened(0.08),(side+Vector3.UP*0.5).normalized())
+	var levels:=6 if simple else 9
+	for level in range(levels):
+		var f:=.18+float(level)/float(levels)*0.76
+		var center:=Vector3.UP*h*f+lean*f*f
+		var radius:float=(0.68*pow(1.0-f*0.88,[1.20,.88,1.04][form])+0.10)*[.94,1.16,1.0][form]*rng.randf_range(.88,1.12)
+		var count:=4 if simple else (6 if level<5 else 5)
+		for i in range(count):
+			var angle:=ph+i*TAU/count+level*1.37+rng.randf_range(-.26,.26)
+			var dir:=Vector3(cos(angle),0,sin(angle))
+			var side:=Vector3(-dir.z,0,dir.x)
+			var length:=radius*rng.randf_range(.82,1.18)
+			var droop:=-(1.0-f)*0.16+rng.randf_range(-.04,.06)
+			var tip:=center+dir*length+Vector3.UP*droop
+			if not leaves:continue
+			var hw:=length*0.44
+			var tilt:=Vector3.UP*0.09
+			var col:=Color("#c4d8b4").lightened(f*0.14+shade_rng.randf_range(-.08,.08))
+			var nrm:=(dir*0.45+Vector3.UP*0.88).normalized()
+			# Horizontal/drooping needle bough card + crossed vertical ridge card for 3D fullness
+			card(center-side*hw*0.55,center+side*hw*0.55,tip+side*hw*0.85,tip-side*hw*0.85,col,nrm)
+			if not simple:
+				var mid:=center.lerp(tip,0.45)
+				card(center-tilt*0.5,center+tilt*1.4,tip+tilt*0.9,tip-tilt*0.4,col.darkened(0.08),(side+Vector3.UP*0.5).normalized())
+	if leaves:
 		# Crown leader spire
 		for i in range(3):
 			var a:=ph+i*TAU/3.
