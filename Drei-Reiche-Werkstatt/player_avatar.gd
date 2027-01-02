@@ -2,8 +2,8 @@ extends Node3D
 const Hex = preload("res://hex_grid.gd")
 const Worker = preload("res://worker.gd")
 
-const WALK_SPEED := 2.8
-const RUN_SPEED := 5.2
+const WALK_SPEED := 1.45
+const RUN_SPEED := 2.85
 const INTERACT_RANGE := 1.85
 const BUILD_RANGE := 2.25
 const INTERACT_COOLDOWN := 0.55
@@ -38,7 +38,7 @@ var world_pos := Vector3.ZERO
 var facing_dir := Vector3(0.0, 0.0, 1.0)
 var cam_yaw := deg_to_rad(38.0)
 var cam_pitch := 0.46
-var cam_distance := 5.2
+var cam_distance := 1.85
 var cam_pivot := Vector3.ZERO
 
 var saved_yaw := deg_to_rad(38.0)
@@ -183,8 +183,8 @@ func enter(spawn_cell: Vector2i = Vector2i(-1, -1)) -> bool:
 		if "camera" in game:
 			camera = game.camera
 	cam_pitch = 0.46
-	cam_distance = 5.2
-	cam_pivot = world_pos + Vector3(0.0, 0.85, 0.0)
+	cam_distance = 1.85
+	cam_pivot = world_pos + Vector3(0.0, 0.30, 0.0)
 	build_visual()
 	if is_instance_valid(actor):
 		actor.position = world_pos
@@ -269,7 +269,7 @@ func update_visual_pose(dt: float, speed: float):
 func update_camera(dt: float):
 	if camera == null:
 		return
-	var target_pivot := world_pos + Vector3(0.0, 0.85, 0.0)
+	var target_pivot := world_pos + Vector3(0.0, 0.30, 0.0)
 	var blend := 1.0 if dt >= 0.99 else 1.0 - exp(-dt * 10.0)
 	cam_pivot = cam_pivot.lerp(target_pivot, blend)
 	var offset := Vector3(

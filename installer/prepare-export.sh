@@ -81,7 +81,7 @@ python3 - "$PROJECT" <<'SHARED_PY'
 import glob, os, re, sys
 root=sys.argv[1]
 missing=[]
-for imp in sorted(glob.glob(os.path.join(root,"assets_m8","shared","*.import"))):
+for imp in sorted(glob.glob(os.path.join(root,"assets_m8","shared","*.import")) + glob.glob(os.path.join(root,"assets_m8","world","*.import"))):
     text=open(imp,encoding="utf-8").read()
     m=re.search(r'^dest_files=\[(.*)\]$',text,re.M)
     dests=re.findall(r'"(res://[^"]+)"',m.group(1)) if m else []

@@ -38,7 +38,7 @@ func shared_shape(kind:String)->Mesh:
 func material(color:Color)->StandardMaterial3D:
 	var key:=color.to_html(true)
 	if shared_materials.has(key):return shared_materials[key]
-	var m:=StandardMaterial3D.new();m.albedo_color=color.darkened(.08);m.roughness=.78;m.metallic_specular=.36;m.diffuse_mode=BaseMaterial3D.DIFFUSE_BURLEY;m.rim_enabled=false
+	var m:=StandardMaterial3D.new();m.albedo_color=color.darkened(.08);m.roughness=.86;m.metallic_specular=.26;m.diffuse_mode=BaseMaterial3D.DIFFUSE_BURLEY;m.rim_enabled=false
 	shared_materials[key]=m
 	return m
 
@@ -64,88 +64,77 @@ func sculpt(parent:Node3D,p:Vector3,s:Vector3,color:Color,round_shape:=true):
 	return obj
 
 func setup(culture:String,color:Color):
-	scale=Vector3.ONE*1.08
+	# Real-world scale: figure local height ~0.90 * 0.34 = 0.306 world units (~1.9m human next to 6-8m cottages).
+	scale=Vector3.ONE*0.34
 	culture_name=culture;tunic_color=color
-	var skin:=Color("#dab58d") if culture!="river" else Color("#cda982")
-	var shadow_skin:=skin.darkened(.17)
-	var cloth:=Color("#877e72")
-	var shoes:=Color("#493b2b")
-	var hide:=Color("#785638")
-	var accent:Color={"alpine":Color("#487348"),"highland":Color("#4c508d"),"river":Color("#3a8b87")}[culture]
-	hips=Node3D.new();hips.position.y=.23;add_child(hips)
+	var skin:=Color("#d8b38c") if culture!="river" else Color("#c8a27c")
+	var shadow_skin:=skin.darkened(.16)
+	var cloth:Color={"alpine":Color("#5a534a"),"highland":Color("#4f4b56"),"river":Color("#7b7162")}.get(culture,Color("#5c554c"))
+	var shoes:=Color("#3d2f22")
+	var hide:=Color("#5e4229")
+	var tunic:Color=color.lerp({"alpine":Color("#485c3a"),"highland":Color("#4a526e"),"river":Color("#9b8668")}.get(culture,color),0.45)
+	var accent:Color={"alpine":Color("#3c5c38"),"highland":Color("#454c78"),"river":Color("#397370")}.get(culture,Color("#486848"))
+
+	hips=Node3D.new();hips.position.y=.40;add_child(hips)
 	torso=Node3D.new();hips.add_child(torso)
-	# broad shoulders, tapered waist, overlapping cloth panels.
-	part(torso,Vector3(0,.15,0),Vector3(.26,.31,.18),color)
-	part(torso,Vector3(0,.035,0),Vector3(.25,.095,.18),color.darkened(.09))
-	part(torso,Vector3(0,.06,0),Vector3(.27,.045,.20),hide,"box")
-	part(torso,Vector3(0,.06,.105),Vector3(.055,.041,.016),Color("#c8ad68"),"box",true)
-	part(torso,Vector3(0,.22,.094),Vector3(.045,.15,.02),accent.darkened(.2),"box",true)
-	for y in [.18,.23,.28]:part(torso,Vector3(.032,y,.097),Vector3(.022,.022,.015),Color("#c7b185"),"sphere",true)
-	# Woven sash, shoulder clasp and leather satchel.
-	var sash:=part(torso,Vector3(0,.175,.109),Vector3(.045,.274,.021),hide,"box",true)
-	sash.rotation.z=-.66
-	part(torso,Vector3(.068,.26,.124),Vector3(.05,.05,.023),Color("#edc67c"),"sphere",true)
-	part(torso,Vector3(-.129,.065,.042),Vector3(.085,.105,.113),hide,"box",true)
-	part(torso,Vector3(-.13,.089,.047),Vector3(.09,.03,.118),hide.lightened(.21),"box",true)
-	# Neck, shaped head, ears, cheeks and readable face.
-	part(torso,Vector3(0,.298,0),Vector3(.095,.105,.091),shadow_skin)
-	part(torso,Vector3(0,.365,0),Vector3(.195,.238,.187),skin)
-	part(torso,Vector3(0,.321,.035),Vector3(.142,.075,.136),skin)
+	# Adult human torso (tapered waist, natural shoulders, belted tunic)
+	part(torso,Vector3(0,.16,0),Vector3(.21,.29,.13),tunic,"cylinder")
+	part(torso,Vector3(0,.02,0),Vector3(.22,.11,.14),tunic.darkened(.08),"cylinder")
+	part(torso,Vector3(0,.06,0),Vector3(.225,.038,.145),hide,"box")
+	part(torso,Vector3(0,.06,.076),Vector3(.042,.032,.014),Color("#b89c56"),"box",true)
+	part(torso,Vector3(0,.20,.068),Vector3(.036,.13,.016),accent.darkened(.18),"box",true)
+	# Leather shoulder strap & belt pouch
+	var sash:=part(torso,Vector3(0,.16,.074),Vector3(.036,.24,.018),hide,"box",true)
+	sash.rotation.z=-.58
+	part(torso,Vector3(-.105,.05,.032),Vector3(.062,.082,.078),hide,"box",true)
+
+	# Adult head & neck (~1:7 head-to-body ratio, not a bobblehead)
+	part(torso,Vector3(0,.315,0),Vector3(.068,.072,.068),shadow_skin,"cylinder")
+	part(torso,Vector3(0,.395,0),Vector3(.118,.142,.122),skin,"sphere")
+	part(torso,Vector3(0,.355,.022),Vector3(.086,.048,.084),skin,"sphere",true)
+	# Hair back & brows
+	part(torso,Vector3(0,.412,-.024),Vector3(.122,.112,.108),Color("#4a3624"),"sphere")
 	for side in [-1,1]:
-		part(torso,Vector3(side*.096,.365,0),Vector3(.036,.052,.04),shadow_skin,"sphere",true)
-		part(torso,Vector3(side*.041,.386,.088),Vector3(.050,.021,.018),Color("#e9dfcb"),"sphere",true)
-		part(torso,Vector3(side*.039,.385,.099),Vector3(.022,.020,.013),Color("#382c22"),"sphere",true)
-		part(torso,Vector3(side*.036,.390,.108),Vector3(.007,.007,.006),Color("#fff9ea"),"sphere",true)
-		part(torso,Vector3(side*.061,.354,.076),Vector3(.041,.024,.021),skin.lerp(Color("#bb5f41"),.33),"sphere",true)
-		var brow:=part(torso,Vector3(side*.04,.407,.084),Vector3(.050,.013,.018),Color("#543a28"),"box",true)
-		brow.rotation.z=side*-.12
-	part(torso,Vector3(0,.356,.097),Vector3(.043,.058,.040),skin,"sphere",true)
-	part(torso,Vector3(0,.324,.108),Vector3(.055,.010,.009),Color("#9a5b47"),"box",true)
-	part(torso,Vector3(0,.435,-.016),Vector3(.202,.112,.205),Color("#68462c"))
-	for side in [-1,1]:
-		part(torso,Vector3(side*.082,.400,-.045),Vector3(.045,.098,.075),Color("#68462c"),"sphere",true)
-	# Different original hats and silhouette by culture (not a historic copy).
+		part(torso,Vector3(side*.026,.408,.056),Vector3(.018,.014,.012),Color("#2b2119"),"sphere",true)
+
+	# Culture-distinct medieval headwear & garment details
 	if culture=="alpine":
-		part(torso,Vector3(0,.454,-.005),Vector3(.24,.044,.23),Color("#4d4934"),"cylinder")
-		part(torso,Vector3(0,.487,-.012),Vector3(.169,.082,.164),Color("#5b5c3c"))
-		part(torso,Vector3(0,.464,-.007),Vector3(.18,.022,.172),hide,"cylinder",true)
-		var feather:=part(torso,Vector3(.092,.505,-.01),Vector3(.022,.11,.015),Color("#e2cd9b"),"box",true);feather.rotation.z=-.42
+		part(torso,Vector3(0,.462,-.005),Vector3(.18,.024,.175),Color("#4b5036"),"cylinder")
+		part(torso,Vector3(0,.492,-.008),Vector3(.125,.068,.125),Color("#52583b"),"sphere")
+		part(torso,Vector3(0,.470,-.006),Vector3(.132,.018,.130),hide,"cylinder",true)
+		var feather:=part(torso,Vector3(.068,.512,-.008),Vector3(.014,.082,.012),Color("#d9c698"),"box",true);feather.rotation.z=-.38
 	elif culture=="highland":
-		part(torso,Vector3(0,.471,-.008),Vector3(.238,.088,.232),accent.darkened(.12))
-		part(torso,Vector3(0,.447,0),Vector3(.202,.024,.20),Color("#282b3d"),"cylinder")
-		part(torso,Vector3(0,.515,0),Vector3(.028,.028,.028),Color("#bd795d"),"sphere",true)
-		# short layered wool overskirt with subtle alternating stripes
-		part(hips,Vector3(0,-.045,0),Vector3(.287,.17,.22),Color("#58536c"),"cylinder")
-		for x in [-.09,0.,.09]:part(hips,Vector3(x,-.045,.109),Vector3(.018,.155,.014),Color("#c4a87c"),"box",true)
-		part(hips,Vector3(0,.013,.119),Vector3(.079,.076,.044),hide,"sphere",true)
+		part(torso,Vector3(0,.478,-.006),Vector3(.175,.062,.170),accent.darkened(.14),"sphere")
+		part(torso,Vector3(0,.456,0),Vector3(.145,.020,.145),Color("#282c3e"),"cylinder")
+		# Pleated wool kilt & sporran
+		part(hips,Vector3(0,-.055,0),Vector3(.235,.175,.165),Color("#494860"),"cylinder")
+		for x in [-.065,0.,.065]:part(hips,Vector3(x,-.055,.084),Vector3(.014,.16,.012),Color("#a88e64"),"box",true)
+		part(hips,Vector3(0,-.01,.090),Vector3(.058,.062,.032),hide,"sphere",true)
 	else:
-		part(torso,Vector3(0,.455,-.008),Vector3(.24,.042,.234),Color("#b39968"),"cylinder")
-		part(torso,Vector3(0,.480,-.008),Vector3(.18,.075,.178),Color("#d0bd9b"))
-		part(torso,Vector3(0,.456,-.008),Vector3(.19,.030,.188),accent,"cylinder",true)
-		part(torso,Vector3(.085,.433,-.024),Vector3(.045,.09,.04),accent,"box",true)
+		# River realm wide-brimmed sun/travel hat & vest
+		part(torso,Vector3(0,.458,-.006),Vector3(.21,.022,.205),Color("#9e865e"),"cylinder")
+		part(torso,Vector3(0,.482,-.006),Vector3(.13,.058,.128),Color("#b8a37e"),"sphere")
+		part(torso,Vector3(0,.464,-.006),Vector3(.138,.020,.136),accent,"cylinder",true)
+
+	# Articulated adult legs (thigh + shin + boot touching y=0) & arms
 	for side in [-1,1]:
-		var leg:=Node3D.new();hips.add_child(leg);leg.position=Vector3(side*.07,0,0);legs.append(leg)
-		part(leg,Vector3(0,-.056,0),Vector3(.10,.145,.105),cloth)
-		var shin:=Node3D.new();leg.add_child(shin);shin.position=Vector3(0,-.105,0);shins.append(shin)
-		part(shin,Vector3(0,-.052,0),Vector3(.088,.13,.092),cloth.darkened(.13))
-		var foot:=Node3D.new();shin.add_child(foot);foot.position=Vector3(0,-.095,0);feet.append(foot)
-		part(foot,Vector3(0,-.022,.031),Vector3(.11,.076,.16),shoes)
-		part(foot,Vector3(0,-.053,.028),Vector3(.107,.019,.157),Color("#322920"),"box",true)
-		part(foot,Vector3(0,-.004,.057),Vector3(.082,.017,.041),hide,"box",true)
-		var collar:=part(torso,Vector3(side*.045,.265,.096),Vector3(.104,.042,.028),Color("#f4dfb1"),"box",true)
-		collar.rotation.z=side*.51
-		var arm:=Node3D.new();torso.add_child(arm);arm.position=Vector3(side*.139,.22,0);arms.append(arm)
-		part(arm,Vector3(0,-.065,0),Vector3(.108,.158,.113),accent)
-		var forearm:=Node3D.new();arm.add_child(forearm);forearm.position=Vector3(0,-.125,0);forearms.append(forearm)
-		part(forearm,Vector3(0,-.036,0),Vector3(.087,.097,.088),accent.darkened(.07))
-		part(forearm,Vector3(0,-.069,0),Vector3(.093,.025,.089),hide,"cylinder",true)
-		part(forearm,Vector3(0,-.099,.02),Vector3(.085,.091,.085),skin)
-		part(forearm,Vector3(side*.035,-.096,.04),Vector3(.038,.044,.037),skin,"sphere",true)
-	cargo=Node3D.new();cargo.position=Vector3(0,.13,.14);torso.add_child(cargo)
-	sculpt(cargo,Vector3.ZERO,Vector3(.22,.19,.19),Color("#bc995e"),false)
-	sculpt(cargo,Vector3(0,0,.099),Vector3(.21,.035,.01),shoes,false)
+		var leg:=Node3D.new();hips.add_child(leg);leg.position=Vector3(side*.056,0,0);legs.append(leg)
+		part(leg,Vector3(0,-.095,0),Vector3(.076,.20,.080),cloth,"cylinder")
+		var shin:=Node3D.new();leg.add_child(shin);shin.position=Vector3(0,-.19,0);shins.append(shin)
+		part(shin,Vector3(0,-.090,0),Vector3(.064,.19,.068),cloth.darkened(.14),"cylinder")
+		var foot:=Node3D.new();shin.add_child(foot);foot.position=Vector3(0,-.185,0);feet.append(foot)
+		part(foot,Vector3(0,-.015,.022),Vector3(.072,.048,.125),shoes,"box")
+
+		var arm:=Node3D.new();torso.add_child(arm);arm.position=Vector3(side*.128,.255,0);arms.append(arm)
+		part(arm,Vector3(0,-.075,0),Vector3(.068,.165,.070),accent,"cylinder")
+		var forearm:=Node3D.new();arm.add_child(forearm);forearm.position=Vector3(0,-.15,0);forearms.append(forearm)
+		part(forearm,Vector3(0,-.065,0),Vector3(.056,.135,.058),accent.darkened(.08),"cylinder")
+		part(forearm,Vector3(0,-.135,.012),Vector3(.052,.058,.052),skin,"sphere")
+
+	cargo=Node3D.new();cargo.position=Vector3(0,.14,.16);torso.add_child(cargo)
+	sculpt(cargo,Vector3.ZERO,Vector3(.16,.14,.14),Color("#bc995e"),false)
+	sculpt(cargo,Vector3(0,0,.072),Vector3(.15,.026,.01),shoes,false)
 	cargo.visible=false
-	# Models placed as static profession/garrison nodes also select a LOD.
 	set_process(true)
 	update_lod()
 
@@ -249,7 +238,7 @@ func apply_costume(moving:bool,loaded:bool)->bool:
 		player=Delivery.play(costume,"Stehen")
 		if proxy:proxy.hide()
 	if not costume:return false
-	cargo.visible=loaded
+	cargo.visible=loaded and not has_node("Traglast")
 	if player:
 		var clip:="Gehen" if moving else ("Arbeit" if working else "Stehen")
 		if not player.has_animation(clip):clip="walk" if moving else "idle"
@@ -288,8 +277,8 @@ func animate(target:Vector3,dir:Vector3,dt:float,speed:float,loaded:bool):
 		if proxy.mesh!=poses[key]:
 			proxy.mesh=poses[key]
 			proxy.material_override=proxy.mesh.surface_get_material(0)
-		cargo.visible=loaded
-		hips.position.y=.23+(cos(phase*2.)*.012-.012 if moving else 0.)
+		cargo.visible=loaded and not has_node("Traglast")
+		hips.position.y=.40+(cos(phase*2.)*.012-.012 if moving else 0.)
 		torso.rotation.z=sin(phase)*.045 if moving else 0.
 		torso.rotation.y=sin(phase)*(.04 if loaded else .11) if moving else 0.
 		torso.rotation.x=-.085 if loaded else (.066 if moving else 0.)
@@ -308,13 +297,13 @@ func apply_pose(angle:float,moving:bool,loaded:bool):
 		arms[i].rotation.x=-.96+.075*stride if loaded else -stride*.86
 		forearms[i].rotation.x=-.44 if loaded else -.23-.21*maxf(0.,stride)
 	var idle:=sin(breath_clock) if near_detail and not moving else 0.
-	hips.position.y=.23+(cos(angle*2.)*.012-.012 if moving else idle*.003)
+	hips.position.y=.40+(cos(angle*2.)*.012-.012 if moving else idle*.003)
 	hips.rotation.z=sin(angle)*(.019 if loaded else .038) if moving else 0.
 	hips.rotation.y=-sin(angle)*.065 if moving else 0.
 	torso.rotation.z=sin(angle)*(.03 if loaded else .052) if moving else 0.
 	torso.rotation.y=sin(angle)*(.04 if loaded else .11) if moving else 0.
 	torso.rotation.x=-.085 if loaded else (.066 if moving else idle*.017)
-	cargo.visible=loaded
+	cargo.visible=loaded and not has_node("Traglast")
 
 # Only plain carriers use shared poses. Cargo remains on its original pivot.
 var custom_rig:=false

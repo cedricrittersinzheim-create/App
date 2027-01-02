@@ -73,7 +73,7 @@ func rebuild():
 		carrier_visuals[r.carrier_id]=person
 		if r.get("animal_id",0)>0:
 			var animal=LoadAnimal.new()
-			animal.name="LoadAnimal";person.add_child(animal);animal.position=Vector3(0,0,-.67)
+			animal.name="LoadAnimal";person.add_child(animal);animal.position=Vector3(0,0,-.82)
 			animal.setup(opponent.culture,opponent.transport_capacity(r)-1)
 	refresh_goods()
 	animate(0.,0.)
@@ -86,7 +86,7 @@ func building_model(b:Dictionary):
 	var footprint_cells:Array=opponent.building_cells(b)
 	for q in footprint_cells:p+=position_of(q)
 	p/=footprint_cells.size()
-	var size3:=Vector3(b.size.x*.84,.7,b.size.y*.82)
+	var size3:=Vector3(b.size.x*.90,.75,b.size.y*.88)
 	var max_h:float=game.landscape.sample(p.x,p.z)
 	var min_h:=max_h
 	for x in [-.5,.5]:

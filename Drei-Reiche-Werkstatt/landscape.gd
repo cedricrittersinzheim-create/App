@@ -311,6 +311,21 @@ func build(parent:Node3D):
 	var ground:=ShaderMaterial.new()
 	ground.shader=preload("res://ground.gdshader")
 	ground.set_shader_parameter("winter",sim.get_meta("winter",false) if sim is Object else false)
+	ground.set_shader_parameter("grass_diff",preload("res://assets_m8/world/world_grass_diff.jpg"))
+	ground.set_shader_parameter("grass_nor",preload("res://assets_m8/world/world_grass_nor.jpg"))
+	ground.set_shader_parameter("grass_rough",preload("res://assets_m8/world/world_grass_rough.jpg"))
+	ground.set_shader_parameter("dirt_diff",preload("res://assets_m8/world/world_dirt_diff.jpg"))
+	ground.set_shader_parameter("dirt_nor",preload("res://assets_m8/world/world_dirt_nor.jpg"))
+	ground.set_shader_parameter("dirt_rough",preload("res://assets_m8/world/world_dirt_rough.jpg"))
+	ground.set_shader_parameter("rock_diff",preload("res://assets_m8/world/world_rock_diff.jpg"))
+	ground.set_shader_parameter("rock_nor",preload("res://assets_m8/world/world_rock_nor.jpg"))
+	ground.set_shader_parameter("rock_rough",preload("res://assets_m8/world/world_rock_rough.jpg"))
+	ground.set_shader_parameter("sand_diff",preload("res://assets_m8/world/world_sand_diff.jpg"))
+	ground.set_shader_parameter("sand_nor",preload("res://assets_m8/world/world_sand_nor.jpg"))
+	ground.set_shader_parameter("sand_rough",preload("res://assets_m8/world/world_sand_rough.jpg"))
+	ground.set_shader_parameter("snow_diff",preload("res://assets_m8/world/world_snow_diff.jpg"))
+	ground.set_shader_parameter("snow_nor",preload("res://assets_m8/world/world_snow_nor.jpg"))
+	ground.set_shader_parameter("snow_rough",preload("res://assets_m8/world/world_snow_rough.jpg"))
 	weather_mats.append(ground)
 	build_ground(parent,ground)
 	if not wv.is_empty():
@@ -331,7 +346,7 @@ func collect_decor(p:Vector2i,t:Dictionary,center:Vector2,rng:RandomNumberGenera
 		for i in range(number):
 			var x:float=center.x+rng.randf_range(-.24,.24)
 			var z:float=center.y+rng.randf_range(-.24,.24)
-			var scale:=rng.randf_range(.62,1.21)
+			var scale:=rng.randf_range(.78,1.28)
 			var deciduous:bool=rng.randf()<.18+maxf(0.,.65-float(t.height))*.30 and float(t.height)<.80
 			var tint:=Color("#31593a").lerp(Color("#8d9852"),rng.randf_range(0,.72)) if not deciduous else Color("#4e793b").lerp(Color("#b1a957"),rng.randf_range(0,.66))
 			tree_data.append([x,sample(x,z),z,scale,tint.to_html(false),rng.randf_range(0,TAU),"palm" if sim.culture=="river" and (p.x+2*p.y)%4!=0 else ("leaf" if deciduous else "pine"),rng.randi_range(0,2)+(10 if density==0 else 0)])
@@ -421,9 +436,7 @@ func get_nature_mesh(key:String)->Mesh:
 		"grass":mesh=mesh_builder.grass(variant)
 		"flower":mesh=mesh_builder.flower(variant)
 		"stone":
-			var rock:=SphereMesh.new()
-			rock.radius=1.;rock.height=1.6;rock.radial_segments=7;rock.rings=4
-			mesh=rock
+			mesh=mesh_builder.boulder()
 	nature_meshes[key]=mesh
 	return mesh
 
@@ -449,7 +462,7 @@ func render_nature(parent:Node3D):
 	_batch(parent,get_nature_mesh("stone-0"),p,c,-1.,"stone-0")
 
 func render_grass(parent:Node3D):
-	for group in [["fern-0",fern_data,Color.WHITE],["reed-0",reed_data,Color.WHITE],["grass-0",grass_data,Color("#6e873e")],["shrub-0",shrubs_data,Color("#517338")],["flower-0",flowers_data,Color.WHITE]]:
+	for group in [["fern-0",fern_data,Color.WHITE],["reed-0",reed_data,Color.WHITE],["grass-0",grass_data,Color("#5a7438")],["shrub-0",shrubs_data,Color("#4c6c34")],["flower-0",flowers_data,Color.WHITE]]:
 		var poses:Array=[]
 		var colors:Array=[]
 		for t in group[1]:
@@ -485,25 +498,55 @@ func _batch(parent:Node3D,mesh:Mesh,poses:Array,colors:Array,wind_layer:float=-1
 	mi.extra_cull_margin=.20
 	nature_batches.append({"key":key,"mesh":mesh,"poses":poses,"colors":colors})
 	if key.begins_with("stone-"):
-		var rock_mat:=ShaderMaterial.new()
-		rock_mat.shader=preload("res://boulder.gdshader")
-		mi.material_override=rock_mat
+		if not wind_materials.has("stone"):
+			var rock_mat:=ShaderMaterial.new()
+			rock_mat.shader=preload("res://boulder.gdshader")
+			rock_mat.set_shader_parameter("rock_diff",preload("res://assets_m8/world/world_rock_diff.jpg"))
+			rock_mat.set_shader_parameter("rock_nor",preload("res://assets_m8/world/world_rock_nor.jpg"))
+			rock_mat.set_shader_parameter("rock_rough",preload("res://assets_m8/world/world_rock_rough.jpg"))
+			wind_materials["stone"]=rock_mat
+		mi.material_override=wind_materials["stone"]
 	elif wind_layer>=0.:
-		if not wind_materials.has(wind_layer):
+		var tex_key:String="none"
+		if key.begins_with("pine-"):tex_key="pine"
+		elif key.begins_with("leaf-") or key.begins_with("shrub-"):tex_key="leaf"
+		elif key.begins_with("grass-"):tex_key="grass"
+		var mat_key:String="%s_%.2f"%[tex_key,wind_layer]
+		if not wind_materials.has(mat_key):
 			var m:=ShaderMaterial.new()
 			m.shader=preload("res://foliage.gdshader")
 			m.set_shader_parameter("layer",wind_layer)
 			m.set_shader_parameter("winter",sim.get_meta("winter",false) if sim is Object else false)
+			if tex_key=="pine":
+				m.set_shader_parameter("use_tex",true)
+				m.set_shader_parameter("albedo_tex",preload("res://assets_m8/world/foliage_pine_card.png"))
+			elif tex_key=="leaf":
+				m.set_shader_parameter("use_tex",true)
+				m.set_shader_parameter("albedo_tex",preload("res://assets_m8/world/foliage_leaf_card.png"))
+			elif tex_key=="grass":
+				m.set_shader_parameter("use_tex",true)
+				m.set_shader_parameter("albedo_tex",preload("res://assets_m8/world/foliage_grass_card.png"))
 			weather_mats.append(m)
-			wind_materials[wind_layer]=m
-		mi.material_override=wind_materials[wind_layer]
+			wind_materials[mat_key]=m
+		mi.material_override=wind_materials[mat_key]
 		if wind_layer<.5:mi.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	else:
-		var m:=StandardMaterial3D.new()
-		m.vertex_color_use_as_albedo=true
-		m.albedo_color=Color("#654627") if key.contains("trunk") else Color.WHITE
-		m.roughness=.91
-		mi.material_override=m
+		if key.contains("trunk"):
+			if not wind_materials.has("trunk"):
+				var m:=StandardMaterial3D.new()
+				m.albedo_texture=preload("res://assets_m8/world/world_bark_diff.jpg")
+				m.albedo_color=Color("#826952")
+				m.normal_enabled=true
+				m.normal_texture=preload("res://assets_m8/world/world_bark_nor.jpg")
+				m.roughness_texture=preload("res://assets_m8/world/world_bark_rough.jpg")
+				m.roughness=0.92
+				wind_materials["trunk"]=m
+			mi.material_override=wind_materials["trunk"]
+		else:
+			var m:=StandardMaterial3D.new()
+			m.vertex_color_use_as_albedo=true
+			m.roughness=.91
+			mi.material_override=m
 	parent.add_child(mi)
 
 func export_geometry(path:String):

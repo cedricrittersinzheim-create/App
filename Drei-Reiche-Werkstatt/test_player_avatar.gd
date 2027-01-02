@@ -70,7 +70,7 @@ func run():
 	av.world_pos = p0
 	var p_run: Vector3 = av.step_movement(Vector2(1.0, 0.0), true, 0.1)
 	var run_dist := Vector2(p_run.x - p0.x, p_run.z - p0.z).length()
-	assert(walk_dist > 0.2 and run_dist > walk_dist * 1.5)
+	assert(walk_dist > 0.10 and run_dist > walk_dist * 1.5)
 	assert(is_equal_approx(av.world_pos.y, av.sample_height(av.world_pos.x, av.world_pos.z)))
 	# Water blocks movement
 	s.tiles[east].water = true

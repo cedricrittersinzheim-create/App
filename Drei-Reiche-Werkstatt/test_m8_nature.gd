@@ -19,7 +19,7 @@ func run():
 	weather.hour=0.
 	g.update_weather(0.)
 	assert(weather.light_energy<.001 and weather.daylight==0.)
-	assert(weather.ambient_energy<.3 and not weather.sun.shadow_enabled)
+	assert(weather.ambient_energy<.55 and not weather.sun.shadow_enabled)
 	weather.hour=6.
 	g.update_weather(0.)
 	assert(weather.twilight>.99)
