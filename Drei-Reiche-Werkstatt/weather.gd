@@ -113,7 +113,7 @@ func update(dt:float,focus:Vector3):
 	light_energy=maxf(.18,pow(direct_sun,.6)*1.14*(1.-cloud*.73))
 	ambient=Color("#8fa4cc").lerp(Color("#d2e3e7"),daylight).lerp(Color("#a6bac5"),rain*.55)
 	ambient=ambient.lerp(Color("#caa8a6"),twilight*.19)
-	ambient_energy=lerpf(.46,.54,daylight)+cloud*.08*daylight
+	ambient_energy=lerpf(.46,.68,daylight)+cloud*.14*daylight
 	# Orthographic camera sits 170 world units away: keep aerial haze subtle.
 	fog_density=lerpf(.00017,.00065,cloud)+rain*.0011
 	sun.rotation_degrees=sun_rotation
